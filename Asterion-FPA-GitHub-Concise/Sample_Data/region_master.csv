@@ -1,0 +1,4 @@
+region_id,region_name,revenue_mix
+R01,South,0.5
+R02,West,0.3
+R03,North,0.2

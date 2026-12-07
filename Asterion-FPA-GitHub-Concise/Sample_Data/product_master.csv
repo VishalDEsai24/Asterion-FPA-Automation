@@ -1,0 +1,4 @@
+product_id,product_name,revenue_mix,base_selling_price_inr
+P001,Automotive Components,0.45,1850
+P002,Industrial Components,0.35,2450
+P003,Electrical Components,0.2,980

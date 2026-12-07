@@ -1,0 +1,20 @@
+{
+  "release": "1.0 concise GitHub edition",
+  "synthetic_data": true,
+  "source_dataset_rows": 151448,
+  "source_csv_files": 19,
+  "included_sample_data_files": 15,
+  "excluded_from_compact_repo": [
+    "Large transaction-level sales invoice, AP invoice, production transaction and raw-material purchase extracts",
+    "Intermediate expanded transaction and historical financial Excel workbooks",
+    "Detailed audit log extracts beyond consolidated validation evidence"
+  ],
+  "validation_results": {
+    "total": 252,
+    "pass": 252,
+    "fail": 0,
+    "review": 0,
+    "controls": 7,
+    "months": 36
+  }
+}

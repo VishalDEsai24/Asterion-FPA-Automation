@@ -1,0 +1,21 @@
+Option Explicit
+
+' Paste into the ThisWorkbook object in the VBA editor.
+' Runs deterministic local checks after edits and before save.
+' Gemini is called only when the user clicks the AI validation button.
+
+Private Sub Workbook_SheetChange(ByVal Sh As Object, ByVal Target As Range)
+    On Error GoTo CleanExit
+    If Sh.Name = "Assumptions" Or Sh.Name = "Revenue Budget" _
+       Or Sh.Name = "Actuals Input" Or Sh.Name = "Control Panel" Then
+        Application.EnableEvents = False
+        ValidateLocalControls
+    End If
+CleanExit:
+    Application.EnableEvents = True
+End Sub
+
+Private Sub Workbook_BeforeSave(ByVal SaveAsUI As Boolean, Cancel As Boolean)
+    On Error Resume Next
+    ValidateLocalControls
+End Sub

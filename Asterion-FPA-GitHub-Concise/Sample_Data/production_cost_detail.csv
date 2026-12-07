@@ -1,0 +1,325 @@
+period,financial_year,product_id,product_name,cost_component,cost_amount_inr
+2023-04-01,FY2023-24,P001,Automotive Components,Raw Materials,1500377.22
+2023-04-01,FY2023-24,P001,Automotive Components,Direct Production Labour,477905.36
+2023-04-01,FY2023-24,P001,Automotive Components,Factory Overheads,436216.86
+2023-04-01,FY2023-24,P002,Industrial Components,Raw Materials,1166752.86
+2023-04-01,FY2023-24,P002,Industrial Components,Direct Production Labour,371531.56
+2023-04-01,FY2023-24,P002,Industrial Components,Factory Overheads,338540.14
+2023-04-01,FY2023-24,P003,Electrical Components,Raw Materials,664928.91
+2023-04-01,FY2023-24,P003,Electrical Components,Direct Production Labour,212969.0
+2023-04-01,FY2023-24,P003,Electrical Components,Factory Overheads,193725.22
+2023-05-01,FY2023-24,P001,Automotive Components,Raw Materials,1534106.15
+2023-05-01,FY2023-24,P001,Automotive Components,Direct Production Labour,474928.81
+2023-05-01,FY2023-24,P001,Automotive Components,Factory Overheads,426653.08
+2023-05-01,FY2023-24,P002,Industrial Components,Raw Materials,1195357.58
+2023-05-01,FY2023-24,P002,Industrial Components,Direct Production Labour,369177.42
+2023-05-01,FY2023-24,P002,Industrial Components,Factory Overheads,331997.03
+2023-05-01,FY2023-24,P003,Electrical Components,Raw Materials,681839.32
+2023-05-01,FY2023-24,P003,Electrical Components,Direct Production Labour,211779.82
+2023-05-01,FY2023-24,P003,Electrical Components,Factory Overheads,190357.65
+2023-06-01,FY2023-24,P001,Automotive Components,Raw Materials,1427624.5
+2023-06-01,FY2023-24,P001,Automotive Components,Direct Production Labour,436553.6
+2023-06-01,FY2023-24,P001,Automotive Components,Factory Overheads,384071.12
+2023-06-01,FY2023-24,P002,Industrial Components,Raw Materials,1110916.3
+2023-06-01,FY2023-24,P002,Industrial Components,Direct Production Labour,339504.26
+2023-06-01,FY2023-24,P002,Industrial Components,Factory Overheads,297450.85
+2023-06-01,FY2023-24,P003,Electrical Components,Raw Materials,635945.63
+2023-06-01,FY2023-24,P003,Electrical Components,Direct Production Labour,193825.77
+2023-06-01,FY2023-24,P003,Electrical Components,Factory Overheads,170012.04
+2023-07-01,FY2023-24,P001,Automotive Components,Raw Materials,1456053.66
+2023-07-01,FY2023-24,P001,Automotive Components,Direct Production Labour,451149.65
+2023-07-01,FY2023-24,P001,Automotive Components,Factory Overheads,427363.18
+2023-07-01,FY2023-24,P002,Industrial Components,Raw Materials,1142983.31
+2023-07-01,FY2023-24,P002,Industrial Components,Direct Production Labour,349588.68
+2023-07-01,FY2023-24,P002,Industrial Components,Factory Overheads,332988.89
+2023-07-01,FY2023-24,P003,Electrical Components,Raw Materials,648746.89
+2023-07-01,FY2023-24,P003,Electrical Components,Direct Production Labour,200675.85
+2023-07-01,FY2023-24,P003,Electrical Components,Factory Overheads,190308.88
+2023-08-01,FY2023-24,P001,Automotive Components,Raw Materials,1518412.76
+2023-08-01,FY2023-24,P001,Automotive Components,Direct Production Labour,446702.75
+2023-08-01,FY2023-24,P001,Automotive Components,Factory Overheads,414660.54
+2023-08-01,FY2023-24,P002,Industrial Components,Raw Materials,1176950.24
+2023-08-01,FY2023-24,P002,Industrial Components,Direct Production Labour,348521.61
+2023-08-01,FY2023-24,P002,Industrial Components,Factory Overheads,323642.9
+2023-08-01,FY2023-24,P003,Electrical Components,Raw Materials,674358.24
+2023-08-01,FY2023-24,P003,Electrical Components,Direct Production Labour,199706.41
+2023-08-01,FY2023-24,P003,Electrical Components,Factory Overheads,184838.87
+2023-09-01,FY2023-24,P001,Automotive Components,Raw Materials,1506493.8
+2023-09-01,FY2023-24,P001,Automotive Components,Direct Production Labour,469339.19
+2023-09-01,FY2023-24,P001,Automotive Components,Factory Overheads,432637.04
+2023-09-01,FY2023-24,P002,Industrial Components,Raw Materials,1171979.15
+2023-09-01,FY2023-24,P002,Industrial Components,Direct Production Labour,366738.72
+2023-09-01,FY2023-24,P002,Industrial Components,Factory Overheads,336212.1
+2023-09-01,FY2023-24,P003,Electrical Components,Raw Materials,668046.96
+2023-09-01,FY2023-24,P003,Electrical Components,Direct Production Labour,209112.6
+2023-09-01,FY2023-24,P003,Electrical Components,Factory Overheads,192456.05
+2023-10-01,FY2023-24,P001,Automotive Components,Raw Materials,1603276.43
+2023-10-01,FY2023-24,P001,Automotive Components,Direct Production Labour,499354.99
+2023-10-01,FY2023-24,P001,Automotive Components,Factory Overheads,480164.41
+2023-10-01,FY2023-24,P002,Industrial Components,Raw Materials,1247030.12
+2023-10-01,FY2023-24,P002,Industrial Components,Direct Production Labour,388456.08
+2023-10-01,FY2023-24,P002,Industrial Components,Factory Overheads,373235.55
+2023-10-01,FY2023-24,P003,Electrical Components,Raw Materials,711839.99
+2023-10-01,FY2023-24,P003,Electrical Components,Direct Production Labour,222340.11
+2023-10-01,FY2023-24,P003,Electrical Components,Factory Overheads,213088.79
+2023-11-01,FY2023-24,P001,Automotive Components,Raw Materials,1687454.04
+2023-11-01,FY2023-24,P001,Automotive Components,Direct Production Labour,544580.92
+2023-11-01,FY2023-24,P001,Automotive Components,Factory Overheads,485882.01
+2023-11-01,FY2023-24,P002,Industrial Components,Raw Materials,1311137.59
+2023-11-01,FY2023-24,P002,Industrial Components,Direct Production Labour,422684.27
+2023-11-01,FY2023-24,P002,Industrial Components,Factory Overheads,378378.02
+2023-11-01,FY2023-24,P003,Electrical Components,Raw Materials,749859.42
+2023-11-01,FY2023-24,P003,Electrical Components,Direct Production Labour,242093.56
+2023-11-01,FY2023-24,P003,Electrical Components,Factory Overheads,215887.75
+2023-12-01,FY2023-24,P001,Automotive Components,Raw Materials,1731633.1
+2023-12-01,FY2023-24,P001,Automotive Components,Direct Production Labour,538920.07
+2023-12-01,FY2023-24,P001,Automotive Components,Factory Overheads,510221.01
+2023-12-01,FY2023-24,P002,Industrial Components,Raw Materials,1341989.13
+2023-12-01,FY2023-24,P002,Industrial Components,Direct Production Labour,418144.44
+2023-12-01,FY2023-24,P002,Industrial Components,Factory Overheads,395628.43
+2023-12-01,FY2023-24,P003,Electrical Components,Raw Materials,767105.48
+2023-12-01,FY2023-24,P003,Electrical Components,Direct Production Labour,239621.18
+2023-12-01,FY2023-24,P003,Electrical Components,Factory Overheads,227227.01
+2024-01-01,FY2023-24,P001,Automotive Components,Raw Materials,1469363.91
+2024-01-01,FY2023-24,P001,Automotive Components,Direct Production Labour,463594.54
+2024-01-01,FY2023-24,P001,Automotive Components,Factory Overheads,427431.58
+2024-01-01,FY2023-24,P002,Industrial Components,Raw Materials,1148621.0
+2024-01-01,FY2023-24,P002,Industrial Components,Direct Production Labour,360408.51
+2024-01-01,FY2023-24,P002,Industrial Components,Factory Overheads,331352.17
+2024-01-01,FY2023-24,P003,Electrical Components,Raw Materials,655414.68
+2024-01-01,FY2023-24,P003,Electrical Components,Direct Production Labour,206744.65
+2024-01-01,FY2023-24,P003,Electrical Components,Factory Overheads,189894.57
+2024-02-01,FY2023-24,P001,Automotive Components,Raw Materials,1512199.03
+2024-02-01,FY2023-24,P001,Automotive Components,Direct Production Labour,477341.25
+2024-02-01,FY2023-24,P001,Automotive Components,Factory Overheads,420429.05
+2024-02-01,FY2023-24,P002,Industrial Components,Raw Materials,1177400.25
+2024-02-01,FY2023-24,P002,Industrial Components,Direct Production Labour,372205.58
+2024-02-01,FY2023-24,P002,Industrial Components,Factory Overheads,325994.33
+2024-02-01,FY2023-24,P003,Electrical Components,Raw Materials,673294.51
+2024-02-01,FY2023-24,P003,Electrical Components,Direct Production Labour,212676.44
+2024-02-01,FY2023-24,P003,Electrical Components,Factory Overheads,186573.94
+2024-03-01,FY2023-24,P001,Automotive Components,Raw Materials,1628651.66
+2024-03-01,FY2023-24,P001,Automotive Components,Direct Production Labour,536130.43
+2024-03-01,FY2023-24,P001,Automotive Components,Factory Overheads,479618.18
+2024-03-01,FY2023-24,P002,Industrial Components,Raw Materials,1265681.62
+2024-03-01,FY2023-24,P002,Industrial Components,Direct Production Labour,414678.66
+2024-03-01,FY2023-24,P002,Industrial Components,Factory Overheads,373591.36
+2024-03-01,FY2023-24,P003,Electrical Components,Raw Materials,722599.01
+2024-03-01,FY2023-24,P003,Electrical Components,Direct Production Labour,237261.35
+2024-03-01,FY2023-24,P003,Electrical Components,Factory Overheads,214070.06
+2024-04-01,FY2024-25,P001,Automotive Components,Raw Materials,1671295.72
+2024-04-01,FY2024-25,P001,Automotive Components,Direct Production Labour,507892.21
+2024-04-01,FY2024-25,P001,Automotive Components,Factory Overheads,497702.95
+2024-04-01,FY2024-25,P002,Industrial Components,Raw Materials,1300591.42
+2024-04-01,FY2024-25,P002,Industrial Components,Direct Production Labour,395134.95
+2024-04-01,FY2024-25,P002,Industrial Components,Factory Overheads,386489.94
+2024-04-01,FY2024-25,P003,Electrical Components,Raw Materials,741010.92
+2024-04-01,FY2024-25,P003,Electrical Components,Direct Production Labour,226560.69
+2024-04-01,FY2024-25,P003,Electrical Components,Factory Overheads,221118.19
+2024-05-01,FY2024-25,P001,Automotive Components,Raw Materials,1714676.95
+2024-05-01,FY2024-25,P001,Automotive Components,Direct Production Labour,531768.46
+2024-05-01,FY2024-25,P001,Automotive Components,Factory Overheads,486691.66
+2024-05-01,FY2024-25,P002,Industrial Components,Raw Materials,1331218.04
+2024-05-01,FY2024-25,P002,Industrial Components,Direct Production Labour,414066.37
+2024-05-01,FY2024-25,P002,Industrial Components,Factory Overheads,375756.29
+2024-05-01,FY2024-25,P003,Electrical Components,Raw Materials,760967.81
+2024-05-01,FY2024-25,P003,Electrical Components,Direct Production Labour,236175.93
+2024-05-01,FY2024-25,P003,Electrical Components,Factory Overheads,215376.22
+2024-06-01,FY2024-25,P001,Automotive Components,Raw Materials,1430207.9
+2024-06-01,FY2024-25,P001,Automotive Components,Direct Production Labour,452286.32
+2024-06-01,FY2024-25,P001,Automotive Components,Factory Overheads,431439.81
+2024-06-01,FY2024-25,P002,Industrial Components,Raw Materials,1111377.42
+2024-06-01,FY2024-25,P002,Industrial Components,Direct Production Labour,350849.52
+2024-06-01,FY2024-25,P002,Industrial Components,Factory Overheads,335255.18
+2024-06-01,FY2024-25,P003,Electrical Components,Raw Materials,634425.56
+2024-06-01,FY2024-25,P003,Electrical Components,Direct Production Labour,200306.39
+2024-06-01,FY2024-25,P003,Electrical Components,Factory Overheads,192118.78
+2024-07-01,FY2024-25,P001,Automotive Components,Raw Materials,1559502.5
+2024-07-01,FY2024-25,P001,Automotive Components,Direct Production Labour,474001.36
+2024-07-01,FY2024-25,P001,Automotive Components,Factory Overheads,435379.52
+2024-07-01,FY2024-25,P002,Industrial Components,Raw Materials,1212477.53
+2024-07-01,FY2024-25,P002,Industrial Components,Direct Production Labour,369115.37
+2024-07-01,FY2024-25,P002,Industrial Components,Factory Overheads,337010.22
+2024-07-01,FY2024-25,P003,Electrical Components,Raw Materials,694110.73
+2024-07-01,FY2024-25,P003,Electrical Components,Direct Production Labour,209785.67
+2024-07-01,FY2024-25,P003,Electrical Components,Factory Overheads,192368.1
+2024-08-01,FY2024-25,P001,Automotive Components,Raw Materials,1649750.36
+2024-08-01,FY2024-25,P001,Automotive Components,Direct Production Labour,492503.17
+2024-08-01,FY2024-25,P001,Automotive Components,Factory Overheads,471204.1
+2024-08-01,FY2024-25,P002,Industrial Components,Raw Materials,1282145.19
+2024-08-01,FY2024-25,P002,Industrial Components,Direct Production Labour,383697.67
+2024-08-01,FY2024-25,P002,Industrial Components,Factory Overheads,368612.5
+2024-08-01,FY2024-25,P003,Electrical Components,Raw Materials,738054.05
+2024-08-01,FY2024-25,P003,Electrical Components,Direct Production Labour,218846.02
+2024-08-01,FY2024-25,P003,Electrical Components,Factory Overheads,210433.56
+2024-09-01,FY2024-25,P001,Automotive Components,Raw Materials,1680094.16
+2024-09-01,FY2024-25,P001,Automotive Components,Direct Production Labour,517421.18
+2024-09-01,FY2024-25,P001,Automotive Components,Factory Overheads,479604.95
+2024-09-01,FY2024-25,P002,Industrial Components,Raw Materials,1309087.54
+2024-09-01,FY2024-25,P002,Industrial Components,Direct Production Labour,402138.55
+2024-09-01,FY2024-25,P002,Industrial Components,Factory Overheads,371631.74
+2024-09-01,FY2024-25,P003,Electrical Components,Raw Materials,744446.07
+2024-09-01,FY2024-25,P003,Electrical Components,Direct Production Labour,230377.4
+2024-09-01,FY2024-25,P003,Electrical Components,Factory Overheads,213028.7
+2024-10-01,FY2024-25,P001,Automotive Components,Raw Materials,1697610.38
+2024-10-01,FY2024-25,P001,Automotive Components,Direct Production Labour,537269.29
+2024-10-01,FY2024-25,P001,Automotive Components,Factory Overheads,487381.13
+2024-10-01,FY2024-25,P002,Industrial Components,Raw Materials,1310007.15
+2024-10-01,FY2024-25,P002,Industrial Components,Direct Production Labour,418065.41
+2024-10-01,FY2024-25,P002,Industrial Components,Factory Overheads,378958.13
+2024-10-01,FY2024-25,P003,Electrical Components,Raw Materials,751975.57
+2024-10-01,FY2024-25,P003,Electrical Components,Direct Production Labour,238942.07
+2024-10-01,FY2024-25,P003,Electrical Components,Factory Overheads,216024.67
+2024-11-01,FY2024-25,P001,Automotive Components,Raw Materials,1800424.1
+2024-11-01,FY2024-25,P001,Automotive Components,Direct Production Labour,560239.93
+2024-11-01,FY2024-25,P001,Automotive Components,Factory Overheads,520165.11
+2024-11-01,FY2024-25,P002,Industrial Components,Raw Materials,1402614.68
+2024-11-01,FY2024-25,P002,Industrial Components,Direct Production Labour,437924.48
+2024-11-01,FY2024-25,P002,Industrial Components,Factory Overheads,407025.98
+2024-11-01,FY2024-25,P003,Electrical Components,Raw Materials,800988.29
+2024-11-01,FY2024-25,P003,Electrical Components,Direct Production Labour,250181.99
+2024-11-01,FY2024-25,P003,Electrical Components,Factory Overheads,231863.06
+2024-12-01,FY2024-25,P001,Automotive Components,Raw Materials,1917572.78
+2024-12-01,FY2024-25,P001,Automotive Components,Direct Production Labour,584307.39
+2024-12-01,FY2024-25,P001,Automotive Components,Factory Overheads,571349.51
+2024-12-01,FY2024-25,P002,Industrial Components,Raw Materials,1493716.73
+2024-12-01,FY2024-25,P002,Industrial Components,Direct Production Labour,456584.15
+2024-12-01,FY2024-25,P002,Industrial Components,Factory Overheads,442446.92
+2024-12-01,FY2024-25,P003,Electrical Components,Raw Materials,854722.13
+2024-12-01,FY2024-25,P003,Electrical Components,Direct Production Labour,259455.31
+2024-12-01,FY2024-25,P003,Electrical Components,Factory Overheads,253409.77
+2025-01-01,FY2024-25,P001,Automotive Components,Raw Materials,1511041.4
+2025-01-01,FY2024-25,P001,Automotive Components,Direct Production Labour,460510.84
+2025-01-01,FY2024-25,P001,Automotive Components,Factory Overheads,437078.15
+2025-01-01,FY2024-25,P002,Industrial Components,Raw Materials,1176174.68
+2025-01-01,FY2024-25,P002,Industrial Components,Direct Production Labour,358505.52
+2025-01-01,FY2024-25,P002,Industrial Components,Factory Overheads,340118.64
+2025-01-01,FY2024-25,P003,Electrical Components,Raw Materials,670919.2
+2025-01-01,FY2024-25,P003,Electrical Components,Direct Production Labour,204930.22
+2025-01-01,FY2024-25,P003,Electrical Components,Factory Overheads,194730.66
+2025-02-01,FY2024-25,P001,Automotive Components,Raw Materials,1708431.05
+2025-02-01,FY2024-25,P001,Automotive Components,Direct Production Labour,502022.02
+2025-02-01,FY2024-25,P001,Automotive Components,Factory Overheads,458229.22
+2025-02-01,FY2024-25,P002,Industrial Components,Raw Materials,1333419.95
+2025-02-01,FY2024-25,P002,Industrial Components,Direct Production Labour,392546.59
+2025-02-01,FY2024-25,P002,Industrial Components,Factory Overheads,356662.99
+2025-02-01,FY2024-25,P003,Electrical Components,Raw Materials,759475.02
+2025-02-01,FY2024-25,P003,Electrical Components,Direct Production Labour,223034.11
+2025-02-01,FY2024-25,P003,Electrical Components,Factory Overheads,204143.28
+2025-03-01,FY2024-25,P001,Automotive Components,Raw Materials,1835252.76
+2025-03-01,FY2024-25,P001,Automotive Components,Direct Production Labour,577908.59
+2025-03-01,FY2024-25,P001,Automotive Components,Factory Overheads,520462.43
+2025-03-01,FY2024-25,P002,Industrial Components,Raw Materials,1433642.04
+2025-03-01,FY2024-25,P002,Industrial Components,Direct Production Labour,450491.58
+2025-03-01,FY2024-25,P002,Industrial Components,Factory Overheads,406057.56
+2025-03-01,FY2024-25,P003,Electrical Components,Raw Materials,817239.43
+2025-03-01,FY2024-25,P003,Electrical Components,Direct Production Labour,256676.42
+2025-03-01,FY2024-25,P003,Electrical Components,Factory Overheads,231777.76
+2025-04-01,FY2025-26,P001,Automotive Components,Raw Materials,1848810.82
+2025-04-01,FY2025-26,P001,Automotive Components,Direct Production Labour,585226.75
+2025-04-01,FY2025-26,P001,Automotive Components,Factory Overheads,538751.47
+2025-04-01,FY2025-26,P002,Industrial Components,Raw Materials,1439798.88
+2025-04-01,FY2025-26,P002,Industrial Components,Direct Production Labour,455329.84
+2025-04-01,FY2025-26,P002,Industrial Components,Factory Overheads,420820.97
+2025-04-01,FY2025-26,P003,Electrical Components,Raw Materials,825521.95
+2025-04-01,FY2025-26,P003,Electrical Components,Direct Production Labour,260304.44
+2025-04-01,FY2025-26,P003,Electrical Components,Factory Overheads,239991.79
+2025-05-01,FY2025-26,P001,Automotive Components,Raw Materials,1823276.6
+2025-05-01,FY2025-26,P001,Automotive Components,Direct Production Labour,566561.1
+2025-05-01,FY2025-26,P001,Automotive Components,Factory Overheads,507729.57
+2025-05-01,FY2025-26,P002,Industrial Components,Raw Materials,1420364.72
+2025-05-01,FY2025-26,P002,Industrial Components,Direct Production Labour,441076.18
+2025-05-01,FY2025-26,P002,Industrial Components,Factory Overheads,395335.14
+2025-05-01,FY2025-26,P003,Electrical Components,Raw Materials,812915.57
+2025-05-01,FY2025-26,P003,Electrical Components,Direct Production Labour,251766.1
+2025-05-01,FY2025-26,P003,Electrical Components,Factory Overheads,226118.91
+2025-06-01,FY2025-26,P001,Automotive Components,Raw Materials,1715527.66
+2025-06-01,FY2025-26,P001,Automotive Components,Direct Production Labour,542826.14
+2025-06-01,FY2025-26,P001,Automotive Components,Factory Overheads,500321.89
+2025-06-01,FY2025-26,P002,Industrial Components,Raw Materials,1328671.58
+2025-06-01,FY2025-26,P002,Industrial Components,Direct Production Labour,423963.75
+2025-06-01,FY2025-26,P002,Industrial Components,Factory Overheads,388963.23
+2025-06-01,FY2025-26,P003,Electrical Components,Raw Materials,760577.64
+2025-06-01,FY2025-26,P003,Electrical Components,Direct Production Labour,242260.09
+2025-06-01,FY2025-26,P003,Electrical Components,Factory Overheads,221344.08
+2025-07-01,FY2025-26,P001,Automotive Components,Raw Materials,1689622.37
+2025-07-01,FY2025-26,P001,Automotive Components,Direct Production Labour,526352.26
+2025-07-01,FY2025-26,P001,Automotive Components,Factory Overheads,489858.84
+2025-07-01,FY2025-26,P002,Industrial Components,Raw Materials,1317234.52
+2025-07-01,FY2025-26,P002,Industrial Components,Direct Production Labour,409479.52
+2025-07-01,FY2025-26,P002,Industrial Components,Factory Overheads,379634.26
+2025-07-01,FY2025-26,P003,Electrical Components,Raw Materials,751282.08
+2025-07-01,FY2025-26,P003,Electrical Components,Direct Production Labour,233586.43
+2025-07-01,FY2025-26,P003,Electrical Components,Factory Overheads,217643.62
+2025-08-01,FY2025-26,P001,Automotive Components,Raw Materials,1623126.43
+2025-08-01,FY2025-26,P001,Automotive Components,Direct Production Labour,517376.97
+2025-08-01,FY2025-26,P001,Automotive Components,Factory Overheads,454919.69
+2025-08-01,FY2025-26,P002,Industrial Components,Raw Materials,1264368.15
+2025-08-01,FY2025-26,P002,Industrial Components,Direct Production Labour,400882.34
+2025-08-01,FY2025-26,P002,Industrial Components,Factory Overheads,351783.58
+2025-08-01,FY2025-26,P003,Electrical Components,Raw Materials,719818.48
+2025-08-01,FY2025-26,P003,Electrical Components,Direct Production Labour,230403.21
+2025-08-01,FY2025-26,P003,Electrical Components,Factory Overheads,201433.96
+2025-09-01,FY2025-26,P001,Automotive Components,Raw Materials,1770848.97
+2025-09-01,FY2025-26,P001,Automotive Components,Direct Production Labour,553374.89
+2025-09-01,FY2025-26,P001,Automotive Components,Factory Overheads,492742.2
+2025-09-01,FY2025-26,P002,Industrial Components,Raw Materials,1381815.35
+2025-09-01,FY2025-26,P002,Industrial Components,Direct Production Labour,430337.07
+2025-09-01,FY2025-26,P002,Industrial Components,Factory Overheads,383657.14
+2025-09-01,FY2025-26,P003,Electrical Components,Raw Materials,790589.06
+2025-09-01,FY2025-26,P003,Electrical Components,Direct Production Labour,246127.23
+2025-09-01,FY2025-26,P003,Electrical Components,Factory Overheads,218757.75
+2025-10-01,FY2025-26,P001,Automotive Components,Raw Materials,1892793.24
+2025-10-01,FY2025-26,P001,Automotive Components,Direct Production Labour,567604.5
+2025-10-01,FY2025-26,P001,Automotive Components,Factory Overheads,547078.87
+2025-10-01,FY2025-26,P002,Industrial Components,Raw Materials,1469608.27
+2025-10-01,FY2025-26,P002,Industrial Components,Direct Production Labour,442982.19
+2025-10-01,FY2025-26,P002,Industrial Components,Factory Overheads,425053.46
+2025-10-01,FY2025-26,P003,Electrical Components,Raw Materials,844801.93
+2025-10-01,FY2025-26,P003,Electrical Components,Direct Production Labour,252862.96
+2025-10-01,FY2025-26,P003,Electrical Components,Factory Overheads,242351.32
+2025-11-01,FY2025-26,P001,Automotive Components,Raw Materials,1939552.01
+2025-11-01,FY2025-26,P001,Automotive Components,Direct Production Labour,608516.55
+2025-11-01,FY2025-26,P001,Automotive Components,Factory Overheads,580319.83
+2025-11-01,FY2025-26,P002,Industrial Components,Raw Materials,1507056.28
+2025-11-01,FY2025-26,P002,Industrial Components,Direct Production Labour,475888.9
+2025-11-01,FY2025-26,P002,Industrial Components,Factory Overheads,451926.85
+2025-11-01,FY2025-26,P003,Electrical Components,Raw Materials,865970.97
+2025-11-01,FY2025-26,P003,Electrical Components,Direct Production Labour,271427.73
+2025-11-01,FY2025-26,P003,Electrical Components,Factory Overheads,257954.36
+2025-12-01,FY2025-26,P001,Automotive Components,Raw Materials,2091828.64
+2025-12-01,FY2025-26,P001,Automotive Components,Direct Production Labour,661250.41
+2025-12-01,FY2025-26,P001,Automotive Components,Factory Overheads,617535.88
+2025-12-01,FY2025-26,P002,Industrial Components,Raw Materials,1633192.67
+2025-12-01,FY2025-26,P002,Industrial Components,Direct Production Labour,511524.73
+2025-12-01,FY2025-26,P002,Industrial Components,Factory Overheads,479678.93
+2025-12-01,FY2025-26,P003,Electrical Components,Raw Materials,929853.77
+2025-12-01,FY2025-26,P003,Electrical Components,Direct Production Labour,292597.97
+2025-12-01,FY2025-26,P003,Electrical Components,Factory Overheads,272969.8
+2026-01-01,FY2025-26,P001,Automotive Components,Raw Materials,1759713.7
+2026-01-01,FY2025-26,P001,Automotive Components,Direct Production Labour,547815.79
+2026-01-01,FY2025-26,P001,Automotive Components,Factory Overheads,511182.29
+2026-01-01,FY2025-26,P002,Industrial Components,Raw Materials,1370044.79
+2026-01-01,FY2025-26,P002,Industrial Components,Direct Production Labour,425838.48
+2026-01-01,FY2025-26,P002,Industrial Components,Factory Overheads,397827.38
+2026-01-01,FY2025-26,P003,Electrical Components,Raw Materials,783316.68
+2026-01-01,FY2025-26,P003,Electrical Components,Direct Production Labour,243131.6
+2026-01-01,FY2025-26,P003,Electrical Components,Factory Overheads,228291.14
+2026-02-01,FY2025-26,P001,Automotive Components,Raw Materials,1850950.83
+2026-02-01,FY2025-26,P001,Automotive Components,Direct Production Labour,587936.19
+2026-02-01,FY2025-26,P001,Automotive Components,Factory Overheads,552644.89
+2026-02-01,FY2025-26,P002,Industrial Components,Raw Materials,1443210.79
+2026-02-01,FY2025-26,P002,Industrial Components,Direct Production Labour,456945.63
+2026-02-01,FY2025-26,P002,Industrial Components,Factory Overheads,433290.87
+2026-02-01,FY2025-26,P003,Electrical Components,Raw Materials,821748.84
+2026-02-01,FY2025-26,P003,Electrical Components,Direct Production Labour,261413.01
+2026-02-01,FY2025-26,P003,Electrical Components,Factory Overheads,244914.13
+2026-03-01,FY2025-26,P001,Automotive Components,Raw Materials,2076678.35
+2026-03-01,FY2025-26,P001,Automotive Components,Direct Production Labour,673466.54
+2026-03-01,FY2025-26,P001,Automotive Components,Factory Overheads,590256.56
+2026-03-01,FY2025-26,P002,Industrial Components,Raw Materials,1617997.04
+2026-03-01,FY2025-26,P002,Industrial Components,Direct Production Labour,524667.13
+2026-03-01,FY2025-26,P002,Industrial Components,Factory Overheads,459707.97
+2026-03-01,FY2025-26,P003,Electrical Components,Raw Materials,923825.67
+2026-03-01,FY2025-26,P003,Electrical Components,Direct Production Labour,299407.12
+2026-03-01,FY2025-26,P003,Electrical Components,Factory Overheads,262659.48

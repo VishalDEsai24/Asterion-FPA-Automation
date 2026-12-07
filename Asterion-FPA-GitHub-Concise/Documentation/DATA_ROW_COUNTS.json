@@ -1,0 +1,25 @@
+{
+  "csv_files": 19,
+  "csv_data_rows": 151448,
+  "files": {
+    "validation_results.csv": 7,
+    "vendor_master.csv": 6,
+    "raw_material_purchase_transactions.csv": 6633,
+    "monthly_pnl.csv": 36,
+    "product_master.csv": 3,
+    "monthly_balance_sheet.csv": 36,
+    "accounts_payable_invoice_transactions.csv": 9977,
+    "region_master.csv": 3,
+    "production_cost_transactions.csv": 29267,
+    "monthly_cash_flow.csv": 36,
+    "operating_expense_transactions.csv": 864,
+    "sales_invoice_transactions.csv": 103607,
+    "chart_of_accounts.csv": 14,
+    "revenue_detail.csv": 324,
+    "department_master.csv": 8,
+    "business_assumptions.csv": 11,
+    "payroll_headcount.csv": 288,
+    "production_cost_detail.csv": 324,
+    "expanded_data_reconciliation.csv": 4
+  }
+}

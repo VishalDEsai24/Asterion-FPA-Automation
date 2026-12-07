@@ -1,0 +1,15 @@
+account_code,account_name,account_group,normal_balance
+4000,Product Revenue,Revenue,Credit
+5000,Raw Materials,COGS,Debit
+5010,Direct Production Labour,COGS,Debit
+5020,Factory Overheads,COGS,Debit
+6100,Employee Expenses - Non-production,Operating Expense,Debit
+6200,Sales & Marketing,Operating Expense,Debit
+6300,Research & Development,Operating Expense,Debit
+6400,Supply Chain & Logistics,Operating Expense,Debit
+6500,Finance & Professional Fees,Operating Expense,Debit
+6600,IT & Software,Operating Expense,Debit
+6700,Administration & Facilities,Operating Expense,Debit
+6800,Depreciation,Operating Expense,Debit
+7100,Interest Expense,Non-operating,Debit
+7200,Income Tax Expense,Tax,Debit

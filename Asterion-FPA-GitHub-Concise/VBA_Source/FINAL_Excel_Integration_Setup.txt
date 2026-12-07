@@ -1,0 +1,53 @@
+ASTERION — FINAL EXCEL / N8N / GEMINI INTEGRATION
+=================================================
+
+WHAT IS READY
+-------------
+- Production n8n webhook URL is entered in Control Panel!B11.
+- VBA module reads the secret from Windows user environment variable ASTERION_WEBHOOK_KEY.
+- The button sends model ID, scenario, annual and monthly metrics, assumptions, and local control outcomes.
+- The response is written to AI Validation: status, summary, observations, recommendations, and timestamp.
+- Existing deterministic checks remain authoritative; Gemini is advisory only.
+
+ONE-TIME WINDOWS SETUP
+----------------------
+1. In the same PowerShell window where the current $secret variable exists, run:
+
+   [Environment]::SetEnvironmentVariable('ASTERION_WEBHOOK_KEY', $secret, 'User')
+
+   This stores the value in your Windows user environment without printing it. Do not paste the secret into Excel or GitHub.
+
+   If $secret no longer exists, generate a NEW secret, update the n8n Header Auth credential (header name exactly x-asterion-key), then run the command above with that new value. Do not reuse a secret that has been exposed in chat or source files.
+
+2. Close every Excel window completely and reopen Excel. This is required for Excel to read the updated environment variable.
+
+3. Open Asterion_Dynamic_FPA_Model_v1_Integration_Ready.xlsx and immediately use File > Save As > Excel Macro-Enabled Workbook (*.xlsm). Save as:
+   Asterion_Dynamic_FPA_Model_v1.xlsm
+
+4. Press Alt+F11. In the VBA editor choose File > Import File and import:
+   Asterion_AI_Validation_Connected.bas
+
+5. In the Project pane, double-click ThisWorkbook and paste the full contents of ThisWorkbook_Event_Code.txt. Do not paste this code into a standard module.
+
+6. Return to Excel. On the AI Validation sheet, use Developer > Insert > Button (Form Control). Draw the button and assign macro RunAIValidation. Rename it AI VALIDATE MODEL.
+
+7. Save the workbook as .xlsm, close it, reopen it, and enable macros only if you trust this workbook.
+
+RUN THE FINAL INTEGRATION
+-------------------------
+1. Confirm Docker Desktop and the n8n container are running.
+2. Confirm the workflow “Asterion – Excel AI Model Validation” is active/published.
+3. Confirm the webhook's Header Auth credential uses header name x-asterion-key and the same secret stored in ASTERION_WEBHOOK_KEY.
+4. In Excel, open AI Validation and click AI VALIDATE MODEL.
+5. Expected result: the macro posts to the production webhook; AI Validation!K5 shows PASS / FAIL / REVIEW; K6:K8 show summary, observations and recommendations; K9 shows timestamp; K11 retains raw JSON for diagnostics. D13 records the AI status.
+6. Check the n8n execution history for a successful execution. Never share credentials or screenshots that expose the key.
+
+IMPORTANT LIMITATIONS / GOVERNANCE
+----------------------------------
+- This workbook calls http://localhost:5678, so it works only on the computer running the local n8n container while Docker Desktop is running.
+- The Windows environment variable is a practical local secret store, not a substitute for enterprise secrets management. Do not commit the key or export it with the workbook.
+- Gemini's response is an advisory analytical review, not an audit opinion, financial certification, or approval.
+- PASS from local deterministic controls means only that the defined workbook checks passed. It does not prove every assumption or source record is correct.
+- VAL-010 (source ingestion validation) remains a separate control. Do not mark it PASS solely because the Excel webhook works; it must be supported by the relevant n8n/Supabase ingestion evidence.
+- If Excel reports that the environment variable is missing, verify it in a NEW PowerShell window with: [Environment]::GetEnvironmentVariable('ASTERION_WEBHOOK_KEY','User') is not blank. Do not print or share the returned value. Restart Excel again.
+- If the HTTP request fails, inspect the n8n execution log. Common causes are Docker/n8n stopped, workflow inactive, mismatched header secret, or a temporary Gemini service error.

@@ -1,0 +1,5 @@
+check_name,control_description,max_difference_inr,status
+Sales invoices to revenue detail,Monthly product-region invoice totals equal revenue control totals,2.3283064365386963e-10,PASS
+Production transactions to cost detail,Monthly product-component transaction totals equal cost control totals,2.3283064365386963e-10,PASS
+AP invoices to operating expense controls,Monthly department-account AP totals equal operating expense control totals,2.9103830456733704e-11,PASS
+Raw material purchases to consumption proxy,Purchase transactions equal raw material cost control totals by period and product,2.3283064365386963e-10,PASS

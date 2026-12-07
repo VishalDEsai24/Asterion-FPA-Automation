@@ -1,0 +1,8 @@
+check_name,control_description,result,status
+Revenue detail to P&L,Product-region revenue totals reconcile to monthly P&L,Maximum absolute difference INR 0.02,PASS
+Production cost detail to P&L,"Materials, direct labour and factory overhead reconcile to COGS",Maximum absolute difference INR 0.00,PASS
+Operating expense detail to P&L,Department/vendor expense transactions reconcile to non-payroll operating expenses,Maximum absolute difference INR 0.04,PASS
+Non-production payroll to P&L,Non-manufacturing payroll reconciles to non-production payroll expense,Maximum absolute difference INR 0.02,PASS
+Balance sheet equation,Total assets equal total liabilities plus total equity,Maximum absolute difference INR 0.00,PASS
+Cash flow to balance sheet,Cash flow closing cash agrees to balance sheet cash,Maximum absolute difference INR 0.00,PASS
+Net income cross-check,Cash flow net income agrees to P&L net income,Maximum absolute difference INR 0.00,PASS

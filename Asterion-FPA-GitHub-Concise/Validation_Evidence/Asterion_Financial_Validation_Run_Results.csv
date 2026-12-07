@@ -1,0 +1,253 @@
+check_name,period,source_amount,target_amount,absolute_difference_inr,control_description,status
+Balance sheet equation,2023-04-01,446714441.5,446714441.5,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2023-05-01,447211356.0,447211356.0,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2023-06-01,446885925.95,446885925.95,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2023-07-01,447322773.23,447322773.23,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2023-08-01,448113942.55,448113942.55,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2023-09-01,448335142.48,448335142.48,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2023-10-01,449265329.65,449265329.65,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2023-11-01,450021148.27,450021148.27,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2023-12-01,450751589.21,450751589.21,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2024-01-01,449891698.17,449891698.17,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2024-02-01,450398385.8,450398385.8,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2024-03-01,451462047.23,451462047.23,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2024-04-01,451963707.13,451963707.13,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2024-05-01,452610721.15,452610721.15,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2024-06-01,451794428.07,451794428.07,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2024-07-01,452605256.54,452605256.54,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2024-08-01,453263729.59,453263729.59,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2024-09-01,453856140.63,453856140.63,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2024-10-01,454318231.06,454318231.06,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2024-11-01,455315588.57,455315588.57,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2024-12-01,456540701.46,456540701.46,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2025-01-01,455125525.58,455125525.58,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2025-02-01,456509065.53,456509065.53,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2025-03-01,457762150.82,457762150.82,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2025-04-01,458469705.82,458469705.82,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2025-05-01,458860633.19,458860633.19,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2025-06-01,458932467.75,458932467.75,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2025-07-01,459315696.48,459315696.48,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2025-08-01,459570921.38,459570921.38,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2025-09-01,460843746.04,460843746.04,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2025-10-01,462119526.38,462119526.38,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2025-11-01,463276336.06,463276336.06,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2025-12-01,464611417.84,464611417.84,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2026-01-01,463941824.45,463941824.45,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2026-02-01,464986252.32,464986252.32,0.0,Total assets reconcile to total liabilities and equity,PASS
+Balance sheet equation,2026-03-01,466975324.68,466975324.68,0.0,Total assets reconcile to total liabilities and equity,PASS
+Cash flow to balance sheet cash,2023-04-01,161153369.2,161153369.2,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2023-05-01,161171869.42,161171869.42,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2023-06-01,162881997.82,162881997.82,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2023-07-01,162283440.73,162283440.73,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2023-08-01,161963660.88,161963660.88,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2023-09-01,162420087.02,162420087.02,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2023-10-01,161241709.96,161241709.96,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2023-11-01,160882179.81,160882179.81,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2023-12-01,160807240.16,160807240.16,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2024-01-01,164138314.02,164138314.02,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2024-02-01,163901056.16,163901056.16,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2024-03-01,162371513.91,162371513.91,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2024-04-01,162835451.51,162835451.51,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2024-05-01,162717589.99,162717589.99,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2024-06-01,165906066.06,165906066.06,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2024-07-01,165221774.3,165221774.3,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2024-08-01,164521684.14,164521684.14,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2024-09-01,164136596.05,164136596.05,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2024-10-01,164167373.31,164167373.31,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2024-11-01,163294608.4,163294608.4,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2024-12-01,162387562.22,162387562.22,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2025-01-01,167693979.91,167693979.91,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2025-02-01,166044045.74,166044045.74,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2025-03-01,164562401.65,164562401.65,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2025-04-01,164922695.59,164922695.59,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2025-05-01,166172671.89,166172671.89,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2025-06-01,167536618.59,167536618.59,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2025-07-01,168284326.83,168284326.83,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2025-08-01,169361500.41,169361500.41,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2025-09-01,168307626.33,168307626.33,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2025-10-01,167563637.09,167563637.09,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2025-11-01,167196730.76,167196730.76,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2025-12-01,166670407.23,166670407.23,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2026-01-01,170993432.0,170993432.0,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2026-02-01,170414425.13,170414425.13,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Cash flow to balance sheet cash,2026-03-01,168375592.82,168375592.82,0.0,Cash flow closing cash reconciles to balance sheet cash,PASS
+Net income cross-check,2023-04-01,1814733.72,1814733.72,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2023-05-01,1829211.11,1829211.11,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2023-06-01,1694837.25,1694837.25,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2023-07-01,1750682.36,1750682.36,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2023-08-01,2033849.98,2033849.98,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2023-09-01,1779028.02,1779028.02,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2023-10-01,1976940.9,1976940.9,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2023-11-01,1986252.44,1986252.44,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2023-12-01,1991141.98,1991141.98,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2024-01-01,1741156.13,1741156.13,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2024-02-01,1825935.13,1825935.13,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2024-03-01,2052882.7,2052882.7,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2024-04-01,1862874.92,1862874.92,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2024-05-01,2001392.01,2001392.01,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2024-06-01,1819637.97,1819637.97,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2024-07-01,1800515.97,1800515.97,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2024-08-01,1810323.5,1810323.5,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2024-09-01,1908107.42,1908107.42,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2024-10-01,1905427.22,1905427.22,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2024-11-01,2083092.8,2083092.8,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2024-12-01,2201009.84,2201009.84,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2025-01-01,1812653.14,1812653.14,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2025-02-01,2030012.56,2030012.56,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2025-03-01,2203062.74,2203062.74,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2025-04-01,2149927.19,2149927.19,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2025-05-01,2053755.63,2053755.63,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2025-06-01,2001933.05,2001933.05,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2025-07-01,1972556.25,1972556.25,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2025-08-01,2051414.59,2051414.59,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2025-09-01,2161276.99,2161276.99,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2025-10-01,2263051.88,2263051.88,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2025-11-01,2388946.54,2388946.54,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2025-12-01,2313247.01,2313247.01,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2026-01-01,2161923.14,2161923.14,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2026-02-01,2158784.16,2158784.16,0.0,Cash flow net income reconciles to P&L net income,PASS
+Net income cross-check,2026-03-01,2512168.42,2512168.42,0.0,Cash flow net income reconciles to P&L net income,PASS
+Non-production payroll to P&L,2023-04-01,818325.05,818325.05,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2023-05-01,870585.15,870585.15,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2023-06-01,767193.7,767193.7,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2023-07-01,818091.4,818091.4,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2023-08-01,818507.03,818507.03,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2023-09-01,824838.69,824838.68,0.01,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2023-10-01,908140.0,908140.01,0.01,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2023-11-01,914520.0,914519.98,0.02,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2023-12-01,964049.4,964049.4,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2024-01-01,826900.66,826900.66,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2024-02-01,850904.73,850904.74,0.01,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2024-03-01,907327.43,907327.43,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2024-04-01,929882.1,929882.09,0.01,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2024-05-01,922157.35,922157.36,0.01,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2024-06-01,791210.11,791210.12,0.01,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2024-07-01,864832.11,864832.12,0.01,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2024-08-01,903321.82,903321.82,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2024-09-01,918678.32,918678.32,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2024-10-01,907444.18,907444.18,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2024-11-01,1010319.6,1010319.62,0.02,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2024-12-01,1040114.0,1040113.98,0.02,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2025-01-01,837048.26,837048.26,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2025-02-01,956270.1,956270.1,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2025-03-01,1005414.86,1005414.85,0.01,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2025-04-01,1039380.7,1039380.7,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2025-05-01,990348.7,990348.69,0.01,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2025-06-01,955656.98,955656.97,0.01,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2025-07-01,928980.61,928980.62,0.01,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2025-08-01,894180.4,894180.4,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2025-09-01,975618.47,975618.47,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2025-10-01,1046294.17,1046294.15,0.02,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2025-11-01,1068989.3,1068989.31,0.01,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2025-12-01,1069057.43,1069057.43,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2026-01-01,971168.11,971168.11,0.0,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2026-02-01,1052821.24,1052821.23,0.01,Payroll/headcount records reconcile to non-production payroll,PASS
+Non-production payroll to P&L,2026-03-01,1117768.4,1117768.39,0.01,Payroll/headcount records reconcile to non-production payroll,PASS
+Operating expense detail to P&L,2023-04-01,1138899.02,1138899.02,0.0,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2023-05-01,1178677.04,1178677.03,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2023-06-01,1046147.46,1046147.44,0.02,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2023-07-01,1090929.28,1090929.29,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2023-08-01,1166400.21,1166400.22,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2023-09-01,1166513.65,1166513.66,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2023-10-01,1243883.72,1243883.73,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2023-11-01,1228280.91,1228280.9,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2023-12-01,1351580.05,1351580.09,0.04,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2024-01-01,1120296.95,1120296.94,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2024-02-01,1159720.43,1159720.45,0.02,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2024-03-01,1244771.11,1244771.12,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2024-04-01,1285634.36,1285634.35,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2024-05-01,1277696.16,1277696.16,0.0,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2024-06-01,1100010.0,1100009.98,0.02,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2024-07-01,1189807.56,1189807.58,0.02,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2024-08-01,1229785.14,1229785.13,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2024-09-01,1327561.43,1327561.44,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2024-10-01,1360753.5,1360753.51,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2024-11-01,1302785.94,1302785.94,0.0,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2024-12-01,1465306.35,1465306.34,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2025-01-01,1138884.55,1138884.54,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2025-02-01,1317145.87,1317145.86,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2025-03-01,1409044.55,1409044.56,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2025-04-01,1404404.72,1404404.72,0.0,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2025-05-01,1370305.15,1370305.14,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2025-06-01,1304827.09,1304827.11,0.02,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2025-07-01,1311762.23,1311762.22,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2025-08-01,1205993.02,1205993.01,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2025-09-01,1292571.63,1292571.67,0.04,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2025-10-01,1401808.61,1401808.6,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2025-11-01,1503565.05,1503565.05,0.0,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2025-12-01,1559163.15,1559163.13,0.02,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2026-01-01,1314286.31,1314286.3,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2026-02-01,1362929.2,1362929.18,0.02,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Operating expense detail to P&L,2026-03-01,1595187.17,1595187.18,0.01,Department/vendor expense transactions reconcile to non-payroll operating expenses,PASS
+Production cost detail to P&L,2023-04-01,5362947.13,5362947.13,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2023-05-01,5416196.86,5416196.86,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2023-06-01,4995904.07,4995904.07,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2023-07-01,5199858.99,5199858.99,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2023-08-01,5287794.32,5287794.32,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2023-09-01,5353015.61,5353015.61,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2023-10-01,5738786.47,5738786.47,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2023-11-01,6037957.58,6037957.58,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2023-12-01,6170489.85,6170489.85,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2024-01-01,5252825.61,5252825.61,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2024-02-01,5358114.38,5358114.38,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2024-03-01,5872282.33,5872282.33,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2024-04-01,5947796.99,5947796.99,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2024-05-01,6066697.73,6066697.73,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2024-06-01,5138266.88,5138266.88,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2024-07-01,5483751.0,5483751.0,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2024-08-01,5815246.62,5815246.62,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2024-09-01,5947830.29,5947830.29,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2024-10-01,6036233.8,6036233.8,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2024-11-01,6411427.62,6411427.62,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2024-12-01,6833564.69,6833564.69,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2025-01-01,5354009.31,5354009.31,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2025-02-01,5937964.23,5937964.23,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2025-03-01,6529508.57,6529508.57,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2025-04-01,6614556.91,6614556.91,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2025-05-01,6445143.89,6445143.89,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2025-06-01,6124456.06,6124456.06,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2025-07-01,6014693.9,6014693.9,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2025-08-01,5764112.81,5764112.81,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2025-09-01,6268249.66,6268249.66,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2025-10-01,6685136.74,6685136.74,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2025-11-01,6958613.48,6958613.48,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2025-12-01,7490432.8,7490432.8,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2026-01-01,6267161.85,6267161.85,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2026-02-01,6653055.18,6653055.18,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Production cost detail to P&L,2026-03-01,7428665.86,7428665.86,0.0,"Materials, direct labour and factory overhead reconcile to COGS",PASS
+Revenue detail to P&L,2023-04-01,10004064.07,10004064.08,0.01,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2023-05-01,10181635.07,10181635.07,0.0,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2023-06-01,9328809.53,9328809.54,0.01,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2023-07-01,9707824.11,9707824.11,0.0,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2023-08-01,10248841.11,10248841.11,0.0,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2023-09-01,9984988.68,9984988.69,0.01,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2023-10-01,10816518.0,10816517.98,0.02,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2023-11-01,11134783.79,11134783.78,0.01,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2023-12-01,11434791.14,11434791.14,0.0,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2024-01-01,9782994.45,9782994.45,0.0,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2024-02-01,10080322.72,10080322.73,0.01,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2024-03-01,11065822.23,11065822.23,0.0,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2024-04-01,10945150.48,10945150.47,0.01,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2024-05-01,11232079.38,11232079.39,0.01,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2024-06-01,9710952.33,9710952.33,0.0,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2024-07-01,10220687.16,10220687.17,0.01,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2024-08-01,10643143.28,10643143.27,0.01,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2024-09-01,11035461.55,11035461.55,0.0,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2024-10-01,11142085.14,11142085.14,0.0,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2024-11-01,11827038.67,11827038.67,0.0,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2024-12-01,12627859.88,12627859.87,0.01,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2025-01-01,10018622.06,10018622.06,0.0,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2025-02-01,11213712.68,11213712.68,0.0,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2025-03-01,12203243.98,12203243.97,0.01,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2025-04-01,12265755.68,12265755.69,0.01,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2025-05-01,11862968.69,11862968.69,0.0,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2025-06-01,11353866.44,11353866.46,0.02,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2025-07-01,11184014.66,11184014.65,0.01,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2025-08-01,10893524.47,10893524.46,0.01,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2025-09-01,11743648.69,11743648.67,0.02,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2025-10-01,12480610.43,12480610.42,0.01,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2025-11-01,13081954.53,13081954.53,0.0,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2025-12-01,13585512.55,13585512.55,0.0,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2026-01-01,11747843.96,11747843.97,0.01,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2026-02-01,12277602.37,12277602.35,0.02,Product-region revenue totals reconcile to monthly P&L,PASS
+Revenue detail to P&L,2026-03-01,13874990.74,13874990.72,0.02,Product-region revenue totals reconcile to monthly P&L,PASS

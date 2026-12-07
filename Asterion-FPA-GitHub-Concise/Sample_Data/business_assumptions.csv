@@ -1,0 +1,12 @@
+assumption_name,assumption_value,frequency_or_unit,business_rationale,model_usage
+Revenue growth,0.085,Annual,Base planning assumption,Revenue growth assumption
+Raw materials as % of revenue,0.335,Monthly,Historical driver; review by procurement,COGS driver
+Direct labour as % of revenue,0.105,Monthly,Production efficiency driver,COGS driver
+Factory overhead as % of revenue,0.095,Monthly,Factory cost driver,COGS driver
+Non-production payroll as % of revenue,0.083,Monthly,Headcount and compensation driver,Operating expense driver
+Non-payroll Opex as % of revenue,0.115,Monthly,Departmental operating cost driver,Operating expense driver
+Depreciation as % of revenue,0.018,Monthly,Planning proxy; later replace with asset register,Depreciation driver
+DSO,45.0,Days,Receivables collection assumption,Working capital
+Inventory days,52.0,Days,Inventory holding assumption,Working capital
+DPO,38.0,Days,Supplier payment assumption,Working capital
+Income tax rate,0.25,Rate,Simplified corporate tax assumption,Tax

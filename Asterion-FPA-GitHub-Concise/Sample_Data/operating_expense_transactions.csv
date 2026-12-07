@@ -1,0 +1,865 @@
+transaction_id,period,financial_year,department_id,department_name,account_code,expense_category,vendor_id,vendor_name,amount_inr,currency,expense_type
+EXP-202304-D01-1,2023-04-01,FY2023-24,D01,Manufacturing,6200,Repairs & Maintenance,V001,Precision Metals India,34166.97,INR,Operating Expense
+EXP-202304-D01-2,2023-04-01,FY2023-24,D01,Manufacturing,6201,Utilities,V002,Industrial Supplies Co,23916.88,INR,Operating Expense
+EXP-202304-D01-3,2023-04-01,FY2023-24,D01,Manufacturing,6202,Safety & Other,V003,TechWorks Systems,10250.09,INR,Operating Expense
+EXP-202304-D02-1,2023-04-01,FY2023-24,D02,Sales & Marketing,6300,Advertising,V002,Industrial Supplies Co,112751.0,INR,Operating Expense
+EXP-202304-D02-2,2023-04-01,FY2023-24,D02,Sales & Marketing,6301,Travel & Sales,V003,TechWorks Systems,87695.22,INR,Operating Expense
+EXP-202304-D02-3,2023-04-01,FY2023-24,D02,Sales & Marketing,6302,Sales Tools,V004,Logistics Partners,50111.56,INR,Operating Expense
+EXP-202304-D03-1,2023-04-01,FY2023-24,D03,Research & Development,6400,Prototype & Testing,V003,TechWorks Systems,100223.11,INR,Operating Expense
+EXP-202304-D03-2,2023-04-01,FY2023-24,D03,Research & Development,6401,Engineering Software,V004,Logistics Partners,45555.96,INR,Operating Expense
+EXP-202304-D03-3,2023-04-01,FY2023-24,D03,Research & Development,6402,Other R&D,V005,Facility Services India,36444.77,INR,Operating Expense
+EXP-202304-D04-1,2023-04-01,FY2023-24,D04,Supply Chain,6500,Freight & Logistics,V004,Logistics Partners,125278.89,INR,Operating Expense
+EXP-202304-D04-2,2023-04-01,FY2023-24,D04,Supply Chain,6501,Warehousing,V005,Facility Services India,56944.95,INR,Operating Expense
+EXP-202304-D04-3,2023-04-01,FY2023-24,D04,Supply Chain,6502,Procurement Support,V006,Professional Services,45555.96,INR,Operating Expense
+EXP-202304-D05-1,2023-04-01,FY2023-24,D05,Finance,6600,Professional Fees,V005,Facility Services India,50111.56,INR,Operating Expense
+EXP-202304-D05-2,2023-04-01,FY2023-24,D05,Finance,6601,Bank & Audit Fees,V006,Professional Services,22777.98,INR,Operating Expense
+EXP-202304-D05-3,2023-04-01,FY2023-24,D05,Finance,6602,Other Finance,V001,Precision Metals India,18222.38,INR,Operating Expense
+EXP-202304-D06-1,2023-04-01,FY2023-24,D06,Human Resources,6700,Recruitment,V006,Professional Services,30750.27,INR,Operating Expense
+EXP-202304-D06-2,2023-04-01,FY2023-24,D06,Human Resources,6701,Training,V001,Precision Metals India,20500.18,INR,Operating Expense
+EXP-202304-D06-3,2023-04-01,FY2023-24,D06,Human Resources,6702,Employee Welfare,V002,Industrial Supplies Co,17083.49,INR,Operating Expense
+EXP-202304-D07-1,2023-04-01,FY2023-24,D07,IT,6800,Software & Cloud,V001,Precision Metals India,62639.45,INR,Operating Expense
+EXP-202304-D07-2,2023-04-01,FY2023-24,D07,IT,6801,Hardware,V002,Industrial Supplies Co,28472.48,INR,Operating Expense
+EXP-202304-D07-3,2023-04-01,FY2023-24,D07,IT,6802,IT Support,V003,TechWorks Systems,22777.98,INR,Operating Expense
+EXP-202304-D08-1,2023-04-01,FY2023-24,D08,Administration,6900,Rent & Facilities,V002,Industrial Supplies Co,75167.34,INR,Operating Expense
+EXP-202304-D08-2,2023-04-01,FY2023-24,D08,Administration,6901,Office Expenses,V003,TechWorks Systems,34166.97,INR,Operating Expense
+EXP-202304-D08-3,2023-04-01,FY2023-24,D08,Administration,6902,Insurance & Other,V004,Logistics Partners,27333.58,INR,Operating Expense
+EXP-202305-D01-1,2023-05-01,FY2023-24,D01,Manufacturing,6200,Repairs & Maintenance,V002,Industrial Supplies Co,35360.31,INR,Operating Expense
+EXP-202305-D01-2,2023-05-01,FY2023-24,D01,Manufacturing,6201,Utilities,V003,TechWorks Systems,24752.22,INR,Operating Expense
+EXP-202305-D01-3,2023-05-01,FY2023-24,D01,Manufacturing,6202,Safety & Other,V004,Logistics Partners,10608.09,INR,Operating Expense
+EXP-202305-D02-1,2023-05-01,FY2023-24,D02,Sales & Marketing,6300,Advertising,V003,TechWorks Systems,116689.03,INR,Operating Expense
+EXP-202305-D02-2,2023-05-01,FY2023-24,D02,Sales & Marketing,6301,Travel & Sales,V004,Logistics Partners,90758.13,INR,Operating Expense
+EXP-202305-D02-3,2023-05-01,FY2023-24,D02,Sales & Marketing,6302,Sales Tools,V005,Facility Services India,51861.79,INR,Operating Expense
+EXP-202305-D03-1,2023-05-01,FY2023-24,D03,Research & Development,6400,Prototype & Testing,V004,Logistics Partners,103723.58,INR,Operating Expense
+EXP-202305-D03-2,2023-05-01,FY2023-24,D03,Research & Development,6401,Engineering Software,V005,Facility Services India,47147.08,INR,Operating Expense
+EXP-202305-D03-3,2023-05-01,FY2023-24,D03,Research & Development,6402,Other R&D,V006,Professional Services,37717.67,INR,Operating Expense
+EXP-202305-D04-1,2023-05-01,FY2023-24,D04,Supply Chain,6500,Freight & Logistics,V005,Facility Services India,129654.47,INR,Operating Expense
+EXP-202305-D04-2,2023-05-01,FY2023-24,D04,Supply Chain,6501,Warehousing,V006,Professional Services,58933.85,INR,Operating Expense
+EXP-202305-D04-3,2023-05-01,FY2023-24,D04,Supply Chain,6502,Procurement Support,V001,Precision Metals India,47147.08,INR,Operating Expense
+EXP-202305-D05-1,2023-05-01,FY2023-24,D05,Finance,6600,Professional Fees,V006,Professional Services,51861.79,INR,Operating Expense
+EXP-202305-D05-2,2023-05-01,FY2023-24,D05,Finance,6601,Bank & Audit Fees,V001,Precision Metals India,23573.54,INR,Operating Expense
+EXP-202305-D05-3,2023-05-01,FY2023-24,D05,Finance,6602,Other Finance,V002,Industrial Supplies Co,18858.83,INR,Operating Expense
+EXP-202305-D06-1,2023-05-01,FY2023-24,D06,Human Resources,6700,Recruitment,V001,Precision Metals India,31824.28,INR,Operating Expense
+EXP-202305-D06-2,2023-05-01,FY2023-24,D06,Human Resources,6701,Training,V002,Industrial Supplies Co,21216.19,INR,Operating Expense
+EXP-202305-D06-3,2023-05-01,FY2023-24,D06,Human Resources,6702,Employee Welfare,V003,TechWorks Systems,17680.16,INR,Operating Expense
+EXP-202305-D07-1,2023-05-01,FY2023-24,D07,IT,6800,Software & Cloud,V002,Industrial Supplies Co,64827.24,INR,Operating Expense
+EXP-202305-D07-2,2023-05-01,FY2023-24,D07,IT,6801,Hardware,V003,TechWorks Systems,29466.93,INR,Operating Expense
+EXP-202305-D07-3,2023-05-01,FY2023-24,D07,IT,6802,IT Support,V004,Logistics Partners,23573.54,INR,Operating Expense
+EXP-202305-D08-1,2023-05-01,FY2023-24,D08,Administration,6900,Rent & Facilities,V003,TechWorks Systems,77792.68,INR,Operating Expense
+EXP-202305-D08-2,2023-05-01,FY2023-24,D08,Administration,6901,Office Expenses,V004,Logistics Partners,35360.31,INR,Operating Expense
+EXP-202305-D08-3,2023-05-01,FY2023-24,D08,Administration,6902,Insurance & Other,V005,Facility Services India,28288.25,INR,Operating Expense
+EXP-202306-D01-1,2023-06-01,FY2023-24,D01,Manufacturing,6200,Repairs & Maintenance,V003,TechWorks Systems,31384.42,INR,Operating Expense
+EXP-202306-D01-2,2023-06-01,FY2023-24,D01,Manufacturing,6201,Utilities,V004,Logistics Partners,21969.1,INR,Operating Expense
+EXP-202306-D01-3,2023-06-01,FY2023-24,D01,Manufacturing,6202,Safety & Other,V005,Facility Services India,9415.33,INR,Operating Expense
+EXP-202306-D02-1,2023-06-01,FY2023-24,D02,Sales & Marketing,6300,Advertising,V004,Logistics Partners,103568.6,INR,Operating Expense
+EXP-202306-D02-2,2023-06-01,FY2023-24,D02,Sales & Marketing,6301,Travel & Sales,V005,Facility Services India,80553.35,INR,Operating Expense
+EXP-202306-D02-3,2023-06-01,FY2023-24,D02,Sales & Marketing,6302,Sales Tools,V006,Professional Services,46030.49,INR,Operating Expense
+EXP-202306-D03-1,2023-06-01,FY2023-24,D03,Research & Development,6400,Prototype & Testing,V005,Facility Services India,92060.98,INR,Operating Expense
+EXP-202306-D03-2,2023-06-01,FY2023-24,D03,Research & Development,6401,Engineering Software,V006,Professional Services,41845.9,INR,Operating Expense
+EXP-202306-D03-3,2023-06-01,FY2023-24,D03,Research & Development,6402,Other R&D,V001,Precision Metals India,33476.72,INR,Operating Expense
+EXP-202306-D04-1,2023-06-01,FY2023-24,D04,Supply Chain,6500,Freight & Logistics,V006,Professional Services,115076.22,INR,Operating Expense
+EXP-202306-D04-2,2023-06-01,FY2023-24,D04,Supply Chain,6501,Warehousing,V001,Precision Metals India,52307.37,INR,Operating Expense
+EXP-202306-D04-3,2023-06-01,FY2023-24,D04,Supply Chain,6502,Procurement Support,V002,Industrial Supplies Co,41845.9,INR,Operating Expense
+EXP-202306-D05-1,2023-06-01,FY2023-24,D05,Finance,6600,Professional Fees,V001,Precision Metals India,46030.49,INR,Operating Expense
+EXP-202306-D05-2,2023-06-01,FY2023-24,D05,Finance,6601,Bank & Audit Fees,V002,Industrial Supplies Co,20922.95,INR,Operating Expense
+EXP-202306-D05-3,2023-06-01,FY2023-24,D05,Finance,6602,Other Finance,V003,TechWorks Systems,16738.36,INR,Operating Expense
+EXP-202306-D06-1,2023-06-01,FY2023-24,D06,Human Resources,6700,Recruitment,V002,Industrial Supplies Co,28245.98,INR,Operating Expense
+EXP-202306-D06-2,2023-06-01,FY2023-24,D06,Human Resources,6701,Training,V003,TechWorks Systems,18830.65,INR,Operating Expense
+EXP-202306-D06-3,2023-06-01,FY2023-24,D06,Human Resources,6702,Employee Welfare,V004,Logistics Partners,15692.21,INR,Operating Expense
+EXP-202306-D07-1,2023-06-01,FY2023-24,D07,IT,6800,Software & Cloud,V003,TechWorks Systems,57538.11,INR,Operating Expense
+EXP-202306-D07-2,2023-06-01,FY2023-24,D07,IT,6801,Hardware,V004,Logistics Partners,26153.69,INR,Operating Expense
+EXP-202306-D07-3,2023-06-01,FY2023-24,D07,IT,6802,IT Support,V005,Facility Services India,20922.95,INR,Operating Expense
+EXP-202306-D08-1,2023-06-01,FY2023-24,D08,Administration,6900,Rent & Facilities,V004,Logistics Partners,69045.73,INR,Operating Expense
+EXP-202306-D08-2,2023-06-01,FY2023-24,D08,Administration,6901,Office Expenses,V005,Facility Services India,31384.42,INR,Operating Expense
+EXP-202306-D08-3,2023-06-01,FY2023-24,D08,Administration,6902,Insurance & Other,V006,Professional Services,25107.54,INR,Operating Expense
+EXP-202307-D01-1,2023-07-01,FY2023-24,D01,Manufacturing,6200,Repairs & Maintenance,V004,Logistics Partners,32727.88,INR,Operating Expense
+EXP-202307-D01-2,2023-07-01,FY2023-24,D01,Manufacturing,6201,Utilities,V005,Facility Services India,22909.51,INR,Operating Expense
+EXP-202307-D01-3,2023-07-01,FY2023-24,D01,Manufacturing,6202,Safety & Other,V006,Professional Services,9818.36,INR,Operating Expense
+EXP-202307-D02-1,2023-07-01,FY2023-24,D02,Sales & Marketing,6300,Advertising,V005,Facility Services India,108002.0,INR,Operating Expense
+EXP-202307-D02-2,2023-07-01,FY2023-24,D02,Sales & Marketing,6301,Travel & Sales,V006,Professional Services,84001.55,INR,Operating Expense
+EXP-202307-D02-3,2023-07-01,FY2023-24,D02,Sales & Marketing,6302,Sales Tools,V001,Precision Metals India,48000.89,INR,Operating Expense
+EXP-202307-D03-1,2023-07-01,FY2023-24,D03,Research & Development,6400,Prototype & Testing,V006,Professional Services,96001.78,INR,Operating Expense
+EXP-202307-D03-2,2023-07-01,FY2023-24,D03,Research & Development,6401,Engineering Software,V001,Precision Metals India,43637.17,INR,Operating Expense
+EXP-202307-D03-3,2023-07-01,FY2023-24,D03,Research & Development,6402,Other R&D,V002,Industrial Supplies Co,34909.74,INR,Operating Expense
+EXP-202307-D04-1,2023-07-01,FY2023-24,D04,Supply Chain,6500,Freight & Logistics,V001,Precision Metals India,120002.22,INR,Operating Expense
+EXP-202307-D04-2,2023-07-01,FY2023-24,D04,Supply Chain,6501,Warehousing,V002,Industrial Supplies Co,54546.46,INR,Operating Expense
+EXP-202307-D04-3,2023-07-01,FY2023-24,D04,Supply Chain,6502,Procurement Support,V003,TechWorks Systems,43637.17,INR,Operating Expense
+EXP-202307-D05-1,2023-07-01,FY2023-24,D05,Finance,6600,Professional Fees,V002,Industrial Supplies Co,48000.89,INR,Operating Expense
+EXP-202307-D05-2,2023-07-01,FY2023-24,D05,Finance,6601,Bank & Audit Fees,V003,TechWorks Systems,21818.59,INR,Operating Expense
+EXP-202307-D05-3,2023-07-01,FY2023-24,D05,Finance,6602,Other Finance,V004,Logistics Partners,17454.87,INR,Operating Expense
+EXP-202307-D06-1,2023-07-01,FY2023-24,D06,Human Resources,6700,Recruitment,V003,TechWorks Systems,29455.09,INR,Operating Expense
+EXP-202307-D06-2,2023-07-01,FY2023-24,D06,Human Resources,6701,Training,V004,Logistics Partners,19636.73,INR,Operating Expense
+EXP-202307-D06-3,2023-07-01,FY2023-24,D06,Human Resources,6702,Employee Welfare,V005,Facility Services India,16363.94,INR,Operating Expense
+EXP-202307-D07-1,2023-07-01,FY2023-24,D07,IT,6800,Software & Cloud,V004,Logistics Partners,60001.11,INR,Operating Expense
+EXP-202307-D07-2,2023-07-01,FY2023-24,D07,IT,6801,Hardware,V005,Facility Services India,27273.23,INR,Operating Expense
+EXP-202307-D07-3,2023-07-01,FY2023-24,D07,IT,6802,IT Support,V006,Professional Services,21818.59,INR,Operating Expense
+EXP-202307-D08-1,2023-07-01,FY2023-24,D08,Administration,6900,Rent & Facilities,V005,Facility Services India,72001.33,INR,Operating Expense
+EXP-202307-D08-2,2023-07-01,FY2023-24,D08,Administration,6901,Office Expenses,V006,Professional Services,32727.88,INR,Operating Expense
+EXP-202307-D08-3,2023-07-01,FY2023-24,D08,Administration,6902,Insurance & Other,V001,Precision Metals India,26182.3,INR,Operating Expense
+EXP-202308-D01-1,2023-08-01,FY2023-24,D01,Manufacturing,6200,Repairs & Maintenance,V005,Facility Services India,34992.01,INR,Operating Expense
+EXP-202308-D01-2,2023-08-01,FY2023-24,D01,Manufacturing,6201,Utilities,V006,Professional Services,24494.4,INR,Operating Expense
+EXP-202308-D01-3,2023-08-01,FY2023-24,D01,Manufacturing,6202,Safety & Other,V001,Precision Metals India,10497.6,INR,Operating Expense
+EXP-202308-D02-1,2023-08-01,FY2023-24,D02,Sales & Marketing,6300,Advertising,V006,Professional Services,115473.62,INR,Operating Expense
+EXP-202308-D02-2,2023-08-01,FY2023-24,D02,Sales & Marketing,6301,Travel & Sales,V001,Precision Metals India,89812.82,INR,Operating Expense
+EXP-202308-D02-3,2023-08-01,FY2023-24,D02,Sales & Marketing,6302,Sales Tools,V002,Industrial Supplies Co,51321.61,INR,Operating Expense
+EXP-202308-D03-1,2023-08-01,FY2023-24,D03,Research & Development,6400,Prototype & Testing,V001,Precision Metals India,102643.22,INR,Operating Expense
+EXP-202308-D03-2,2023-08-01,FY2023-24,D03,Research & Development,6401,Engineering Software,V002,Industrial Supplies Co,46656.01,INR,Operating Expense
+EXP-202308-D03-3,2023-08-01,FY2023-24,D03,Research & Development,6402,Other R&D,V003,TechWorks Systems,37324.81,INR,Operating Expense
+EXP-202308-D04-1,2023-08-01,FY2023-24,D04,Supply Chain,6500,Freight & Logistics,V002,Industrial Supplies Co,128304.02,INR,Operating Expense
+EXP-202308-D04-2,2023-08-01,FY2023-24,D04,Supply Chain,6501,Warehousing,V003,TechWorks Systems,58320.01,INR,Operating Expense
+EXP-202308-D04-3,2023-08-01,FY2023-24,D04,Supply Chain,6502,Procurement Support,V004,Logistics Partners,46656.01,INR,Operating Expense
+EXP-202308-D05-1,2023-08-01,FY2023-24,D05,Finance,6600,Professional Fees,V003,TechWorks Systems,51321.61,INR,Operating Expense
+EXP-202308-D05-2,2023-08-01,FY2023-24,D05,Finance,6601,Bank & Audit Fees,V004,Logistics Partners,23328.0,INR,Operating Expense
+EXP-202308-D05-3,2023-08-01,FY2023-24,D05,Finance,6602,Other Finance,V005,Facility Services India,18662.4,INR,Operating Expense
+EXP-202308-D06-1,2023-08-01,FY2023-24,D06,Human Resources,6700,Recruitment,V004,Logistics Partners,31492.81,INR,Operating Expense
+EXP-202308-D06-2,2023-08-01,FY2023-24,D06,Human Resources,6701,Training,V005,Facility Services India,20995.2,INR,Operating Expense
+EXP-202308-D06-3,2023-08-01,FY2023-24,D06,Human Resources,6702,Employee Welfare,V006,Professional Services,17496.0,INR,Operating Expense
+EXP-202308-D07-1,2023-08-01,FY2023-24,D07,IT,6800,Software & Cloud,V005,Facility Services India,64152.01,INR,Operating Expense
+EXP-202308-D07-2,2023-08-01,FY2023-24,D07,IT,6801,Hardware,V006,Professional Services,29160.01,INR,Operating Expense
+EXP-202308-D07-3,2023-08-01,FY2023-24,D07,IT,6802,IT Support,V001,Precision Metals India,23328.0,INR,Operating Expense
+EXP-202308-D08-1,2023-08-01,FY2023-24,D08,Administration,6900,Rent & Facilities,V006,Professional Services,76982.41,INR,Operating Expense
+EXP-202308-D08-2,2023-08-01,FY2023-24,D08,Administration,6901,Office Expenses,V001,Precision Metals India,34992.01,INR,Operating Expense
+EXP-202308-D08-3,2023-08-01,FY2023-24,D08,Administration,6902,Insurance & Other,V002,Industrial Supplies Co,27993.61,INR,Operating Expense
+EXP-202309-D01-1,2023-09-01,FY2023-24,D01,Manufacturing,6200,Repairs & Maintenance,V006,Professional Services,34995.41,INR,Operating Expense
+EXP-202309-D01-2,2023-09-01,FY2023-24,D01,Manufacturing,6201,Utilities,V001,Precision Metals India,24496.79,INR,Operating Expense
+EXP-202309-D01-3,2023-09-01,FY2023-24,D01,Manufacturing,6202,Safety & Other,V002,Industrial Supplies Co,10498.62,INR,Operating Expense
+EXP-202309-D02-1,2023-09-01,FY2023-24,D02,Sales & Marketing,6300,Advertising,V001,Precision Metals India,115484.85,INR,Operating Expense
+EXP-202309-D02-2,2023-09-01,FY2023-24,D02,Sales & Marketing,6301,Travel & Sales,V002,Industrial Supplies Co,89821.55,INR,Operating Expense
+EXP-202309-D02-3,2023-09-01,FY2023-24,D02,Sales & Marketing,6302,Sales Tools,V003,TechWorks Systems,51326.6,INR,Operating Expense
+EXP-202309-D03-1,2023-09-01,FY2023-24,D03,Research & Development,6400,Prototype & Testing,V002,Industrial Supplies Co,102653.2,INR,Operating Expense
+EXP-202309-D03-2,2023-09-01,FY2023-24,D03,Research & Development,6401,Engineering Software,V003,TechWorks Systems,46660.55,INR,Operating Expense
+EXP-202309-D03-3,2023-09-01,FY2023-24,D03,Research & Development,6402,Other R&D,V004,Logistics Partners,37328.44,INR,Operating Expense
+EXP-202309-D04-1,2023-09-01,FY2023-24,D04,Supply Chain,6500,Freight & Logistics,V003,TechWorks Systems,128316.5,INR,Operating Expense
+EXP-202309-D04-2,2023-09-01,FY2023-24,D04,Supply Chain,6501,Warehousing,V004,Logistics Partners,58325.68,INR,Operating Expense
+EXP-202309-D04-3,2023-09-01,FY2023-24,D04,Supply Chain,6502,Procurement Support,V005,Facility Services India,46660.55,INR,Operating Expense
+EXP-202309-D05-1,2023-09-01,FY2023-24,D05,Finance,6600,Professional Fees,V004,Logistics Partners,51326.6,INR,Operating Expense
+EXP-202309-D05-2,2023-09-01,FY2023-24,D05,Finance,6601,Bank & Audit Fees,V005,Facility Services India,23330.27,INR,Operating Expense
+EXP-202309-D05-3,2023-09-01,FY2023-24,D05,Finance,6602,Other Finance,V006,Professional Services,18664.22,INR,Operating Expense
+EXP-202309-D06-1,2023-09-01,FY2023-24,D06,Human Resources,6700,Recruitment,V005,Facility Services India,31495.87,INR,Operating Expense
+EXP-202309-D06-2,2023-09-01,FY2023-24,D06,Human Resources,6701,Training,V006,Professional Services,20997.25,INR,Operating Expense
+EXP-202309-D06-3,2023-09-01,FY2023-24,D06,Human Resources,6702,Employee Welfare,V001,Precision Metals India,17497.7,INR,Operating Expense
+EXP-202309-D07-1,2023-09-01,FY2023-24,D07,IT,6800,Software & Cloud,V006,Professional Services,64158.25,INR,Operating Expense
+EXP-202309-D07-2,2023-09-01,FY2023-24,D07,IT,6801,Hardware,V001,Precision Metals India,29162.84,INR,Operating Expense
+EXP-202309-D07-3,2023-09-01,FY2023-24,D07,IT,6802,IT Support,V002,Industrial Supplies Co,23330.27,INR,Operating Expense
+EXP-202309-D08-1,2023-09-01,FY2023-24,D08,Administration,6900,Rent & Facilities,V001,Precision Metals India,76989.9,INR,Operating Expense
+EXP-202309-D08-2,2023-09-01,FY2023-24,D08,Administration,6901,Office Expenses,V002,Industrial Supplies Co,34995.41,INR,Operating Expense
+EXP-202309-D08-3,2023-09-01,FY2023-24,D08,Administration,6902,Insurance & Other,V003,TechWorks Systems,27996.33,INR,Operating Expense
+EXP-202310-D01-1,2023-10-01,FY2023-24,D01,Manufacturing,6200,Repairs & Maintenance,V001,Precision Metals India,37316.51,INR,Operating Expense
+EXP-202310-D01-2,2023-10-01,FY2023-24,D01,Manufacturing,6201,Utilities,V002,Industrial Supplies Co,26121.56,INR,Operating Expense
+EXP-202310-D01-3,2023-10-01,FY2023-24,D01,Manufacturing,6202,Safety & Other,V003,TechWorks Systems,11194.95,INR,Operating Expense
+EXP-202310-D02-1,2023-10-01,FY2023-24,D02,Sales & Marketing,6300,Advertising,V002,Industrial Supplies Co,123144.49,INR,Operating Expense
+EXP-202310-D02-2,2023-10-01,FY2023-24,D02,Sales & Marketing,6301,Travel & Sales,V003,TechWorks Systems,95779.05,INR,Operating Expense
+EXP-202310-D02-3,2023-10-01,FY2023-24,D02,Sales & Marketing,6302,Sales Tools,V004,Logistics Partners,54730.88,INR,Operating Expense
+EXP-202310-D03-1,2023-10-01,FY2023-24,D03,Research & Development,6400,Prototype & Testing,V003,TechWorks Systems,109461.77,INR,Operating Expense
+EXP-202310-D03-2,2023-10-01,FY2023-24,D03,Research & Development,6401,Engineering Software,V004,Logistics Partners,49755.35,INR,Operating Expense
+EXP-202310-D03-3,2023-10-01,FY2023-24,D03,Research & Development,6402,Other R&D,V005,Facility Services India,39804.28,INR,Operating Expense
+EXP-202310-D04-1,2023-10-01,FY2023-24,D04,Supply Chain,6500,Freight & Logistics,V004,Logistics Partners,136827.21,INR,Operating Expense
+EXP-202310-D04-2,2023-10-01,FY2023-24,D04,Supply Chain,6501,Warehousing,V005,Facility Services India,62194.19,INR,Operating Expense
+EXP-202310-D04-3,2023-10-01,FY2023-24,D04,Supply Chain,6502,Procurement Support,V006,Professional Services,49755.35,INR,Operating Expense
+EXP-202310-D05-1,2023-10-01,FY2023-24,D05,Finance,6600,Professional Fees,V005,Facility Services India,54730.88,INR,Operating Expense
+EXP-202310-D05-2,2023-10-01,FY2023-24,D05,Finance,6601,Bank & Audit Fees,V006,Professional Services,24877.67,INR,Operating Expense
+EXP-202310-D05-3,2023-10-01,FY2023-24,D05,Finance,6602,Other Finance,V001,Precision Metals India,19902.14,INR,Operating Expense
+EXP-202310-D06-1,2023-10-01,FY2023-24,D06,Human Resources,6700,Recruitment,V006,Professional Services,33584.86,INR,Operating Expense
+EXP-202310-D06-2,2023-10-01,FY2023-24,D06,Human Resources,6701,Training,V001,Precision Metals India,22389.91,INR,Operating Expense
+EXP-202310-D06-3,2023-10-01,FY2023-24,D06,Human Resources,6702,Employee Welfare,V002,Industrial Supplies Co,18658.26,INR,Operating Expense
+EXP-202310-D07-1,2023-10-01,FY2023-24,D07,IT,6800,Software & Cloud,V001,Precision Metals India,68413.6,INR,Operating Expense
+EXP-202310-D07-2,2023-10-01,FY2023-24,D07,IT,6801,Hardware,V002,Industrial Supplies Co,31097.09,INR,Operating Expense
+EXP-202310-D07-3,2023-10-01,FY2023-24,D07,IT,6802,IT Support,V003,TechWorks Systems,24877.67,INR,Operating Expense
+EXP-202310-D08-1,2023-10-01,FY2023-24,D08,Administration,6900,Rent & Facilities,V002,Industrial Supplies Co,82096.33,INR,Operating Expense
+EXP-202310-D08-2,2023-10-01,FY2023-24,D08,Administration,6901,Office Expenses,V003,TechWorks Systems,37316.51,INR,Operating Expense
+EXP-202310-D08-3,2023-10-01,FY2023-24,D08,Administration,6902,Insurance & Other,V004,Logistics Partners,29853.21,INR,Operating Expense
+EXP-202311-D01-1,2023-11-01,FY2023-24,D01,Manufacturing,6200,Repairs & Maintenance,V002,Industrial Supplies Co,36848.43,INR,Operating Expense
+EXP-202311-D01-2,2023-11-01,FY2023-24,D01,Manufacturing,6201,Utilities,V003,TechWorks Systems,25793.9,INR,Operating Expense
+EXP-202311-D01-3,2023-11-01,FY2023-24,D01,Manufacturing,6202,Safety & Other,V004,Logistics Partners,11054.53,INR,Operating Expense
+EXP-202311-D02-1,2023-11-01,FY2023-24,D02,Sales & Marketing,6300,Advertising,V003,TechWorks Systems,121599.81,INR,Operating Expense
+EXP-202311-D02-2,2023-11-01,FY2023-24,D02,Sales & Marketing,6301,Travel & Sales,V004,Logistics Partners,94577.63,INR,Operating Expense
+EXP-202311-D02-3,2023-11-01,FY2023-24,D02,Sales & Marketing,6302,Sales Tools,V005,Facility Services India,54044.36,INR,Operating Expense
+EXP-202311-D03-1,2023-11-01,FY2023-24,D03,Research & Development,6400,Prototype & Testing,V004,Logistics Partners,108088.72,INR,Operating Expense
+EXP-202311-D03-2,2023-11-01,FY2023-24,D03,Research & Development,6401,Engineering Software,V005,Facility Services India,49131.24,INR,Operating Expense
+EXP-202311-D03-3,2023-11-01,FY2023-24,D03,Research & Development,6402,Other R&D,V006,Professional Services,39304.99,INR,Operating Expense
+EXP-202311-D04-1,2023-11-01,FY2023-24,D04,Supply Chain,6500,Freight & Logistics,V005,Facility Services India,135110.9,INR,Operating Expense
+EXP-202311-D04-2,2023-11-01,FY2023-24,D04,Supply Chain,6501,Warehousing,V006,Professional Services,61414.04,INR,Operating Expense
+EXP-202311-D04-3,2023-11-01,FY2023-24,D04,Supply Chain,6502,Procurement Support,V001,Precision Metals India,49131.24,INR,Operating Expense
+EXP-202311-D05-1,2023-11-01,FY2023-24,D05,Finance,6600,Professional Fees,V006,Professional Services,54044.36,INR,Operating Expense
+EXP-202311-D05-2,2023-11-01,FY2023-24,D05,Finance,6601,Bank & Audit Fees,V001,Precision Metals India,24565.62,INR,Operating Expense
+EXP-202311-D05-3,2023-11-01,FY2023-24,D05,Finance,6602,Other Finance,V002,Industrial Supplies Co,19652.49,INR,Operating Expense
+EXP-202311-D06-1,2023-11-01,FY2023-24,D06,Human Resources,6700,Recruitment,V001,Precision Metals India,33163.58,INR,Operating Expense
+EXP-202311-D06-2,2023-11-01,FY2023-24,D06,Human Resources,6701,Training,V002,Industrial Supplies Co,22109.06,INR,Operating Expense
+EXP-202311-D06-3,2023-11-01,FY2023-24,D06,Human Resources,6702,Employee Welfare,V003,TechWorks Systems,18424.21,INR,Operating Expense
+EXP-202311-D07-1,2023-11-01,FY2023-24,D07,IT,6800,Software & Cloud,V002,Industrial Supplies Co,67555.45,INR,Operating Expense
+EXP-202311-D07-2,2023-11-01,FY2023-24,D07,IT,6801,Hardware,V003,TechWorks Systems,30707.02,INR,Operating Expense
+EXP-202311-D07-3,2023-11-01,FY2023-24,D07,IT,6802,IT Support,V004,Logistics Partners,24565.62,INR,Operating Expense
+EXP-202311-D08-1,2023-11-01,FY2023-24,D08,Administration,6900,Rent & Facilities,V003,TechWorks Systems,81066.54,INR,Operating Expense
+EXP-202311-D08-2,2023-11-01,FY2023-24,D08,Administration,6901,Office Expenses,V004,Logistics Partners,36848.43,INR,Operating Expense
+EXP-202311-D08-3,2023-11-01,FY2023-24,D08,Administration,6902,Insurance & Other,V005,Facility Services India,29478.74,INR,Operating Expense
+EXP-202312-D01-1,2023-12-01,FY2023-24,D01,Manufacturing,6200,Repairs & Maintenance,V003,TechWorks Systems,40547.4,INR,Operating Expense
+EXP-202312-D01-2,2023-12-01,FY2023-24,D01,Manufacturing,6201,Utilities,V004,Logistics Partners,28383.18,INR,Operating Expense
+EXP-202312-D01-3,2023-12-01,FY2023-24,D01,Manufacturing,6202,Safety & Other,V005,Facility Services India,12164.22,INR,Operating Expense
+EXP-202312-D02-1,2023-12-01,FY2023-24,D02,Sales & Marketing,6300,Advertising,V004,Logistics Partners,133806.43,INR,Operating Expense
+EXP-202312-D02-2,2023-12-01,FY2023-24,D02,Sales & Marketing,6301,Travel & Sales,V005,Facility Services India,104071.67,INR,Operating Expense
+EXP-202312-D02-3,2023-12-01,FY2023-24,D02,Sales & Marketing,6302,Sales Tools,V006,Professional Services,59469.52,INR,Operating Expense
+EXP-202312-D03-1,2023-12-01,FY2023-24,D03,Research & Development,6400,Prototype & Testing,V005,Facility Services India,118939.05,INR,Operating Expense
+EXP-202312-D03-2,2023-12-01,FY2023-24,D03,Research & Development,6401,Engineering Software,V006,Professional Services,54063.2,INR,Operating Expense
+EXP-202312-D03-3,2023-12-01,FY2023-24,D03,Research & Development,6402,Other R&D,V001,Precision Metals India,43250.56,INR,Operating Expense
+EXP-202312-D04-1,2023-12-01,FY2023-24,D04,Supply Chain,6500,Freight & Logistics,V006,Professional Services,148673.81,INR,Operating Expense
+EXP-202312-D04-2,2023-12-01,FY2023-24,D04,Supply Chain,6501,Warehousing,V001,Precision Metals India,67579.0,INR,Operating Expense
+EXP-202312-D04-3,2023-12-01,FY2023-24,D04,Supply Chain,6502,Procurement Support,V002,Industrial Supplies Co,54063.2,INR,Operating Expense
+EXP-202312-D05-1,2023-12-01,FY2023-24,D05,Finance,6600,Professional Fees,V001,Precision Metals India,59469.52,INR,Operating Expense
+EXP-202312-D05-2,2023-12-01,FY2023-24,D05,Finance,6601,Bank & Audit Fees,V002,Industrial Supplies Co,27031.6,INR,Operating Expense
+EXP-202312-D05-3,2023-12-01,FY2023-24,D05,Finance,6602,Other Finance,V003,TechWorks Systems,21625.28,INR,Operating Expense
+EXP-202312-D06-1,2023-12-01,FY2023-24,D06,Human Resources,6700,Recruitment,V002,Industrial Supplies Co,36492.66,INR,Operating Expense
+EXP-202312-D06-2,2023-12-01,FY2023-24,D06,Human Resources,6701,Training,V003,TechWorks Systems,24328.44,INR,Operating Expense
+EXP-202312-D06-3,2023-12-01,FY2023-24,D06,Human Resources,6702,Employee Welfare,V004,Logistics Partners,20273.7,INR,Operating Expense
+EXP-202312-D07-1,2023-12-01,FY2023-24,D07,IT,6800,Software & Cloud,V003,TechWorks Systems,74336.9,INR,Operating Expense
+EXP-202312-D07-2,2023-12-01,FY2023-24,D07,IT,6801,Hardware,V004,Logistics Partners,33789.5,INR,Operating Expense
+EXP-202312-D07-3,2023-12-01,FY2023-24,D07,IT,6802,IT Support,V005,Facility Services India,27031.6,INR,Operating Expense
+EXP-202312-D08-1,2023-12-01,FY2023-24,D08,Administration,6900,Rent & Facilities,V004,Logistics Partners,89204.29,INR,Operating Expense
+EXP-202312-D08-2,2023-12-01,FY2023-24,D08,Administration,6901,Office Expenses,V005,Facility Services India,40547.4,INR,Operating Expense
+EXP-202312-D08-3,2023-12-01,FY2023-24,D08,Administration,6902,Insurance & Other,V006,Professional Services,32437.92,INR,Operating Expense
+EXP-202401-D01-1,2024-01-01,FY2023-24,D01,Manufacturing,6200,Repairs & Maintenance,V004,Logistics Partners,33608.91,INR,Operating Expense
+EXP-202401-D01-2,2024-01-01,FY2023-24,D01,Manufacturing,6201,Utilities,V005,Facility Services India,23526.24,INR,Operating Expense
+EXP-202401-D01-3,2024-01-01,FY2023-24,D01,Manufacturing,6202,Safety & Other,V006,Professional Services,10082.67,INR,Operating Expense
+EXP-202401-D02-1,2024-01-01,FY2023-24,D02,Sales & Marketing,6300,Advertising,V005,Facility Services India,110909.4,INR,Operating Expense
+EXP-202401-D02-2,2024-01-01,FY2023-24,D02,Sales & Marketing,6301,Travel & Sales,V006,Professional Services,86262.86,INR,Operating Expense
+EXP-202401-D02-3,2024-01-01,FY2023-24,D02,Sales & Marketing,6302,Sales Tools,V001,Precision Metals India,49293.07,INR,Operating Expense
+EXP-202401-D03-1,2024-01-01,FY2023-24,D03,Research & Development,6400,Prototype & Testing,V006,Professional Services,98586.13,INR,Operating Expense
+EXP-202401-D03-2,2024-01-01,FY2023-24,D03,Research & Development,6401,Engineering Software,V001,Precision Metals India,44811.88,INR,Operating Expense
+EXP-202401-D03-3,2024-01-01,FY2023-24,D03,Research & Development,6402,Other R&D,V002,Industrial Supplies Co,35849.5,INR,Operating Expense
+EXP-202401-D04-1,2024-01-01,FY2023-24,D04,Supply Chain,6500,Freight & Logistics,V001,Precision Metals India,123232.66,INR,Operating Expense
+EXP-202401-D04-2,2024-01-01,FY2023-24,D04,Supply Chain,6501,Warehousing,V002,Industrial Supplies Co,56014.85,INR,Operating Expense
+EXP-202401-D04-3,2024-01-01,FY2023-24,D04,Supply Chain,6502,Procurement Support,V003,TechWorks Systems,44811.88,INR,Operating Expense
+EXP-202401-D05-1,2024-01-01,FY2023-24,D05,Finance,6600,Professional Fees,V002,Industrial Supplies Co,49293.07,INR,Operating Expense
+EXP-202401-D05-2,2024-01-01,FY2023-24,D05,Finance,6601,Bank & Audit Fees,V003,TechWorks Systems,22405.94,INR,Operating Expense
+EXP-202401-D05-3,2024-01-01,FY2023-24,D05,Finance,6602,Other Finance,V004,Logistics Partners,17924.75,INR,Operating Expense
+EXP-202401-D06-1,2024-01-01,FY2023-24,D06,Human Resources,6700,Recruitment,V003,TechWorks Systems,30248.02,INR,Operating Expense
+EXP-202401-D06-2,2024-01-01,FY2023-24,D06,Human Resources,6701,Training,V004,Logistics Partners,20165.34,INR,Operating Expense
+EXP-202401-D06-3,2024-01-01,FY2023-24,D06,Human Resources,6702,Employee Welfare,V005,Facility Services India,16804.45,INR,Operating Expense
+EXP-202401-D07-1,2024-01-01,FY2023-24,D07,IT,6800,Software & Cloud,V004,Logistics Partners,61616.33,INR,Operating Expense
+EXP-202401-D07-2,2024-01-01,FY2023-24,D07,IT,6801,Hardware,V005,Facility Services India,28007.42,INR,Operating Expense
+EXP-202401-D07-3,2024-01-01,FY2023-24,D07,IT,6802,IT Support,V006,Professional Services,22405.94,INR,Operating Expense
+EXP-202401-D08-1,2024-01-01,FY2023-24,D08,Administration,6900,Rent & Facilities,V005,Facility Services India,73939.6,INR,Operating Expense
+EXP-202401-D08-2,2024-01-01,FY2023-24,D08,Administration,6901,Office Expenses,V006,Professional Services,33608.91,INR,Operating Expense
+EXP-202401-D08-3,2024-01-01,FY2023-24,D08,Administration,6902,Insurance & Other,V001,Precision Metals India,26887.13,INR,Operating Expense
+EXP-202402-D01-1,2024-02-01,FY2023-24,D01,Manufacturing,6200,Repairs & Maintenance,V005,Facility Services India,34791.61,INR,Operating Expense
+EXP-202402-D01-2,2024-02-01,FY2023-24,D01,Manufacturing,6201,Utilities,V006,Professional Services,24354.13,INR,Operating Expense
+EXP-202402-D01-3,2024-02-01,FY2023-24,D01,Manufacturing,6202,Safety & Other,V001,Precision Metals India,10437.48,INR,Operating Expense
+EXP-202402-D02-1,2024-02-01,FY2023-24,D02,Sales & Marketing,6300,Advertising,V006,Professional Services,114812.32,INR,Operating Expense
+EXP-202402-D02-2,2024-02-01,FY2023-24,D02,Sales & Marketing,6301,Travel & Sales,V001,Precision Metals India,89298.47,INR,Operating Expense
+EXP-202402-D02-3,2024-02-01,FY2023-24,D02,Sales & Marketing,6302,Sales Tools,V002,Industrial Supplies Co,51027.7,INR,Operating Expense
+EXP-202402-D03-1,2024-02-01,FY2023-24,D03,Research & Development,6400,Prototype & Testing,V001,Precision Metals India,102055.4,INR,Operating Expense
+EXP-202402-D03-2,2024-02-01,FY2023-24,D03,Research & Development,6401,Engineering Software,V002,Industrial Supplies Co,46388.82,INR,Operating Expense
+EXP-202402-D03-3,2024-02-01,FY2023-24,D03,Research & Development,6402,Other R&D,V003,TechWorks Systems,37111.05,INR,Operating Expense
+EXP-202402-D04-1,2024-02-01,FY2023-24,D04,Supply Chain,6500,Freight & Logistics,V002,Industrial Supplies Co,127569.25,INR,Operating Expense
+EXP-202402-D04-2,2024-02-01,FY2023-24,D04,Supply Chain,6501,Warehousing,V003,TechWorks Systems,57986.02,INR,Operating Expense
+EXP-202402-D04-3,2024-02-01,FY2023-24,D04,Supply Chain,6502,Procurement Support,V004,Logistics Partners,46388.82,INR,Operating Expense
+EXP-202402-D05-1,2024-02-01,FY2023-24,D05,Finance,6600,Professional Fees,V003,TechWorks Systems,51027.7,INR,Operating Expense
+EXP-202402-D05-2,2024-02-01,FY2023-24,D05,Finance,6601,Bank & Audit Fees,V004,Logistics Partners,23194.41,INR,Operating Expense
+EXP-202402-D05-3,2024-02-01,FY2023-24,D05,Finance,6602,Other Finance,V005,Facility Services India,18555.53,INR,Operating Expense
+EXP-202402-D06-1,2024-02-01,FY2023-24,D06,Human Resources,6700,Recruitment,V004,Logistics Partners,31312.45,INR,Operating Expense
+EXP-202402-D06-2,2024-02-01,FY2023-24,D06,Human Resources,6701,Training,V005,Facility Services India,20874.97,INR,Operating Expense
+EXP-202402-D06-3,2024-02-01,FY2023-24,D06,Human Resources,6702,Employee Welfare,V006,Professional Services,17395.81,INR,Operating Expense
+EXP-202402-D07-1,2024-02-01,FY2023-24,D07,IT,6800,Software & Cloud,V005,Facility Services India,63784.62,INR,Operating Expense
+EXP-202402-D07-2,2024-02-01,FY2023-24,D07,IT,6801,Hardware,V006,Professional Services,28993.01,INR,Operating Expense
+EXP-202402-D07-3,2024-02-01,FY2023-24,D07,IT,6802,IT Support,V001,Precision Metals India,23194.41,INR,Operating Expense
+EXP-202402-D08-1,2024-02-01,FY2023-24,D08,Administration,6900,Rent & Facilities,V006,Professional Services,76541.55,INR,Operating Expense
+EXP-202402-D08-2,2024-02-01,FY2023-24,D08,Administration,6901,Office Expenses,V001,Precision Metals India,34791.61,INR,Operating Expense
+EXP-202402-D08-3,2024-02-01,FY2023-24,D08,Administration,6902,Insurance & Other,V002,Industrial Supplies Co,27833.29,INR,Operating Expense
+EXP-202403-D01-1,2024-03-01,FY2023-24,D01,Manufacturing,6200,Repairs & Maintenance,V006,Professional Services,37343.13,INR,Operating Expense
+EXP-202403-D01-2,2024-03-01,FY2023-24,D01,Manufacturing,6201,Utilities,V001,Precision Metals India,26140.19,INR,Operating Expense
+EXP-202403-D01-3,2024-03-01,FY2023-24,D01,Manufacturing,6202,Safety & Other,V002,Industrial Supplies Co,11202.94,INR,Operating Expense
+EXP-202403-D02-1,2024-03-01,FY2023-24,D02,Sales & Marketing,6300,Advertising,V001,Precision Metals India,123232.34,INR,Operating Expense
+EXP-202403-D02-2,2024-03-01,FY2023-24,D02,Sales & Marketing,6301,Travel & Sales,V002,Industrial Supplies Co,95847.38,INR,Operating Expense
+EXP-202403-D02-3,2024-03-01,FY2023-24,D02,Sales & Marketing,6302,Sales Tools,V003,TechWorks Systems,54769.93,INR,Operating Expense
+EXP-202403-D03-1,2024-03-01,FY2023-24,D03,Research & Development,6400,Prototype & Testing,V002,Industrial Supplies Co,109539.86,INR,Operating Expense
+EXP-202403-D03-2,2024-03-01,FY2023-24,D03,Research & Development,6401,Engineering Software,V003,TechWorks Systems,49790.84,INR,Operating Expense
+EXP-202403-D03-3,2024-03-01,FY2023-24,D03,Research & Development,6402,Other R&D,V004,Logistics Partners,39832.68,INR,Operating Expense
+EXP-202403-D04-1,2024-03-01,FY2023-24,D04,Supply Chain,6500,Freight & Logistics,V003,TechWorks Systems,136924.82,INR,Operating Expense
+EXP-202403-D04-2,2024-03-01,FY2023-24,D04,Supply Chain,6501,Warehousing,V004,Logistics Partners,62238.56,INR,Operating Expense
+EXP-202403-D04-3,2024-03-01,FY2023-24,D04,Supply Chain,6502,Procurement Support,V005,Facility Services India,49790.84,INR,Operating Expense
+EXP-202403-D05-1,2024-03-01,FY2023-24,D05,Finance,6600,Professional Fees,V004,Logistics Partners,54769.93,INR,Operating Expense
+EXP-202403-D05-2,2024-03-01,FY2023-24,D05,Finance,6601,Bank & Audit Fees,V005,Facility Services India,24895.42,INR,Operating Expense
+EXP-202403-D05-3,2024-03-01,FY2023-24,D05,Finance,6602,Other Finance,V006,Professional Services,19916.34,INR,Operating Expense
+EXP-202403-D06-1,2024-03-01,FY2023-24,D06,Human Resources,6700,Recruitment,V005,Facility Services India,33608.82,INR,Operating Expense
+EXP-202403-D06-2,2024-03-01,FY2023-24,D06,Human Resources,6701,Training,V006,Professional Services,22405.88,INR,Operating Expense
+EXP-202403-D06-3,2024-03-01,FY2023-24,D06,Human Resources,6702,Employee Welfare,V001,Precision Metals India,18671.57,INR,Operating Expense
+EXP-202403-D07-1,2024-03-01,FY2023-24,D07,IT,6800,Software & Cloud,V006,Professional Services,68462.41,INR,Operating Expense
+EXP-202403-D07-2,2024-03-01,FY2023-24,D07,IT,6801,Hardware,V001,Precision Metals India,31119.28,INR,Operating Expense
+EXP-202403-D07-3,2024-03-01,FY2023-24,D07,IT,6802,IT Support,V002,Industrial Supplies Co,24895.42,INR,Operating Expense
+EXP-202403-D08-1,2024-03-01,FY2023-24,D08,Administration,6900,Rent & Facilities,V001,Precision Metals India,82154.89,INR,Operating Expense
+EXP-202403-D08-2,2024-03-01,FY2023-24,D08,Administration,6901,Office Expenses,V002,Industrial Supplies Co,37343.13,INR,Operating Expense
+EXP-202403-D08-3,2024-03-01,FY2023-24,D08,Administration,6902,Insurance & Other,V003,TechWorks Systems,29874.51,INR,Operating Expense
+EXP-202404-D01-1,2024-04-01,FY2024-25,D01,Manufacturing,6200,Repairs & Maintenance,V001,Precision Metals India,38569.03,INR,Operating Expense
+EXP-202404-D01-2,2024-04-01,FY2024-25,D01,Manufacturing,6201,Utilities,V002,Industrial Supplies Co,26998.32,INR,Operating Expense
+EXP-202404-D01-3,2024-04-01,FY2024-25,D01,Manufacturing,6202,Safety & Other,V003,TechWorks Systems,11570.71,INR,Operating Expense
+EXP-202404-D02-1,2024-04-01,FY2024-25,D02,Sales & Marketing,6300,Advertising,V002,Industrial Supplies Co,127277.8,INR,Operating Expense
+EXP-202404-D02-2,2024-04-01,FY2024-25,D02,Sales & Marketing,6301,Travel & Sales,V003,TechWorks Systems,98993.85,INR,Operating Expense
+EXP-202404-D02-3,2024-04-01,FY2024-25,D02,Sales & Marketing,6302,Sales Tools,V004,Logistics Partners,56567.91,INR,Operating Expense
+EXP-202404-D03-1,2024-04-01,FY2024-25,D03,Research & Development,6400,Prototype & Testing,V003,TechWorks Systems,113135.82,INR,Operating Expense
+EXP-202404-D03-2,2024-04-01,FY2024-25,D03,Research & Development,6401,Engineering Software,V004,Logistics Partners,51425.37,INR,Operating Expense
+EXP-202404-D03-3,2024-04-01,FY2024-25,D03,Research & Development,6402,Other R&D,V005,Facility Services India,41140.3,INR,Operating Expense
+EXP-202404-D04-1,2024-04-01,FY2024-25,D04,Supply Chain,6500,Freight & Logistics,V004,Logistics Partners,141419.78,INR,Operating Expense
+EXP-202404-D04-2,2024-04-01,FY2024-25,D04,Supply Chain,6501,Warehousing,V005,Facility Services India,64281.72,INR,Operating Expense
+EXP-202404-D04-3,2024-04-01,FY2024-25,D04,Supply Chain,6502,Procurement Support,V006,Professional Services,51425.37,INR,Operating Expense
+EXP-202404-D05-1,2024-04-01,FY2024-25,D05,Finance,6600,Professional Fees,V005,Facility Services India,56567.91,INR,Operating Expense
+EXP-202404-D05-2,2024-04-01,FY2024-25,D05,Finance,6601,Bank & Audit Fees,V006,Professional Services,25712.69,INR,Operating Expense
+EXP-202404-D05-3,2024-04-01,FY2024-25,D05,Finance,6602,Other Finance,V001,Precision Metals India,20570.15,INR,Operating Expense
+EXP-202404-D06-1,2024-04-01,FY2024-25,D06,Human Resources,6700,Recruitment,V006,Professional Services,34712.13,INR,Operating Expense
+EXP-202404-D06-2,2024-04-01,FY2024-25,D06,Human Resources,6701,Training,V001,Precision Metals India,23141.42,INR,Operating Expense
+EXP-202404-D06-3,2024-04-01,FY2024-25,D06,Human Resources,6702,Employee Welfare,V002,Industrial Supplies Co,19284.52,INR,Operating Expense
+EXP-202404-D07-1,2024-04-01,FY2024-25,D07,IT,6800,Software & Cloud,V001,Precision Metals India,70709.89,INR,Operating Expense
+EXP-202404-D07-2,2024-04-01,FY2024-25,D07,IT,6801,Hardware,V002,Industrial Supplies Co,32140.86,INR,Operating Expense
+EXP-202404-D07-3,2024-04-01,FY2024-25,D07,IT,6802,IT Support,V003,TechWorks Systems,25712.69,INR,Operating Expense
+EXP-202404-D08-1,2024-04-01,FY2024-25,D08,Administration,6900,Rent & Facilities,V002,Industrial Supplies Co,84851.87,INR,Operating Expense
+EXP-202404-D08-2,2024-04-01,FY2024-25,D08,Administration,6901,Office Expenses,V003,TechWorks Systems,38569.03,INR,Operating Expense
+EXP-202404-D08-3,2024-04-01,FY2024-25,D08,Administration,6902,Insurance & Other,V004,Logistics Partners,30855.22,INR,Operating Expense
+EXP-202405-D01-1,2024-05-01,FY2024-25,D01,Manufacturing,6200,Repairs & Maintenance,V002,Industrial Supplies Co,38330.88,INR,Operating Expense
+EXP-202405-D01-2,2024-05-01,FY2024-25,D01,Manufacturing,6201,Utilities,V003,TechWorks Systems,26831.62,INR,Operating Expense
+EXP-202405-D01-3,2024-05-01,FY2024-25,D01,Manufacturing,6202,Safety & Other,V004,Logistics Partners,11499.27,INR,Operating Expense
+EXP-202405-D02-1,2024-05-01,FY2024-25,D02,Sales & Marketing,6300,Advertising,V003,TechWorks Systems,126491.92,INR,Operating Expense
+EXP-202405-D02-2,2024-05-01,FY2024-25,D02,Sales & Marketing,6301,Travel & Sales,V004,Logistics Partners,98382.6,INR,Operating Expense
+EXP-202405-D02-3,2024-05-01,FY2024-25,D02,Sales & Marketing,6302,Sales Tools,V005,Facility Services India,56218.63,INR,Operating Expense
+EXP-202405-D03-1,2024-05-01,FY2024-25,D03,Research & Development,6400,Prototype & Testing,V004,Logistics Partners,112437.26,INR,Operating Expense
+EXP-202405-D03-2,2024-05-01,FY2024-25,D03,Research & Development,6401,Engineering Software,V005,Facility Services India,51107.85,INR,Operating Expense
+EXP-202405-D03-3,2024-05-01,FY2024-25,D03,Research & Development,6402,Other R&D,V006,Professional Services,40886.28,INR,Operating Expense
+EXP-202405-D04-1,2024-05-01,FY2024-25,D04,Supply Chain,6500,Freight & Logistics,V005,Facility Services India,140546.58,INR,Operating Expense
+EXP-202405-D04-2,2024-05-01,FY2024-25,D04,Supply Chain,6501,Warehousing,V006,Professional Services,63884.81,INR,Operating Expense
+EXP-202405-D04-3,2024-05-01,FY2024-25,D04,Supply Chain,6502,Procurement Support,V001,Precision Metals India,51107.85,INR,Operating Expense
+EXP-202405-D05-1,2024-05-01,FY2024-25,D05,Finance,6600,Professional Fees,V006,Professional Services,56218.63,INR,Operating Expense
+EXP-202405-D05-2,2024-05-01,FY2024-25,D05,Finance,6601,Bank & Audit Fees,V001,Precision Metals India,25553.92,INR,Operating Expense
+EXP-202405-D05-3,2024-05-01,FY2024-25,D05,Finance,6602,Other Finance,V002,Industrial Supplies Co,20443.14,INR,Operating Expense
+EXP-202405-D06-1,2024-05-01,FY2024-25,D06,Human Resources,6700,Recruitment,V001,Precision Metals India,34497.8,INR,Operating Expense
+EXP-202405-D06-2,2024-05-01,FY2024-25,D06,Human Resources,6701,Training,V002,Industrial Supplies Co,22998.53,INR,Operating Expense
+EXP-202405-D06-3,2024-05-01,FY2024-25,D06,Human Resources,6702,Employee Welfare,V003,TechWorks Systems,19165.44,INR,Operating Expense
+EXP-202405-D07-1,2024-05-01,FY2024-25,D07,IT,6800,Software & Cloud,V002,Industrial Supplies Co,70273.29,INR,Operating Expense
+EXP-202405-D07-2,2024-05-01,FY2024-25,D07,IT,6801,Hardware,V003,TechWorks Systems,31942.4,INR,Operating Expense
+EXP-202405-D07-3,2024-05-01,FY2024-25,D07,IT,6802,IT Support,V004,Logistics Partners,25553.92,INR,Operating Expense
+EXP-202405-D08-1,2024-05-01,FY2024-25,D08,Administration,6900,Rent & Facilities,V003,TechWorks Systems,84327.95,INR,Operating Expense
+EXP-202405-D08-2,2024-05-01,FY2024-25,D08,Administration,6901,Office Expenses,V004,Logistics Partners,38330.88,INR,Operating Expense
+EXP-202405-D08-3,2024-05-01,FY2024-25,D08,Administration,6902,Insurance & Other,V005,Facility Services India,30664.71,INR,Operating Expense
+EXP-202406-D01-1,2024-06-01,FY2024-25,D01,Manufacturing,6200,Repairs & Maintenance,V003,TechWorks Systems,33000.3,INR,Operating Expense
+EXP-202406-D01-2,2024-06-01,FY2024-25,D01,Manufacturing,6201,Utilities,V004,Logistics Partners,23100.21,INR,Operating Expense
+EXP-202406-D01-3,2024-06-01,FY2024-25,D01,Manufacturing,6202,Safety & Other,V005,Facility Services India,9900.09,INR,Operating Expense
+EXP-202406-D02-1,2024-06-01,FY2024-25,D02,Sales & Marketing,6300,Advertising,V004,Logistics Partners,108900.99,INR,Operating Expense
+EXP-202406-D02-2,2024-06-01,FY2024-25,D02,Sales & Marketing,6301,Travel & Sales,V005,Facility Services India,84700.77,INR,Operating Expense
+EXP-202406-D02-3,2024-06-01,FY2024-25,D02,Sales & Marketing,6302,Sales Tools,V006,Professional Services,48400.44,INR,Operating Expense
+EXP-202406-D03-1,2024-06-01,FY2024-25,D03,Research & Development,6400,Prototype & Testing,V005,Facility Services India,96800.88,INR,Operating Expense
+EXP-202406-D03-2,2024-06-01,FY2024-25,D03,Research & Development,6401,Engineering Software,V006,Professional Services,44000.4,INR,Operating Expense
+EXP-202406-D03-3,2024-06-01,FY2024-25,D03,Research & Development,6402,Other R&D,V001,Precision Metals India,35200.32,INR,Operating Expense
+EXP-202406-D04-1,2024-06-01,FY2024-25,D04,Supply Chain,6500,Freight & Logistics,V006,Professional Services,121001.1,INR,Operating Expense
+EXP-202406-D04-2,2024-06-01,FY2024-25,D04,Supply Chain,6501,Warehousing,V001,Precision Metals India,55000.5,INR,Operating Expense
+EXP-202406-D04-3,2024-06-01,FY2024-25,D04,Supply Chain,6502,Procurement Support,V002,Industrial Supplies Co,44000.4,INR,Operating Expense
+EXP-202406-D05-1,2024-06-01,FY2024-25,D05,Finance,6600,Professional Fees,V001,Precision Metals India,48400.44,INR,Operating Expense
+EXP-202406-D05-2,2024-06-01,FY2024-25,D05,Finance,6601,Bank & Audit Fees,V002,Industrial Supplies Co,22000.2,INR,Operating Expense
+EXP-202406-D05-3,2024-06-01,FY2024-25,D05,Finance,6602,Other Finance,V003,TechWorks Systems,17600.16,INR,Operating Expense
+EXP-202406-D06-1,2024-06-01,FY2024-25,D06,Human Resources,6700,Recruitment,V002,Industrial Supplies Co,29700.27,INR,Operating Expense
+EXP-202406-D06-2,2024-06-01,FY2024-25,D06,Human Resources,6701,Training,V003,TechWorks Systems,19800.18,INR,Operating Expense
+EXP-202406-D06-3,2024-06-01,FY2024-25,D06,Human Resources,6702,Employee Welfare,V004,Logistics Partners,16500.15,INR,Operating Expense
+EXP-202406-D07-1,2024-06-01,FY2024-25,D07,IT,6800,Software & Cloud,V003,TechWorks Systems,60500.55,INR,Operating Expense
+EXP-202406-D07-2,2024-06-01,FY2024-25,D07,IT,6801,Hardware,V004,Logistics Partners,27500.25,INR,Operating Expense
+EXP-202406-D07-3,2024-06-01,FY2024-25,D07,IT,6802,IT Support,V005,Facility Services India,22000.2,INR,Operating Expense
+EXP-202406-D08-1,2024-06-01,FY2024-25,D08,Administration,6900,Rent & Facilities,V004,Logistics Partners,72600.66,INR,Operating Expense
+EXP-202406-D08-2,2024-06-01,FY2024-25,D08,Administration,6901,Office Expenses,V005,Facility Services India,33000.3,INR,Operating Expense
+EXP-202406-D08-3,2024-06-01,FY2024-25,D08,Administration,6902,Insurance & Other,V006,Professional Services,26400.24,INR,Operating Expense
+EXP-202407-D01-1,2024-07-01,FY2024-25,D01,Manufacturing,6200,Repairs & Maintenance,V004,Logistics Partners,35694.23,INR,Operating Expense
+EXP-202407-D01-2,2024-07-01,FY2024-25,D01,Manufacturing,6201,Utilities,V005,Facility Services India,24985.96,INR,Operating Expense
+EXP-202407-D01-3,2024-07-01,FY2024-25,D01,Manufacturing,6202,Safety & Other,V006,Professional Services,10708.27,INR,Operating Expense
+EXP-202407-D02-1,2024-07-01,FY2024-25,D02,Sales & Marketing,6300,Advertising,V005,Facility Services India,117790.95,INR,Operating Expense
+EXP-202407-D02-2,2024-07-01,FY2024-25,D02,Sales & Marketing,6301,Travel & Sales,V006,Professional Services,91615.18,INR,Operating Expense
+EXP-202407-D02-3,2024-07-01,FY2024-25,D02,Sales & Marketing,6302,Sales Tools,V001,Precision Metals India,52351.53,INR,Operating Expense
+EXP-202407-D03-1,2024-07-01,FY2024-25,D03,Research & Development,6400,Prototype & Testing,V006,Professional Services,104703.07,INR,Operating Expense
+EXP-202407-D03-2,2024-07-01,FY2024-25,D03,Research & Development,6401,Engineering Software,V001,Precision Metals India,47592.3,INR,Operating Expense
+EXP-202407-D03-3,2024-07-01,FY2024-25,D03,Research & Development,6402,Other R&D,V002,Industrial Supplies Co,38073.84,INR,Operating Expense
+EXP-202407-D04-1,2024-07-01,FY2024-25,D04,Supply Chain,6500,Freight & Logistics,V001,Precision Metals India,130878.83,INR,Operating Expense
+EXP-202407-D04-2,2024-07-01,FY2024-25,D04,Supply Chain,6501,Warehousing,V002,Industrial Supplies Co,59490.38,INR,Operating Expense
+EXP-202407-D04-3,2024-07-01,FY2024-25,D04,Supply Chain,6502,Procurement Support,V003,TechWorks Systems,47592.3,INR,Operating Expense
+EXP-202407-D05-1,2024-07-01,FY2024-25,D05,Finance,6600,Professional Fees,V002,Industrial Supplies Co,52351.53,INR,Operating Expense
+EXP-202407-D05-2,2024-07-01,FY2024-25,D05,Finance,6601,Bank & Audit Fees,V003,TechWorks Systems,23796.15,INR,Operating Expense
+EXP-202407-D05-3,2024-07-01,FY2024-25,D05,Finance,6602,Other Finance,V004,Logistics Partners,19036.92,INR,Operating Expense
+EXP-202407-D06-1,2024-07-01,FY2024-25,D06,Human Resources,6700,Recruitment,V003,TechWorks Systems,32124.8,INR,Operating Expense
+EXP-202407-D06-2,2024-07-01,FY2024-25,D06,Human Resources,6701,Training,V004,Logistics Partners,21416.54,INR,Operating Expense
+EXP-202407-D06-3,2024-07-01,FY2024-25,D06,Human Resources,6702,Employee Welfare,V005,Facility Services India,17847.11,INR,Operating Expense
+EXP-202407-D07-1,2024-07-01,FY2024-25,D07,IT,6800,Software & Cloud,V004,Logistics Partners,65439.42,INR,Operating Expense
+EXP-202407-D07-2,2024-07-01,FY2024-25,D07,IT,6801,Hardware,V005,Facility Services India,29745.19,INR,Operating Expense
+EXP-202407-D07-3,2024-07-01,FY2024-25,D07,IT,6802,IT Support,V006,Professional Services,23796.15,INR,Operating Expense
+EXP-202407-D08-1,2024-07-01,FY2024-25,D08,Administration,6900,Rent & Facilities,V005,Facility Services India,78527.3,INR,Operating Expense
+EXP-202407-D08-2,2024-07-01,FY2024-25,D08,Administration,6901,Office Expenses,V006,Professional Services,35694.23,INR,Operating Expense
+EXP-202407-D08-3,2024-07-01,FY2024-25,D08,Administration,6902,Insurance & Other,V001,Precision Metals India,28555.38,INR,Operating Expense
+EXP-202408-D01-1,2024-08-01,FY2024-25,D01,Manufacturing,6200,Repairs & Maintenance,V005,Facility Services India,36893.55,INR,Operating Expense
+EXP-202408-D01-2,2024-08-01,FY2024-25,D01,Manufacturing,6201,Utilities,V006,Professional Services,25825.49,INR,Operating Expense
+EXP-202408-D01-3,2024-08-01,FY2024-25,D01,Manufacturing,6202,Safety & Other,V001,Precision Metals India,11068.07,INR,Operating Expense
+EXP-202408-D02-1,2024-08-01,FY2024-25,D02,Sales & Marketing,6300,Advertising,V006,Professional Services,121748.73,INR,Operating Expense
+EXP-202408-D02-2,2024-08-01,FY2024-25,D02,Sales & Marketing,6301,Travel & Sales,V001,Precision Metals India,94693.46,INR,Operating Expense
+EXP-202408-D02-3,2024-08-01,FY2024-25,D02,Sales & Marketing,6302,Sales Tools,V002,Industrial Supplies Co,54110.55,INR,Operating Expense
+EXP-202408-D03-1,2024-08-01,FY2024-25,D03,Research & Development,6400,Prototype & Testing,V001,Precision Metals India,108221.09,INR,Operating Expense
+EXP-202408-D03-2,2024-08-01,FY2024-25,D03,Research & Development,6401,Engineering Software,V002,Industrial Supplies Co,49191.41,INR,Operating Expense
+EXP-202408-D03-3,2024-08-01,FY2024-25,D03,Research & Development,6402,Other R&D,V003,TechWorks Systems,39353.12,INR,Operating Expense
+EXP-202408-D04-1,2024-08-01,FY2024-25,D04,Supply Chain,6500,Freight & Logistics,V002,Industrial Supplies Co,135276.36,INR,Operating Expense
+EXP-202408-D04-2,2024-08-01,FY2024-25,D04,Supply Chain,6501,Warehousing,V003,TechWorks Systems,61489.26,INR,Operating Expense
+EXP-202408-D04-3,2024-08-01,FY2024-25,D04,Supply Chain,6502,Procurement Support,V004,Logistics Partners,49191.41,INR,Operating Expense
+EXP-202408-D05-1,2024-08-01,FY2024-25,D05,Finance,6600,Professional Fees,V003,TechWorks Systems,54110.55,INR,Operating Expense
+EXP-202408-D05-2,2024-08-01,FY2024-25,D05,Finance,6601,Bank & Audit Fees,V004,Logistics Partners,24595.7,INR,Operating Expense
+EXP-202408-D05-3,2024-08-01,FY2024-25,D05,Finance,6602,Other Finance,V005,Facility Services India,19676.56,INR,Operating Expense
+EXP-202408-D06-1,2024-08-01,FY2024-25,D06,Human Resources,6700,Recruitment,V004,Logistics Partners,33204.2,INR,Operating Expense
+EXP-202408-D06-2,2024-08-01,FY2024-25,D06,Human Resources,6701,Training,V005,Facility Services India,22136.13,INR,Operating Expense
+EXP-202408-D06-3,2024-08-01,FY2024-25,D06,Human Resources,6702,Employee Welfare,V006,Professional Services,18446.78,INR,Operating Expense
+EXP-202408-D07-1,2024-08-01,FY2024-25,D07,IT,6800,Software & Cloud,V005,Facility Services India,67638.18,INR,Operating Expense
+EXP-202408-D07-2,2024-08-01,FY2024-25,D07,IT,6801,Hardware,V006,Professional Services,30744.63,INR,Operating Expense
+EXP-202408-D07-3,2024-08-01,FY2024-25,D07,IT,6802,IT Support,V001,Precision Metals India,24595.7,INR,Operating Expense
+EXP-202408-D08-1,2024-08-01,FY2024-25,D08,Administration,6900,Rent & Facilities,V006,Professional Services,81165.82,INR,Operating Expense
+EXP-202408-D08-2,2024-08-01,FY2024-25,D08,Administration,6901,Office Expenses,V001,Precision Metals India,36893.55,INR,Operating Expense
+EXP-202408-D08-3,2024-08-01,FY2024-25,D08,Administration,6902,Insurance & Other,V002,Industrial Supplies Co,29514.84,INR,Operating Expense
+EXP-202409-D01-1,2024-09-01,FY2024-25,D01,Manufacturing,6200,Repairs & Maintenance,V006,Professional Services,39826.84,INR,Operating Expense
+EXP-202409-D01-2,2024-09-01,FY2024-25,D01,Manufacturing,6201,Utilities,V001,Precision Metals India,27878.79,INR,Operating Expense
+EXP-202409-D01-3,2024-09-01,FY2024-25,D01,Manufacturing,6202,Safety & Other,V002,Industrial Supplies Co,11948.05,INR,Operating Expense
+EXP-202409-D02-1,2024-09-01,FY2024-25,D02,Sales & Marketing,6300,Advertising,V001,Precision Metals India,131428.58,INR,Operating Expense
+EXP-202409-D02-2,2024-09-01,FY2024-25,D02,Sales & Marketing,6301,Travel & Sales,V002,Industrial Supplies Co,102222.23,INR,Operating Expense
+EXP-202409-D02-3,2024-09-01,FY2024-25,D02,Sales & Marketing,6302,Sales Tools,V003,TechWorks Systems,58412.7,INR,Operating Expense
+EXP-202409-D03-1,2024-09-01,FY2024-25,D03,Research & Development,6400,Prototype & Testing,V002,Industrial Supplies Co,116825.41,INR,Operating Expense
+EXP-202409-D03-2,2024-09-01,FY2024-25,D03,Research & Development,6401,Engineering Software,V003,TechWorks Systems,53102.46,INR,Operating Expense
+EXP-202409-D03-3,2024-09-01,FY2024-25,D03,Research & Development,6402,Other R&D,V004,Logistics Partners,42481.97,INR,Operating Expense
+EXP-202409-D04-1,2024-09-01,FY2024-25,D04,Supply Chain,6500,Freight & Logistics,V003,TechWorks Systems,146031.76,INR,Operating Expense
+EXP-202409-D04-2,2024-09-01,FY2024-25,D04,Supply Chain,6501,Warehousing,V004,Logistics Partners,66378.07,INR,Operating Expense
+EXP-202409-D04-3,2024-09-01,FY2024-25,D04,Supply Chain,6502,Procurement Support,V005,Facility Services India,53102.46,INR,Operating Expense
+EXP-202409-D05-1,2024-09-01,FY2024-25,D05,Finance,6600,Professional Fees,V004,Logistics Partners,58412.7,INR,Operating Expense
+EXP-202409-D05-2,2024-09-01,FY2024-25,D05,Finance,6601,Bank & Audit Fees,V005,Facility Services India,26551.23,INR,Operating Expense
+EXP-202409-D05-3,2024-09-01,FY2024-25,D05,Finance,6602,Other Finance,V006,Professional Services,21240.98,INR,Operating Expense
+EXP-202409-D06-1,2024-09-01,FY2024-25,D06,Human Resources,6700,Recruitment,V005,Facility Services India,35844.16,INR,Operating Expense
+EXP-202409-D06-2,2024-09-01,FY2024-25,D06,Human Resources,6701,Training,V006,Professional Services,23896.11,INR,Operating Expense
+EXP-202409-D06-3,2024-09-01,FY2024-25,D06,Human Resources,6702,Employee Welfare,V001,Precision Metals India,19913.42,INR,Operating Expense
+EXP-202409-D07-1,2024-09-01,FY2024-25,D07,IT,6800,Software & Cloud,V006,Professional Services,73015.88,INR,Operating Expense
+EXP-202409-D07-2,2024-09-01,FY2024-25,D07,IT,6801,Hardware,V001,Precision Metals India,33189.04,INR,Operating Expense
+EXP-202409-D07-3,2024-09-01,FY2024-25,D07,IT,6802,IT Support,V002,Industrial Supplies Co,26551.23,INR,Operating Expense
+EXP-202409-D08-1,2024-09-01,FY2024-25,D08,Administration,6900,Rent & Facilities,V001,Precision Metals India,87619.05,INR,Operating Expense
+EXP-202409-D08-2,2024-09-01,FY2024-25,D08,Administration,6901,Office Expenses,V002,Industrial Supplies Co,39826.84,INR,Operating Expense
+EXP-202409-D08-3,2024-09-01,FY2024-25,D08,Administration,6902,Insurance & Other,V003,TechWorks Systems,31861.47,INR,Operating Expense
+EXP-202410-D01-1,2024-10-01,FY2024-25,D01,Manufacturing,6200,Repairs & Maintenance,V001,Precision Metals India,40822.61,INR,Operating Expense
+EXP-202410-D01-2,2024-10-01,FY2024-25,D01,Manufacturing,6201,Utilities,V002,Industrial Supplies Co,28575.82,INR,Operating Expense
+EXP-202410-D01-3,2024-10-01,FY2024-25,D01,Manufacturing,6202,Safety & Other,V003,TechWorks Systems,12246.78,INR,Operating Expense
+EXP-202410-D02-1,2024-10-01,FY2024-25,D02,Sales & Marketing,6300,Advertising,V002,Industrial Supplies Co,134714.6,INR,Operating Expense
+EXP-202410-D02-2,2024-10-01,FY2024-25,D02,Sales & Marketing,6301,Travel & Sales,V003,TechWorks Systems,104778.02,INR,Operating Expense
+EXP-202410-D02-3,2024-10-01,FY2024-25,D02,Sales & Marketing,6302,Sales Tools,V004,Logistics Partners,59873.15,INR,Operating Expense
+EXP-202410-D03-1,2024-10-01,FY2024-25,D03,Research & Development,6400,Prototype & Testing,V003,TechWorks Systems,119746.31,INR,Operating Expense
+EXP-202410-D03-2,2024-10-01,FY2024-25,D03,Research & Development,6401,Engineering Software,V004,Logistics Partners,54430.14,INR,Operating Expense
+EXP-202410-D03-3,2024-10-01,FY2024-25,D03,Research & Development,6402,Other R&D,V005,Facility Services India,43544.11,INR,Operating Expense
+EXP-202410-D04-1,2024-10-01,FY2024-25,D04,Supply Chain,6500,Freight & Logistics,V004,Logistics Partners,149682.89,INR,Operating Expense
+EXP-202410-D04-2,2024-10-01,FY2024-25,D04,Supply Chain,6501,Warehousing,V005,Facility Services India,68037.68,INR,Operating Expense
+EXP-202410-D04-3,2024-10-01,FY2024-25,D04,Supply Chain,6502,Procurement Support,V006,Professional Services,54430.14,INR,Operating Expense
+EXP-202410-D05-1,2024-10-01,FY2024-25,D05,Finance,6600,Professional Fees,V005,Facility Services India,59873.15,INR,Operating Expense
+EXP-202410-D05-2,2024-10-01,FY2024-25,D05,Finance,6601,Bank & Audit Fees,V006,Professional Services,27215.07,INR,Operating Expense
+EXP-202410-D05-3,2024-10-01,FY2024-25,D05,Finance,6602,Other Finance,V001,Precision Metals India,21772.06,INR,Operating Expense
+EXP-202410-D06-1,2024-10-01,FY2024-25,D06,Human Resources,6700,Recruitment,V006,Professional Services,36740.34,INR,Operating Expense
+EXP-202410-D06-2,2024-10-01,FY2024-25,D06,Human Resources,6701,Training,V001,Precision Metals India,24493.56,INR,Operating Expense
+EXP-202410-D06-3,2024-10-01,FY2024-25,D06,Human Resources,6702,Employee Welfare,V002,Industrial Supplies Co,20411.3,INR,Operating Expense
+EXP-202410-D07-1,2024-10-01,FY2024-25,D07,IT,6800,Software & Cloud,V001,Precision Metals India,74841.44,INR,Operating Expense
+EXP-202410-D07-2,2024-10-01,FY2024-25,D07,IT,6801,Hardware,V002,Industrial Supplies Co,34018.84,INR,Operating Expense
+EXP-202410-D07-3,2024-10-01,FY2024-25,D07,IT,6802,IT Support,V003,TechWorks Systems,27215.07,INR,Operating Expense
+EXP-202410-D08-1,2024-10-01,FY2024-25,D08,Administration,6900,Rent & Facilities,V002,Industrial Supplies Co,89809.73,INR,Operating Expense
+EXP-202410-D08-2,2024-10-01,FY2024-25,D08,Administration,6901,Office Expenses,V003,TechWorks Systems,40822.61,INR,Operating Expense
+EXP-202410-D08-3,2024-10-01,FY2024-25,D08,Administration,6902,Insurance & Other,V004,Logistics Partners,32658.08,INR,Operating Expense
+EXP-202411-D01-1,2024-11-01,FY2024-25,D01,Manufacturing,6200,Repairs & Maintenance,V002,Industrial Supplies Co,39083.58,INR,Operating Expense
+EXP-202411-D01-2,2024-11-01,FY2024-25,D01,Manufacturing,6201,Utilities,V003,TechWorks Systems,27358.5,INR,Operating Expense
+EXP-202411-D01-3,2024-11-01,FY2024-25,D01,Manufacturing,6202,Safety & Other,V004,Logistics Partners,11725.07,INR,Operating Expense
+EXP-202411-D02-1,2024-11-01,FY2024-25,D02,Sales & Marketing,6300,Advertising,V003,TechWorks Systems,128975.81,INR,Operating Expense
+EXP-202411-D02-2,2024-11-01,FY2024-25,D02,Sales & Marketing,6301,Travel & Sales,V004,Logistics Partners,100314.52,INR,Operating Expense
+EXP-202411-D02-3,2024-11-01,FY2024-25,D02,Sales & Marketing,6302,Sales Tools,V005,Facility Services India,57322.58,INR,Operating Expense
+EXP-202411-D03-1,2024-11-01,FY2024-25,D03,Research & Development,6400,Prototype & Testing,V004,Logistics Partners,114645.16,INR,Operating Expense
+EXP-202411-D03-2,2024-11-01,FY2024-25,D03,Research & Development,6401,Engineering Software,V005,Facility Services India,52111.44,INR,Operating Expense
+EXP-202411-D03-3,2024-11-01,FY2024-25,D03,Research & Development,6402,Other R&D,V006,Professional Services,41689.15,INR,Operating Expense
+EXP-202411-D04-1,2024-11-01,FY2024-25,D04,Supply Chain,6500,Freight & Logistics,V005,Facility Services India,143306.45,INR,Operating Expense
+EXP-202411-D04-2,2024-11-01,FY2024-25,D04,Supply Chain,6501,Warehousing,V006,Professional Services,65139.3,INR,Operating Expense
+EXP-202411-D04-3,2024-11-01,FY2024-25,D04,Supply Chain,6502,Procurement Support,V001,Precision Metals India,52111.44,INR,Operating Expense
+EXP-202411-D05-1,2024-11-01,FY2024-25,D05,Finance,6600,Professional Fees,V006,Professional Services,57322.58,INR,Operating Expense
+EXP-202411-D05-2,2024-11-01,FY2024-25,D05,Finance,6601,Bank & Audit Fees,V001,Precision Metals India,26055.72,INR,Operating Expense
+EXP-202411-D05-3,2024-11-01,FY2024-25,D05,Finance,6602,Other Finance,V002,Industrial Supplies Co,20844.57,INR,Operating Expense
+EXP-202411-D06-1,2024-11-01,FY2024-25,D06,Human Resources,6700,Recruitment,V001,Precision Metals India,35175.22,INR,Operating Expense
+EXP-202411-D06-2,2024-11-01,FY2024-25,D06,Human Resources,6701,Training,V002,Industrial Supplies Co,23450.15,INR,Operating Expense
+EXP-202411-D06-3,2024-11-01,FY2024-25,D06,Human Resources,6702,Employee Welfare,V003,TechWorks Systems,19541.79,INR,Operating Expense
+EXP-202411-D07-1,2024-11-01,FY2024-25,D07,IT,6800,Software & Cloud,V002,Industrial Supplies Co,71653.23,INR,Operating Expense
+EXP-202411-D07-2,2024-11-01,FY2024-25,D07,IT,6801,Hardware,V003,TechWorks Systems,32569.65,INR,Operating Expense
+EXP-202411-D07-3,2024-11-01,FY2024-25,D07,IT,6802,IT Support,V004,Logistics Partners,26055.72,INR,Operating Expense
+EXP-202411-D08-1,2024-11-01,FY2024-25,D08,Administration,6900,Rent & Facilities,V003,TechWorks Systems,85983.87,INR,Operating Expense
+EXP-202411-D08-2,2024-11-01,FY2024-25,D08,Administration,6901,Office Expenses,V004,Logistics Partners,39083.58,INR,Operating Expense
+EXP-202411-D08-3,2024-11-01,FY2024-25,D08,Administration,6902,Insurance & Other,V005,Facility Services India,31266.86,INR,Operating Expense
+EXP-202412-D01-1,2024-12-01,FY2024-25,D01,Manufacturing,6200,Repairs & Maintenance,V003,TechWorks Systems,43959.19,INR,Operating Expense
+EXP-202412-D01-2,2024-12-01,FY2024-25,D01,Manufacturing,6201,Utilities,V004,Logistics Partners,30771.43,INR,Operating Expense
+EXP-202412-D01-3,2024-12-01,FY2024-25,D01,Manufacturing,6202,Safety & Other,V005,Facility Services India,13187.76,INR,Operating Expense
+EXP-202412-D02-1,2024-12-01,FY2024-25,D02,Sales & Marketing,6300,Advertising,V004,Logistics Partners,145065.33,INR,Operating Expense
+EXP-202412-D02-2,2024-12-01,FY2024-25,D02,Sales & Marketing,6301,Travel & Sales,V005,Facility Services India,112828.59,INR,Operating Expense
+EXP-202412-D02-3,2024-12-01,FY2024-25,D02,Sales & Marketing,6302,Sales Tools,V006,Professional Services,64473.48,INR,Operating Expense
+EXP-202412-D03-1,2024-12-01,FY2024-25,D03,Research & Development,6400,Prototype & Testing,V005,Facility Services India,128946.96,INR,Operating Expense
+EXP-202412-D03-2,2024-12-01,FY2024-25,D03,Research & Development,6401,Engineering Software,V006,Professional Services,58612.25,INR,Operating Expense
+EXP-202412-D03-3,2024-12-01,FY2024-25,D03,Research & Development,6402,Other R&D,V001,Precision Metals India,46889.8,INR,Operating Expense
+EXP-202412-D04-1,2024-12-01,FY2024-25,D04,Supply Chain,6500,Freight & Logistics,V006,Professional Services,161183.7,INR,Operating Expense
+EXP-202412-D04-2,2024-12-01,FY2024-25,D04,Supply Chain,6501,Warehousing,V001,Precision Metals India,73265.32,INR,Operating Expense
+EXP-202412-D04-3,2024-12-01,FY2024-25,D04,Supply Chain,6502,Procurement Support,V002,Industrial Supplies Co,58612.25,INR,Operating Expense
+EXP-202412-D05-1,2024-12-01,FY2024-25,D05,Finance,6600,Professional Fees,V001,Precision Metals India,64473.48,INR,Operating Expense
+EXP-202412-D05-2,2024-12-01,FY2024-25,D05,Finance,6601,Bank & Audit Fees,V002,Industrial Supplies Co,29306.13,INR,Operating Expense
+EXP-202412-D05-3,2024-12-01,FY2024-25,D05,Finance,6602,Other Finance,V003,TechWorks Systems,23444.9,INR,Operating Expense
+EXP-202412-D06-1,2024-12-01,FY2024-25,D06,Human Resources,6700,Recruitment,V002,Industrial Supplies Co,39563.27,INR,Operating Expense
+EXP-202412-D06-2,2024-12-01,FY2024-25,D06,Human Resources,6701,Training,V003,TechWorks Systems,26375.51,INR,Operating Expense
+EXP-202412-D06-3,2024-12-01,FY2024-25,D06,Human Resources,6702,Employee Welfare,V004,Logistics Partners,21979.6,INR,Operating Expense
+EXP-202412-D07-1,2024-12-01,FY2024-25,D07,IT,6800,Software & Cloud,V003,TechWorks Systems,80591.85,INR,Operating Expense
+EXP-202412-D07-2,2024-12-01,FY2024-25,D07,IT,6801,Hardware,V004,Logistics Partners,36632.66,INR,Operating Expense
+EXP-202412-D07-3,2024-12-01,FY2024-25,D07,IT,6802,IT Support,V005,Facility Services India,29306.13,INR,Operating Expense
+EXP-202412-D08-1,2024-12-01,FY2024-25,D08,Administration,6900,Rent & Facilities,V004,Logistics Partners,96710.22,INR,Operating Expense
+EXP-202412-D08-2,2024-12-01,FY2024-25,D08,Administration,6901,Office Expenses,V005,Facility Services India,43959.19,INR,Operating Expense
+EXP-202412-D08-3,2024-12-01,FY2024-25,D08,Administration,6902,Insurance & Other,V006,Professional Services,35167.35,INR,Operating Expense
+EXP-202501-D01-1,2025-01-01,FY2024-25,D01,Manufacturing,6200,Repairs & Maintenance,V004,Logistics Partners,34166.54,INR,Operating Expense
+EXP-202501-D01-2,2025-01-01,FY2024-25,D01,Manufacturing,6201,Utilities,V005,Facility Services India,23916.58,INR,Operating Expense
+EXP-202501-D01-3,2025-01-01,FY2024-25,D01,Manufacturing,6202,Safety & Other,V006,Professional Services,10249.96,INR,Operating Expense
+EXP-202501-D02-1,2025-01-01,FY2024-25,D02,Sales & Marketing,6300,Advertising,V005,Facility Services India,112749.57,INR,Operating Expense
+EXP-202501-D02-2,2025-01-01,FY2024-25,D02,Sales & Marketing,6301,Travel & Sales,V006,Professional Services,87694.11,INR,Operating Expense
+EXP-202501-D02-3,2025-01-01,FY2024-25,D02,Sales & Marketing,6302,Sales Tools,V001,Precision Metals India,50110.92,INR,Operating Expense
+EXP-202501-D03-1,2025-01-01,FY2024-25,D03,Research & Development,6400,Prototype & Testing,V006,Professional Services,100221.84,INR,Operating Expense
+EXP-202501-D03-2,2025-01-01,FY2024-25,D03,Research & Development,6401,Engineering Software,V001,Precision Metals India,45555.38,INR,Operating Expense
+EXP-202501-D03-3,2025-01-01,FY2024-25,D03,Research & Development,6402,Other R&D,V002,Industrial Supplies Co,36444.31,INR,Operating Expense
+EXP-202501-D04-1,2025-01-01,FY2024-25,D04,Supply Chain,6500,Freight & Logistics,V001,Precision Metals India,125277.3,INR,Operating Expense
+EXP-202501-D04-2,2025-01-01,FY2024-25,D04,Supply Chain,6501,Warehousing,V002,Industrial Supplies Co,56944.23,INR,Operating Expense
+EXP-202501-D04-3,2025-01-01,FY2024-25,D04,Supply Chain,6502,Procurement Support,V003,TechWorks Systems,45555.38,INR,Operating Expense
+EXP-202501-D05-1,2025-01-01,FY2024-25,D05,Finance,6600,Professional Fees,V002,Industrial Supplies Co,50110.92,INR,Operating Expense
+EXP-202501-D05-2,2025-01-01,FY2024-25,D05,Finance,6601,Bank & Audit Fees,V003,TechWorks Systems,22777.69,INR,Operating Expense
+EXP-202501-D05-3,2025-01-01,FY2024-25,D05,Finance,6602,Other Finance,V004,Logistics Partners,18222.15,INR,Operating Expense
+EXP-202501-D06-1,2025-01-01,FY2024-25,D06,Human Resources,6700,Recruitment,V003,TechWorks Systems,30749.88,INR,Operating Expense
+EXP-202501-D06-2,2025-01-01,FY2024-25,D06,Human Resources,6701,Training,V004,Logistics Partners,20499.92,INR,Operating Expense
+EXP-202501-D06-3,2025-01-01,FY2024-25,D06,Human Resources,6702,Employee Welfare,V005,Facility Services India,17083.27,INR,Operating Expense
+EXP-202501-D07-1,2025-01-01,FY2024-25,D07,IT,6800,Software & Cloud,V004,Logistics Partners,62638.65,INR,Operating Expense
+EXP-202501-D07-2,2025-01-01,FY2024-25,D07,IT,6801,Hardware,V005,Facility Services India,28472.11,INR,Operating Expense
+EXP-202501-D07-3,2025-01-01,FY2024-25,D07,IT,6802,IT Support,V006,Professional Services,22777.69,INR,Operating Expense
+EXP-202501-D08-1,2025-01-01,FY2024-25,D08,Administration,6900,Rent & Facilities,V005,Facility Services India,75166.38,INR,Operating Expense
+EXP-202501-D08-2,2025-01-01,FY2024-25,D08,Administration,6901,Office Expenses,V006,Professional Services,34166.54,INR,Operating Expense
+EXP-202501-D08-3,2025-01-01,FY2024-25,D08,Administration,6902,Insurance & Other,V001,Precision Metals India,27333.23,INR,Operating Expense
+EXP-202502-D01-1,2025-02-01,FY2024-25,D01,Manufacturing,6200,Repairs & Maintenance,V005,Facility Services India,39514.38,INR,Operating Expense
+EXP-202502-D01-2,2025-02-01,FY2024-25,D01,Manufacturing,6201,Utilities,V006,Professional Services,27660.06,INR,Operating Expense
+EXP-202502-D01-3,2025-02-01,FY2024-25,D01,Manufacturing,6202,Safety & Other,V001,Precision Metals India,11854.31,INR,Operating Expense
+EXP-202502-D02-1,2025-02-01,FY2024-25,D02,Sales & Marketing,6300,Advertising,V006,Professional Services,130397.44,INR,Operating Expense
+EXP-202502-D02-2,2025-02-01,FY2024-25,D02,Sales & Marketing,6301,Travel & Sales,V001,Precision Metals India,101420.23,INR,Operating Expense
+EXP-202502-D02-3,2025-02-01,FY2024-25,D02,Sales & Marketing,6302,Sales Tools,V002,Industrial Supplies Co,57954.42,INR,Operating Expense
+EXP-202502-D03-1,2025-02-01,FY2024-25,D03,Research & Development,6400,Prototype & Testing,V001,Precision Metals India,115908.84,INR,Operating Expense
+EXP-202502-D03-2,2025-02-01,FY2024-25,D03,Research & Development,6401,Engineering Software,V002,Industrial Supplies Co,52685.83,INR,Operating Expense
+EXP-202502-D03-3,2025-02-01,FY2024-25,D03,Research & Development,6402,Other R&D,V003,TechWorks Systems,42148.67,INR,Operating Expense
+EXP-202502-D04-1,2025-02-01,FY2024-25,D04,Supply Chain,6500,Freight & Logistics,V002,Industrial Supplies Co,144886.04,INR,Operating Expense
+EXP-202502-D04-2,2025-02-01,FY2024-25,D04,Supply Chain,6501,Warehousing,V003,TechWorks Systems,65857.29,INR,Operating Expense
+EXP-202502-D04-3,2025-02-01,FY2024-25,D04,Supply Chain,6502,Procurement Support,V004,Logistics Partners,52685.83,INR,Operating Expense
+EXP-202502-D05-1,2025-02-01,FY2024-25,D05,Finance,6600,Professional Fees,V003,TechWorks Systems,57954.42,INR,Operating Expense
+EXP-202502-D05-2,2025-02-01,FY2024-25,D05,Finance,6601,Bank & Audit Fees,V004,Logistics Partners,26342.92,INR,Operating Expense
+EXP-202502-D05-3,2025-02-01,FY2024-25,D05,Finance,6602,Other Finance,V005,Facility Services India,21074.33,INR,Operating Expense
+EXP-202502-D06-1,2025-02-01,FY2024-25,D06,Human Resources,6700,Recruitment,V004,Logistics Partners,35562.94,INR,Operating Expense
+EXP-202502-D06-2,2025-02-01,FY2024-25,D06,Human Resources,6701,Training,V005,Facility Services India,23708.63,INR,Operating Expense
+EXP-202502-D06-3,2025-02-01,FY2024-25,D06,Human Resources,6702,Employee Welfare,V006,Professional Services,19757.19,INR,Operating Expense
+EXP-202502-D07-1,2025-02-01,FY2024-25,D07,IT,6800,Software & Cloud,V005,Facility Services India,72443.02,INR,Operating Expense
+EXP-202502-D07-2,2025-02-01,FY2024-25,D07,IT,6801,Hardware,V006,Professional Services,32928.65,INR,Operating Expense
+EXP-202502-D07-3,2025-02-01,FY2024-25,D07,IT,6802,IT Support,V001,Precision Metals India,26342.92,INR,Operating Expense
+EXP-202502-D08-1,2025-02-01,FY2024-25,D08,Administration,6900,Rent & Facilities,V006,Professional Services,86931.63,INR,Operating Expense
+EXP-202502-D08-2,2025-02-01,FY2024-25,D08,Administration,6901,Office Expenses,V001,Precision Metals India,39514.38,INR,Operating Expense
+EXP-202502-D08-3,2025-02-01,FY2024-25,D08,Administration,6902,Insurance & Other,V002,Industrial Supplies Co,31611.5,INR,Operating Expense
+EXP-202503-D01-1,2025-03-01,FY2024-25,D01,Manufacturing,6200,Repairs & Maintenance,V006,Professional Services,42271.34,INR,Operating Expense
+EXP-202503-D01-2,2025-03-01,FY2024-25,D01,Manufacturing,6201,Utilities,V001,Precision Metals India,29589.94,INR,Operating Expense
+EXP-202503-D01-3,2025-03-01,FY2024-25,D01,Manufacturing,6202,Safety & Other,V002,Industrial Supplies Co,12681.4,INR,Operating Expense
+EXP-202503-D02-1,2025-03-01,FY2024-25,D02,Sales & Marketing,6300,Advertising,V001,Precision Metals India,139495.41,INR,Operating Expense
+EXP-202503-D02-2,2025-03-01,FY2024-25,D02,Sales & Marketing,6301,Travel & Sales,V002,Industrial Supplies Co,108496.43,INR,Operating Expense
+EXP-202503-D02-3,2025-03-01,FY2024-25,D02,Sales & Marketing,6302,Sales Tools,V003,TechWorks Systems,61997.96,INR,Operating Expense
+EXP-202503-D03-1,2025-03-01,FY2024-25,D03,Research & Development,6400,Prototype & Testing,V002,Industrial Supplies Co,123995.92,INR,Operating Expense
+EXP-202503-D03-2,2025-03-01,FY2024-25,D03,Research & Development,6401,Engineering Software,V003,TechWorks Systems,56361.78,INR,Operating Expense
+EXP-202503-D03-3,2025-03-01,FY2024-25,D03,Research & Development,6402,Other R&D,V004,Logistics Partners,45089.43,INR,Operating Expense
+EXP-202503-D04-1,2025-03-01,FY2024-25,D04,Supply Chain,6500,Freight & Logistics,V003,TechWorks Systems,154994.9,INR,Operating Expense
+EXP-202503-D04-2,2025-03-01,FY2024-25,D04,Supply Chain,6501,Warehousing,V004,Logistics Partners,70452.23,INR,Operating Expense
+EXP-202503-D04-3,2025-03-01,FY2024-25,D04,Supply Chain,6502,Procurement Support,V005,Facility Services India,56361.78,INR,Operating Expense
+EXP-202503-D05-1,2025-03-01,FY2024-25,D05,Finance,6600,Professional Fees,V004,Logistics Partners,61997.96,INR,Operating Expense
+EXP-202503-D05-2,2025-03-01,FY2024-25,D05,Finance,6601,Bank & Audit Fees,V005,Facility Services India,28180.89,INR,Operating Expense
+EXP-202503-D05-3,2025-03-01,FY2024-25,D05,Finance,6602,Other Finance,V006,Professional Services,22544.71,INR,Operating Expense
+EXP-202503-D06-1,2025-03-01,FY2024-25,D06,Human Resources,6700,Recruitment,V005,Facility Services India,38044.2,INR,Operating Expense
+EXP-202503-D06-2,2025-03-01,FY2024-25,D06,Human Resources,6701,Training,V006,Professional Services,25362.8,INR,Operating Expense
+EXP-202503-D06-3,2025-03-01,FY2024-25,D06,Human Resources,6702,Employee Welfare,V001,Precision Metals India,21135.67,INR,Operating Expense
+EXP-202503-D07-1,2025-03-01,FY2024-25,D07,IT,6800,Software & Cloud,V006,Professional Services,77497.45,INR,Operating Expense
+EXP-202503-D07-2,2025-03-01,FY2024-25,D07,IT,6801,Hardware,V001,Precision Metals India,35226.11,INR,Operating Expense
+EXP-202503-D07-3,2025-03-01,FY2024-25,D07,IT,6802,IT Support,V002,Industrial Supplies Co,28180.89,INR,Operating Expense
+EXP-202503-D08-1,2025-03-01,FY2024-25,D08,Administration,6900,Rent & Facilities,V001,Precision Metals India,92996.94,INR,Operating Expense
+EXP-202503-D08-2,2025-03-01,FY2024-25,D08,Administration,6901,Office Expenses,V002,Industrial Supplies Co,42271.34,INR,Operating Expense
+EXP-202503-D08-3,2025-03-01,FY2024-25,D08,Administration,6902,Insurance & Other,V003,TechWorks Systems,33817.07,INR,Operating Expense
+EXP-202504-D01-1,2025-04-01,FY2025-26,D01,Manufacturing,6200,Repairs & Maintenance,V001,Precision Metals India,42132.14,INR,Operating Expense
+EXP-202504-D01-2,2025-04-01,FY2025-26,D01,Manufacturing,6201,Utilities,V002,Industrial Supplies Co,29492.5,INR,Operating Expense
+EXP-202504-D01-3,2025-04-01,FY2025-26,D01,Manufacturing,6202,Safety & Other,V003,TechWorks Systems,12639.64,INR,Operating Expense
+EXP-202504-D02-1,2025-04-01,FY2025-26,D02,Sales & Marketing,6300,Advertising,V002,Industrial Supplies Co,139036.07,INR,Operating Expense
+EXP-202504-D02-2,2025-04-01,FY2025-26,D02,Sales & Marketing,6301,Travel & Sales,V003,TechWorks Systems,108139.16,INR,Operating Expense
+EXP-202504-D02-3,2025-04-01,FY2025-26,D02,Sales & Marketing,6302,Sales Tools,V004,Logistics Partners,61793.81,INR,Operating Expense
+EXP-202504-D03-1,2025-04-01,FY2025-26,D03,Research & Development,6400,Prototype & Testing,V003,TechWorks Systems,123587.62,INR,Operating Expense
+EXP-202504-D03-2,2025-04-01,FY2025-26,D03,Research & Development,6401,Engineering Software,V004,Logistics Partners,56176.19,INR,Operating Expense
+EXP-202504-D03-3,2025-04-01,FY2025-26,D03,Research & Development,6402,Other R&D,V005,Facility Services India,44940.95,INR,Operating Expense
+EXP-202504-D04-1,2025-04-01,FY2025-26,D04,Supply Chain,6500,Freight & Logistics,V004,Logistics Partners,154484.52,INR,Operating Expense
+EXP-202504-D04-2,2025-04-01,FY2025-26,D04,Supply Chain,6501,Warehousing,V005,Facility Services India,70220.24,INR,Operating Expense
+EXP-202504-D04-3,2025-04-01,FY2025-26,D04,Supply Chain,6502,Procurement Support,V006,Professional Services,56176.19,INR,Operating Expense
+EXP-202504-D05-1,2025-04-01,FY2025-26,D05,Finance,6600,Professional Fees,V005,Facility Services India,61793.81,INR,Operating Expense
+EXP-202504-D05-2,2025-04-01,FY2025-26,D05,Finance,6601,Bank & Audit Fees,V006,Professional Services,28088.09,INR,Operating Expense
+EXP-202504-D05-3,2025-04-01,FY2025-26,D05,Finance,6602,Other Finance,V001,Precision Metals India,22470.48,INR,Operating Expense
+EXP-202504-D06-1,2025-04-01,FY2025-26,D06,Human Resources,6700,Recruitment,V006,Professional Services,37918.93,INR,Operating Expense
+EXP-202504-D06-2,2025-04-01,FY2025-26,D06,Human Resources,6701,Training,V001,Precision Metals India,25279.28,INR,Operating Expense
+EXP-202504-D06-3,2025-04-01,FY2025-26,D06,Human Resources,6702,Employee Welfare,V002,Industrial Supplies Co,21066.07,INR,Operating Expense
+EXP-202504-D07-1,2025-04-01,FY2025-26,D07,IT,6800,Software & Cloud,V001,Precision Metals India,77242.26,INR,Operating Expense
+EXP-202504-D07-2,2025-04-01,FY2025-26,D07,IT,6801,Hardware,V002,Industrial Supplies Co,35110.12,INR,Operating Expense
+EXP-202504-D07-3,2025-04-01,FY2025-26,D07,IT,6802,IT Support,V003,TechWorks Systems,28088.09,INR,Operating Expense
+EXP-202504-D08-1,2025-04-01,FY2025-26,D08,Administration,6900,Rent & Facilities,V002,Industrial Supplies Co,92690.71,INR,Operating Expense
+EXP-202504-D08-2,2025-04-01,FY2025-26,D08,Administration,6901,Office Expenses,V003,TechWorks Systems,42132.14,INR,Operating Expense
+EXP-202504-D08-3,2025-04-01,FY2025-26,D08,Administration,6902,Insurance & Other,V004,Logistics Partners,33705.71,INR,Operating Expense
+EXP-202505-D01-1,2025-05-01,FY2025-26,D01,Manufacturing,6200,Repairs & Maintenance,V002,Industrial Supplies Co,41109.15,INR,Operating Expense
+EXP-202505-D01-2,2025-05-01,FY2025-26,D01,Manufacturing,6201,Utilities,V003,TechWorks Systems,28776.41,INR,Operating Expense
+EXP-202505-D01-3,2025-05-01,FY2025-26,D01,Manufacturing,6202,Safety & Other,V004,Logistics Partners,12332.75,INR,Operating Expense
+EXP-202505-D02-1,2025-05-01,FY2025-26,D02,Sales & Marketing,6300,Advertising,V003,TechWorks Systems,135660.21,INR,Operating Expense
+EXP-202505-D02-2,2025-05-01,FY2025-26,D02,Sales & Marketing,6301,Travel & Sales,V004,Logistics Partners,105513.5,INR,Operating Expense
+EXP-202505-D02-3,2025-05-01,FY2025-26,D02,Sales & Marketing,6302,Sales Tools,V005,Facility Services India,60293.43,INR,Operating Expense
+EXP-202505-D03-1,2025-05-01,FY2025-26,D03,Research & Development,6400,Prototype & Testing,V004,Logistics Partners,120586.85,INR,Operating Expense
+EXP-202505-D03-2,2025-05-01,FY2025-26,D03,Research & Development,6401,Engineering Software,V005,Facility Services India,54812.21,INR,Operating Expense
+EXP-202505-D03-3,2025-05-01,FY2025-26,D03,Research & Development,6402,Other R&D,V006,Professional Services,43849.76,INR,Operating Expense
+EXP-202505-D04-1,2025-05-01,FY2025-26,D04,Supply Chain,6500,Freight & Logistics,V005,Facility Services India,150733.57,INR,Operating Expense
+EXP-202505-D04-2,2025-05-01,FY2025-26,D04,Supply Chain,6501,Warehousing,V006,Professional Services,68515.26,INR,Operating Expense
+EXP-202505-D04-3,2025-05-01,FY2025-26,D04,Supply Chain,6502,Procurement Support,V001,Precision Metals India,54812.21,INR,Operating Expense
+EXP-202505-D05-1,2025-05-01,FY2025-26,D05,Finance,6600,Professional Fees,V006,Professional Services,60293.43,INR,Operating Expense
+EXP-202505-D05-2,2025-05-01,FY2025-26,D05,Finance,6601,Bank & Audit Fees,V001,Precision Metals India,27406.1,INR,Operating Expense
+EXP-202505-D05-3,2025-05-01,FY2025-26,D05,Finance,6602,Other Finance,V002,Industrial Supplies Co,21924.88,INR,Operating Expense
+EXP-202505-D06-1,2025-05-01,FY2025-26,D06,Human Resources,6700,Recruitment,V001,Precision Metals India,36998.24,INR,Operating Expense
+EXP-202505-D06-2,2025-05-01,FY2025-26,D06,Human Resources,6701,Training,V002,Industrial Supplies Co,24665.49,INR,Operating Expense
+EXP-202505-D06-3,2025-05-01,FY2025-26,D06,Human Resources,6702,Employee Welfare,V003,TechWorks Systems,20554.58,INR,Operating Expense
+EXP-202505-D07-1,2025-05-01,FY2025-26,D07,IT,6800,Software & Cloud,V002,Industrial Supplies Co,75366.78,INR,Operating Expense
+EXP-202505-D07-2,2025-05-01,FY2025-26,D07,IT,6801,Hardware,V003,TechWorks Systems,34257.63,INR,Operating Expense
+EXP-202505-D07-3,2025-05-01,FY2025-26,D07,IT,6802,IT Support,V004,Logistics Partners,27406.1,INR,Operating Expense
+EXP-202505-D08-1,2025-05-01,FY2025-26,D08,Administration,6900,Rent & Facilities,V003,TechWorks Systems,90440.14,INR,Operating Expense
+EXP-202505-D08-2,2025-05-01,FY2025-26,D08,Administration,6901,Office Expenses,V004,Logistics Partners,41109.15,INR,Operating Expense
+EXP-202505-D08-3,2025-05-01,FY2025-26,D08,Administration,6902,Insurance & Other,V005,Facility Services India,32887.32,INR,Operating Expense
+EXP-202506-D01-1,2025-06-01,FY2025-26,D01,Manufacturing,6200,Repairs & Maintenance,V003,TechWorks Systems,39144.81,INR,Operating Expense
+EXP-202506-D01-2,2025-06-01,FY2025-26,D01,Manufacturing,6201,Utilities,V004,Logistics Partners,27401.37,INR,Operating Expense
+EXP-202506-D01-3,2025-06-01,FY2025-26,D01,Manufacturing,6202,Safety & Other,V005,Facility Services India,11743.44,INR,Operating Expense
+EXP-202506-D02-1,2025-06-01,FY2025-26,D02,Sales & Marketing,6300,Advertising,V004,Logistics Partners,129177.88,INR,Operating Expense
+EXP-202506-D02-2,2025-06-01,FY2025-26,D02,Sales & Marketing,6301,Travel & Sales,V005,Facility Services India,100471.69,INR,Operating Expense
+EXP-202506-D02-3,2025-06-01,FY2025-26,D02,Sales & Marketing,6302,Sales Tools,V006,Professional Services,57412.39,INR,Operating Expense
+EXP-202506-D03-1,2025-06-01,FY2025-26,D03,Research & Development,6400,Prototype & Testing,V005,Facility Services India,114824.79,INR,Operating Expense
+EXP-202506-D03-2,2025-06-01,FY2025-26,D03,Research & Development,6401,Engineering Software,V006,Professional Services,52193.08,INR,Operating Expense
+EXP-202506-D03-3,2025-06-01,FY2025-26,D03,Research & Development,6402,Other R&D,V001,Precision Metals India,41754.47,INR,Operating Expense
+EXP-202506-D04-1,2025-06-01,FY2025-26,D04,Supply Chain,6500,Freight & Logistics,V006,Professional Services,143530.98,INR,Operating Expense
+EXP-202506-D04-2,2025-06-01,FY2025-26,D04,Supply Chain,6501,Warehousing,V001,Precision Metals India,65241.36,INR,Operating Expense
+EXP-202506-D04-3,2025-06-01,FY2025-26,D04,Supply Chain,6502,Procurement Support,V002,Industrial Supplies Co,52193.08,INR,Operating Expense
+EXP-202506-D05-1,2025-06-01,FY2025-26,D05,Finance,6600,Professional Fees,V001,Precision Metals India,57412.39,INR,Operating Expense
+EXP-202506-D05-2,2025-06-01,FY2025-26,D05,Finance,6601,Bank & Audit Fees,V002,Industrial Supplies Co,26096.54,INR,Operating Expense
+EXP-202506-D05-3,2025-06-01,FY2025-26,D05,Finance,6602,Other Finance,V003,TechWorks Systems,20877.23,INR,Operating Expense
+EXP-202506-D06-1,2025-06-01,FY2025-26,D06,Human Resources,6700,Recruitment,V002,Industrial Supplies Co,35230.33,INR,Operating Expense
+EXP-202506-D06-2,2025-06-01,FY2025-26,D06,Human Resources,6701,Training,V003,TechWorks Systems,23486.89,INR,Operating Expense
+EXP-202506-D06-3,2025-06-01,FY2025-26,D06,Human Resources,6702,Employee Welfare,V004,Logistics Partners,19572.41,INR,Operating Expense
+EXP-202506-D07-1,2025-06-01,FY2025-26,D07,IT,6800,Software & Cloud,V003,TechWorks Systems,71765.49,INR,Operating Expense
+EXP-202506-D07-2,2025-06-01,FY2025-26,D07,IT,6801,Hardware,V004,Logistics Partners,32620.68,INR,Operating Expense
+EXP-202506-D07-3,2025-06-01,FY2025-26,D07,IT,6802,IT Support,V005,Facility Services India,26096.54,INR,Operating Expense
+EXP-202506-D08-1,2025-06-01,FY2025-26,D08,Administration,6900,Rent & Facilities,V004,Logistics Partners,86118.59,INR,Operating Expense
+EXP-202506-D08-2,2025-06-01,FY2025-26,D08,Administration,6901,Office Expenses,V005,Facility Services India,39144.81,INR,Operating Expense
+EXP-202506-D08-3,2025-06-01,FY2025-26,D08,Administration,6902,Insurance & Other,V006,Professional Services,31315.85,INR,Operating Expense
+EXP-202507-D01-1,2025-07-01,FY2025-26,D01,Manufacturing,6200,Repairs & Maintenance,V004,Logistics Partners,39352.87,INR,Operating Expense
+EXP-202507-D01-2,2025-07-01,FY2025-26,D01,Manufacturing,6201,Utilities,V005,Facility Services India,27547.01,INR,Operating Expense
+EXP-202507-D01-3,2025-07-01,FY2025-26,D01,Manufacturing,6202,Safety & Other,V006,Professional Services,11805.86,INR,Operating Expense
+EXP-202507-D02-1,2025-07-01,FY2025-26,D02,Sales & Marketing,6300,Advertising,V005,Facility Services India,129864.46,INR,Operating Expense
+EXP-202507-D02-2,2025-07-01,FY2025-26,D02,Sales & Marketing,6301,Travel & Sales,V006,Professional Services,101005.69,INR,Operating Expense
+EXP-202507-D02-3,2025-07-01,FY2025-26,D02,Sales & Marketing,6302,Sales Tools,V001,Precision Metals India,57717.54,INR,Operating Expense
+EXP-202507-D03-1,2025-07-01,FY2025-26,D03,Research & Development,6400,Prototype & Testing,V006,Professional Services,115435.08,INR,Operating Expense
+EXP-202507-D03-2,2025-07-01,FY2025-26,D03,Research & Development,6401,Engineering Software,V001,Precision Metals India,52470.49,INR,Operating Expense
+EXP-202507-D03-3,2025-07-01,FY2025-26,D03,Research & Development,6402,Other R&D,V002,Industrial Supplies Co,41976.39,INR,Operating Expense
+EXP-202507-D04-1,2025-07-01,FY2025-26,D04,Supply Chain,6500,Freight & Logistics,V001,Precision Metals India,144293.84,INR,Operating Expense
+EXP-202507-D04-2,2025-07-01,FY2025-26,D04,Supply Chain,6501,Warehousing,V002,Industrial Supplies Co,65588.11,INR,Operating Expense
+EXP-202507-D04-3,2025-07-01,FY2025-26,D04,Supply Chain,6502,Procurement Support,V003,TechWorks Systems,52470.49,INR,Operating Expense
+EXP-202507-D05-1,2025-07-01,FY2025-26,D05,Finance,6600,Professional Fees,V002,Industrial Supplies Co,57717.54,INR,Operating Expense
+EXP-202507-D05-2,2025-07-01,FY2025-26,D05,Finance,6601,Bank & Audit Fees,V003,TechWorks Systems,26235.24,INR,Operating Expense
+EXP-202507-D05-3,2025-07-01,FY2025-26,D05,Finance,6602,Other Finance,V004,Logistics Partners,20988.2,INR,Operating Expense
+EXP-202507-D06-1,2025-07-01,FY2025-26,D06,Human Resources,6700,Recruitment,V003,TechWorks Systems,35417.58,INR,Operating Expense
+EXP-202507-D06-2,2025-07-01,FY2025-26,D06,Human Resources,6701,Training,V004,Logistics Partners,23611.72,INR,Operating Expense
+EXP-202507-D06-3,2025-07-01,FY2025-26,D06,Human Resources,6702,Employee Welfare,V005,Facility Services India,19676.43,INR,Operating Expense
+EXP-202507-D07-1,2025-07-01,FY2025-26,D07,IT,6800,Software & Cloud,V004,Logistics Partners,72146.92,INR,Operating Expense
+EXP-202507-D07-2,2025-07-01,FY2025-26,D07,IT,6801,Hardware,V005,Facility Services India,32794.06,INR,Operating Expense
+EXP-202507-D07-3,2025-07-01,FY2025-26,D07,IT,6802,IT Support,V006,Professional Services,26235.24,INR,Operating Expense
+EXP-202507-D08-1,2025-07-01,FY2025-26,D08,Administration,6900,Rent & Facilities,V005,Facility Services India,86576.31,INR,Operating Expense
+EXP-202507-D08-2,2025-07-01,FY2025-26,D08,Administration,6901,Office Expenses,V006,Professional Services,39352.87,INR,Operating Expense
+EXP-202507-D08-3,2025-07-01,FY2025-26,D08,Administration,6902,Insurance & Other,V001,Precision Metals India,31482.29,INR,Operating Expense
+EXP-202508-D01-1,2025-08-01,FY2025-26,D01,Manufacturing,6200,Repairs & Maintenance,V005,Facility Services India,36179.79,INR,Operating Expense
+EXP-202508-D01-2,2025-08-01,FY2025-26,D01,Manufacturing,6201,Utilities,V006,Professional Services,25325.85,INR,Operating Expense
+EXP-202508-D01-3,2025-08-01,FY2025-26,D01,Manufacturing,6202,Safety & Other,V001,Precision Metals India,10853.94,INR,Operating Expense
+EXP-202508-D02-1,2025-08-01,FY2025-26,D02,Sales & Marketing,6300,Advertising,V006,Professional Services,119393.31,INR,Operating Expense
+EXP-202508-D02-2,2025-08-01,FY2025-26,D02,Sales & Marketing,6301,Travel & Sales,V001,Precision Metals India,92861.46,INR,Operating Expense
+EXP-202508-D02-3,2025-08-01,FY2025-26,D02,Sales & Marketing,6302,Sales Tools,V002,Industrial Supplies Co,53063.69,INR,Operating Expense
+EXP-202508-D03-1,2025-08-01,FY2025-26,D03,Research & Development,6400,Prototype & Testing,V001,Precision Metals India,106127.39,INR,Operating Expense
+EXP-202508-D03-2,2025-08-01,FY2025-26,D03,Research & Development,6401,Engineering Software,V002,Industrial Supplies Co,48239.72,INR,Operating Expense
+EXP-202508-D03-3,2025-08-01,FY2025-26,D03,Research & Development,6402,Other R&D,V003,TechWorks Systems,38591.78,INR,Operating Expense
+EXP-202508-D04-1,2025-08-01,FY2025-26,D04,Supply Chain,6500,Freight & Logistics,V002,Industrial Supplies Co,132659.23,INR,Operating Expense
+EXP-202508-D04-2,2025-08-01,FY2025-26,D04,Supply Chain,6501,Warehousing,V003,TechWorks Systems,60299.65,INR,Operating Expense
+EXP-202508-D04-3,2025-08-01,FY2025-26,D04,Supply Chain,6502,Procurement Support,V004,Logistics Partners,48239.72,INR,Operating Expense
+EXP-202508-D05-1,2025-08-01,FY2025-26,D05,Finance,6600,Professional Fees,V003,TechWorks Systems,53063.69,INR,Operating Expense
+EXP-202508-D05-2,2025-08-01,FY2025-26,D05,Finance,6601,Bank & Audit Fees,V004,Logistics Partners,24119.86,INR,Operating Expense
+EXP-202508-D05-3,2025-08-01,FY2025-26,D05,Finance,6602,Other Finance,V005,Facility Services India,19295.89,INR,Operating Expense
+EXP-202508-D06-1,2025-08-01,FY2025-26,D06,Human Resources,6700,Recruitment,V004,Logistics Partners,32561.81,INR,Operating Expense
+EXP-202508-D06-2,2025-08-01,FY2025-26,D06,Human Resources,6701,Training,V005,Facility Services India,21707.87,INR,Operating Expense
+EXP-202508-D06-3,2025-08-01,FY2025-26,D06,Human Resources,6702,Employee Welfare,V006,Professional Services,18089.9,INR,Operating Expense
+EXP-202508-D07-1,2025-08-01,FY2025-26,D07,IT,6800,Software & Cloud,V005,Facility Services India,66329.62,INR,Operating Expense
+EXP-202508-D07-2,2025-08-01,FY2025-26,D07,IT,6801,Hardware,V006,Professional Services,30149.83,INR,Operating Expense
+EXP-202508-D07-3,2025-08-01,FY2025-26,D07,IT,6802,IT Support,V001,Precision Metals India,24119.86,INR,Operating Expense
+EXP-202508-D08-1,2025-08-01,FY2025-26,D08,Administration,6900,Rent & Facilities,V006,Professional Services,79595.54,INR,Operating Expense
+EXP-202508-D08-2,2025-08-01,FY2025-26,D08,Administration,6901,Office Expenses,V001,Precision Metals India,36179.79,INR,Operating Expense
+EXP-202508-D08-3,2025-08-01,FY2025-26,D08,Administration,6902,Insurance & Other,V002,Industrial Supplies Co,28943.83,INR,Operating Expense
+EXP-202509-D01-1,2025-09-01,FY2025-26,D01,Manufacturing,6200,Repairs & Maintenance,V006,Professional Services,38777.15,INR,Operating Expense
+EXP-202509-D01-2,2025-09-01,FY2025-26,D01,Manufacturing,6201,Utilities,V001,Precision Metals India,27144.0,INR,Operating Expense
+EXP-202509-D01-3,2025-09-01,FY2025-26,D01,Manufacturing,6202,Safety & Other,V002,Industrial Supplies Co,11633.14,INR,Operating Expense
+EXP-202509-D02-1,2025-09-01,FY2025-26,D02,Sales & Marketing,6300,Advertising,V001,Precision Metals India,127964.59,INR,Operating Expense
+EXP-202509-D02-2,2025-09-01,FY2025-26,D02,Sales & Marketing,6301,Travel & Sales,V002,Industrial Supplies Co,99528.02,INR,Operating Expense
+EXP-202509-D02-3,2025-09-01,FY2025-26,D02,Sales & Marketing,6302,Sales Tools,V003,TechWorks Systems,56873.15,INR,Operating Expense
+EXP-202509-D03-1,2025-09-01,FY2025-26,D03,Research & Development,6400,Prototype & Testing,V002,Industrial Supplies Co,113746.31,INR,Operating Expense
+EXP-202509-D03-2,2025-09-01,FY2025-26,D03,Research & Development,6401,Engineering Software,V003,TechWorks Systems,51702.87,INR,Operating Expense
+EXP-202509-D03-3,2025-09-01,FY2025-26,D03,Research & Development,6402,Other R&D,V004,Logistics Partners,41362.29,INR,Operating Expense
+EXP-202509-D04-1,2025-09-01,FY2025-26,D04,Supply Chain,6500,Freight & Logistics,V003,TechWorks Systems,142182.88,INR,Operating Expense
+EXP-202509-D04-2,2025-09-01,FY2025-26,D04,Supply Chain,6501,Warehousing,V004,Logistics Partners,64628.58,INR,Operating Expense
+EXP-202509-D04-3,2025-09-01,FY2025-26,D04,Supply Chain,6502,Procurement Support,V005,Facility Services India,51702.87,INR,Operating Expense
+EXP-202509-D05-1,2025-09-01,FY2025-26,D05,Finance,6600,Professional Fees,V004,Logistics Partners,56873.15,INR,Operating Expense
+EXP-202509-D05-2,2025-09-01,FY2025-26,D05,Finance,6601,Bank & Audit Fees,V005,Facility Services India,25851.43,INR,Operating Expense
+EXP-202509-D05-3,2025-09-01,FY2025-26,D05,Finance,6602,Other Finance,V006,Professional Services,20681.15,INR,Operating Expense
+EXP-202509-D06-1,2025-09-01,FY2025-26,D06,Human Resources,6700,Recruitment,V005,Facility Services India,34899.43,INR,Operating Expense
+EXP-202509-D06-2,2025-09-01,FY2025-26,D06,Human Resources,6701,Training,V006,Professional Services,23266.29,INR,Operating Expense
+EXP-202509-D06-3,2025-09-01,FY2025-26,D06,Human Resources,6702,Employee Welfare,V001,Precision Metals India,19388.57,INR,Operating Expense
+EXP-202509-D07-1,2025-09-01,FY2025-26,D07,IT,6800,Software & Cloud,V006,Professional Services,71091.44,INR,Operating Expense
+EXP-202509-D07-2,2025-09-01,FY2025-26,D07,IT,6801,Hardware,V001,Precision Metals India,32314.29,INR,Operating Expense
+EXP-202509-D07-3,2025-09-01,FY2025-26,D07,IT,6802,IT Support,V002,Industrial Supplies Co,25851.43,INR,Operating Expense
+EXP-202509-D08-1,2025-09-01,FY2025-26,D08,Administration,6900,Rent & Facilities,V001,Precision Metals India,85309.73,INR,Operating Expense
+EXP-202509-D08-2,2025-09-01,FY2025-26,D08,Administration,6901,Office Expenses,V002,Industrial Supplies Co,38777.15,INR,Operating Expense
+EXP-202509-D08-3,2025-09-01,FY2025-26,D08,Administration,6902,Insurance & Other,V003,TechWorks Systems,31021.72,INR,Operating Expense
+EXP-202510-D01-1,2025-10-01,FY2025-26,D01,Manufacturing,6200,Repairs & Maintenance,V001,Precision Metals India,42054.26,INR,Operating Expense
+EXP-202510-D01-2,2025-10-01,FY2025-26,D01,Manufacturing,6201,Utilities,V002,Industrial Supplies Co,29437.98,INR,Operating Expense
+EXP-202510-D01-3,2025-10-01,FY2025-26,D01,Manufacturing,6202,Safety & Other,V003,TechWorks Systems,12616.28,INR,Operating Expense
+EXP-202510-D02-1,2025-10-01,FY2025-26,D02,Sales & Marketing,6300,Advertising,V002,Industrial Supplies Co,138779.05,INR,Operating Expense
+EXP-202510-D02-2,2025-10-01,FY2025-26,D02,Sales & Marketing,6301,Travel & Sales,V003,TechWorks Systems,107939.26,INR,Operating Expense
+EXP-202510-D02-3,2025-10-01,FY2025-26,D02,Sales & Marketing,6302,Sales Tools,V004,Logistics Partners,61679.58,INR,Operating Expense
+EXP-202510-D03-1,2025-10-01,FY2025-26,D03,Research & Development,6400,Prototype & Testing,V003,TechWorks Systems,123359.16,INR,Operating Expense
+EXP-202510-D03-2,2025-10-01,FY2025-26,D03,Research & Development,6401,Engineering Software,V004,Logistics Partners,56072.34,INR,Operating Expense
+EXP-202510-D03-3,2025-10-01,FY2025-26,D03,Research & Development,6402,Other R&D,V005,Facility Services India,44857.88,INR,Operating Expense
+EXP-202510-D04-1,2025-10-01,FY2025-26,D04,Supply Chain,6500,Freight & Logistics,V004,Logistics Partners,154198.95,INR,Operating Expense
+EXP-202510-D04-2,2025-10-01,FY2025-26,D04,Supply Chain,6501,Warehousing,V005,Facility Services India,70090.43,INR,Operating Expense
+EXP-202510-D04-3,2025-10-01,FY2025-26,D04,Supply Chain,6502,Procurement Support,V006,Professional Services,56072.34,INR,Operating Expense
+EXP-202510-D05-1,2025-10-01,FY2025-26,D05,Finance,6600,Professional Fees,V005,Facility Services India,61679.58,INR,Operating Expense
+EXP-202510-D05-2,2025-10-01,FY2025-26,D05,Finance,6601,Bank & Audit Fees,V006,Professional Services,28036.17,INR,Operating Expense
+EXP-202510-D05-3,2025-10-01,FY2025-26,D05,Finance,6602,Other Finance,V001,Precision Metals India,22428.94,INR,Operating Expense
+EXP-202510-D06-1,2025-10-01,FY2025-26,D06,Human Resources,6700,Recruitment,V006,Professional Services,37848.83,INR,Operating Expense
+EXP-202510-D06-2,2025-10-01,FY2025-26,D06,Human Resources,6701,Training,V001,Precision Metals India,25232.55,INR,Operating Expense
+EXP-202510-D06-3,2025-10-01,FY2025-26,D06,Human Resources,6702,Employee Welfare,V002,Industrial Supplies Co,21027.13,INR,Operating Expense
+EXP-202510-D07-1,2025-10-01,FY2025-26,D07,IT,6800,Software & Cloud,V001,Precision Metals India,77099.47,INR,Operating Expense
+EXP-202510-D07-2,2025-10-01,FY2025-26,D07,IT,6801,Hardware,V002,Industrial Supplies Co,35045.22,INR,Operating Expense
+EXP-202510-D07-3,2025-10-01,FY2025-26,D07,IT,6802,IT Support,V003,TechWorks Systems,28036.17,INR,Operating Expense
+EXP-202510-D08-1,2025-10-01,FY2025-26,D08,Administration,6900,Rent & Facilities,V002,Industrial Supplies Co,92519.37,INR,Operating Expense
+EXP-202510-D08-2,2025-10-01,FY2025-26,D08,Administration,6901,Office Expenses,V003,TechWorks Systems,42054.26,INR,Operating Expense
+EXP-202510-D08-3,2025-10-01,FY2025-26,D08,Administration,6902,Insurance & Other,V004,Logistics Partners,33643.41,INR,Operating Expense
+EXP-202511-D01-1,2025-11-01,FY2025-26,D01,Manufacturing,6200,Repairs & Maintenance,V002,Industrial Supplies Co,45106.95,INR,Operating Expense
+EXP-202511-D01-2,2025-11-01,FY2025-26,D01,Manufacturing,6201,Utilities,V003,TechWorks Systems,31574.87,INR,Operating Expense
+EXP-202511-D01-3,2025-11-01,FY2025-26,D01,Manufacturing,6202,Safety & Other,V004,Logistics Partners,13532.09,INR,Operating Expense
+EXP-202511-D02-1,2025-11-01,FY2025-26,D02,Sales & Marketing,6300,Advertising,V003,TechWorks Systems,148852.94,INR,Operating Expense
+EXP-202511-D02-2,2025-11-01,FY2025-26,D02,Sales & Marketing,6301,Travel & Sales,V004,Logistics Partners,115774.51,INR,Operating Expense
+EXP-202511-D02-3,2025-11-01,FY2025-26,D02,Sales & Marketing,6302,Sales Tools,V005,Facility Services India,66156.86,INR,Operating Expense
+EXP-202511-D03-1,2025-11-01,FY2025-26,D03,Research & Development,6400,Prototype & Testing,V004,Logistics Partners,132313.72,INR,Operating Expense
+EXP-202511-D03-2,2025-11-01,FY2025-26,D03,Research & Development,6401,Engineering Software,V005,Facility Services India,60142.6,INR,Operating Expense
+EXP-202511-D03-3,2025-11-01,FY2025-26,D03,Research & Development,6402,Other R&D,V006,Professional Services,48114.08,INR,Operating Expense
+EXP-202511-D04-1,2025-11-01,FY2025-26,D04,Supply Chain,6500,Freight & Logistics,V005,Facility Services India,165392.16,INR,Operating Expense
+EXP-202511-D04-2,2025-11-01,FY2025-26,D04,Supply Chain,6501,Warehousing,V006,Professional Services,75178.25,INR,Operating Expense
+EXP-202511-D04-3,2025-11-01,FY2025-26,D04,Supply Chain,6502,Procurement Support,V001,Precision Metals India,60142.6,INR,Operating Expense
+EXP-202511-D05-1,2025-11-01,FY2025-26,D05,Finance,6600,Professional Fees,V006,Professional Services,66156.86,INR,Operating Expense
+EXP-202511-D05-2,2025-11-01,FY2025-26,D05,Finance,6601,Bank & Audit Fees,V001,Precision Metals India,30071.3,INR,Operating Expense
+EXP-202511-D05-3,2025-11-01,FY2025-26,D05,Finance,6602,Other Finance,V002,Industrial Supplies Co,24057.04,INR,Operating Expense
+EXP-202511-D06-1,2025-11-01,FY2025-26,D06,Human Resources,6700,Recruitment,V001,Precision Metals India,40596.26,INR,Operating Expense
+EXP-202511-D06-2,2025-11-01,FY2025-26,D06,Human Resources,6701,Training,V002,Industrial Supplies Co,27064.17,INR,Operating Expense
+EXP-202511-D06-3,2025-11-01,FY2025-26,D06,Human Resources,6702,Employee Welfare,V003,TechWorks Systems,22553.48,INR,Operating Expense
+EXP-202511-D07-1,2025-11-01,FY2025-26,D07,IT,6800,Software & Cloud,V002,Industrial Supplies Co,82696.08,INR,Operating Expense
+EXP-202511-D07-2,2025-11-01,FY2025-26,D07,IT,6801,Hardware,V003,TechWorks Systems,37589.13,INR,Operating Expense
+EXP-202511-D07-3,2025-11-01,FY2025-26,D07,IT,6802,IT Support,V004,Logistics Partners,30071.3,INR,Operating Expense
+EXP-202511-D08-1,2025-11-01,FY2025-26,D08,Administration,6900,Rent & Facilities,V003,TechWorks Systems,99235.29,INR,Operating Expense
+EXP-202511-D08-2,2025-11-01,FY2025-26,D08,Administration,6901,Office Expenses,V004,Logistics Partners,45106.95,INR,Operating Expense
+EXP-202511-D08-3,2025-11-01,FY2025-26,D08,Administration,6902,Insurance & Other,V005,Facility Services India,36085.56,INR,Operating Expense
+EXP-202512-D01-1,2025-12-01,FY2025-26,D01,Manufacturing,6200,Repairs & Maintenance,V003,TechWorks Systems,46774.89,INR,Operating Expense
+EXP-202512-D01-2,2025-12-01,FY2025-26,D01,Manufacturing,6201,Utilities,V004,Logistics Partners,32742.43,INR,Operating Expense
+EXP-202512-D01-3,2025-12-01,FY2025-26,D01,Manufacturing,6202,Safety & Other,V005,Facility Services India,14032.47,INR,Operating Expense
+EXP-202512-D02-1,2025-12-01,FY2025-26,D02,Sales & Marketing,6300,Advertising,V004,Logistics Partners,154357.15,INR,Operating Expense
+EXP-202512-D02-2,2025-12-01,FY2025-26,D02,Sales & Marketing,6301,Travel & Sales,V005,Facility Services India,120055.56,INR,Operating Expense
+EXP-202512-D02-3,2025-12-01,FY2025-26,D02,Sales & Marketing,6302,Sales Tools,V006,Professional Services,68603.18,INR,Operating Expense
+EXP-202512-D03-1,2025-12-01,FY2025-26,D03,Research & Development,6400,Prototype & Testing,V005,Facility Services India,137206.36,INR,Operating Expense
+EXP-202512-D03-2,2025-12-01,FY2025-26,D03,Research & Development,6401,Engineering Software,V006,Professional Services,62366.53,INR,Operating Expense
+EXP-202512-D03-3,2025-12-01,FY2025-26,D03,Research & Development,6402,Other R&D,V001,Precision Metals India,49893.22,INR,Operating Expense
+EXP-202512-D04-1,2025-12-01,FY2025-26,D04,Supply Chain,6500,Freight & Logistics,V006,Professional Services,171507.94,INR,Operating Expense
+EXP-202512-D04-2,2025-12-01,FY2025-26,D04,Supply Chain,6501,Warehousing,V001,Precision Metals India,77958.16,INR,Operating Expense
+EXP-202512-D04-3,2025-12-01,FY2025-26,D04,Supply Chain,6502,Procurement Support,V002,Industrial Supplies Co,62366.53,INR,Operating Expense
+EXP-202512-D05-1,2025-12-01,FY2025-26,D05,Finance,6600,Professional Fees,V001,Precision Metals India,68603.18,INR,Operating Expense
+EXP-202512-D05-2,2025-12-01,FY2025-26,D05,Finance,6601,Bank & Audit Fees,V002,Industrial Supplies Co,31183.26,INR,Operating Expense
+EXP-202512-D05-3,2025-12-01,FY2025-26,D05,Finance,6602,Other Finance,V003,TechWorks Systems,24946.61,INR,Operating Expense
+EXP-202512-D06-1,2025-12-01,FY2025-26,D06,Human Resources,6700,Recruitment,V002,Industrial Supplies Co,42097.4,INR,Operating Expense
+EXP-202512-D06-2,2025-12-01,FY2025-26,D06,Human Resources,6701,Training,V003,TechWorks Systems,28064.94,INR,Operating Expense
+EXP-202512-D06-3,2025-12-01,FY2025-26,D06,Human Resources,6702,Employee Welfare,V004,Logistics Partners,23387.45,INR,Operating Expense
+EXP-202512-D07-1,2025-12-01,FY2025-26,D07,IT,6800,Software & Cloud,V003,TechWorks Systems,85753.97,INR,Operating Expense
+EXP-202512-D07-2,2025-12-01,FY2025-26,D07,IT,6801,Hardware,V004,Logistics Partners,38979.08,INR,Operating Expense
+EXP-202512-D07-3,2025-12-01,FY2025-26,D07,IT,6802,IT Support,V005,Facility Services India,31183.26,INR,Operating Expense
+EXP-202512-D08-1,2025-12-01,FY2025-26,D08,Administration,6900,Rent & Facilities,V004,Logistics Partners,102904.77,INR,Operating Expense
+EXP-202512-D08-2,2025-12-01,FY2025-26,D08,Administration,6901,Office Expenses,V005,Facility Services India,46774.89,INR,Operating Expense
+EXP-202512-D08-3,2025-12-01,FY2025-26,D08,Administration,6902,Insurance & Other,V006,Professional Services,37419.92,INR,Operating Expense
+EXP-202601-D01-1,2026-01-01,FY2025-26,D01,Manufacturing,6200,Repairs & Maintenance,V004,Logistics Partners,39428.59,INR,Operating Expense
+EXP-202601-D01-2,2026-01-01,FY2025-26,D01,Manufacturing,6201,Utilities,V005,Facility Services India,27600.01,INR,Operating Expense
+EXP-202601-D01-3,2026-01-01,FY2025-26,D01,Manufacturing,6202,Safety & Other,V006,Professional Services,11828.58,INR,Operating Expense
+EXP-202601-D02-1,2026-01-01,FY2025-26,D02,Sales & Marketing,6300,Advertising,V005,Facility Services India,130114.34,INR,Operating Expense
+EXP-202601-D02-2,2026-01-01,FY2025-26,D02,Sales & Marketing,6301,Travel & Sales,V006,Professional Services,101200.05,INR,Operating Expense
+EXP-202601-D02-3,2026-01-01,FY2025-26,D02,Sales & Marketing,6302,Sales Tools,V001,Precision Metals India,57828.6,INR,Operating Expense
+EXP-202601-D03-1,2026-01-01,FY2025-26,D03,Research & Development,6400,Prototype & Testing,V006,Professional Services,115657.19,INR,Operating Expense
+EXP-202601-D03-2,2026-01-01,FY2025-26,D03,Research & Development,6401,Engineering Software,V001,Precision Metals India,52571.45,INR,Operating Expense
+EXP-202601-D03-3,2026-01-01,FY2025-26,D03,Research & Development,6402,Other R&D,V002,Industrial Supplies Co,42057.16,INR,Operating Expense
+EXP-202601-D04-1,2026-01-01,FY2025-26,D04,Supply Chain,6500,Freight & Logistics,V001,Precision Metals India,144571.49,INR,Operating Expense
+EXP-202601-D04-2,2026-01-01,FY2025-26,D04,Supply Chain,6501,Warehousing,V002,Industrial Supplies Co,65714.32,INR,Operating Expense
+EXP-202601-D04-3,2026-01-01,FY2025-26,D04,Supply Chain,6502,Procurement Support,V003,TechWorks Systems,52571.45,INR,Operating Expense
+EXP-202601-D05-1,2026-01-01,FY2025-26,D05,Finance,6600,Professional Fees,V002,Industrial Supplies Co,57828.6,INR,Operating Expense
+EXP-202601-D05-2,2026-01-01,FY2025-26,D05,Finance,6601,Bank & Audit Fees,V003,TechWorks Systems,26285.73,INR,Operating Expense
+EXP-202601-D05-3,2026-01-01,FY2025-26,D05,Finance,6602,Other Finance,V004,Logistics Partners,21028.58,INR,Operating Expense
+EXP-202601-D06-1,2026-01-01,FY2025-26,D06,Human Resources,6700,Recruitment,V003,TechWorks Systems,35485.73,INR,Operating Expense
+EXP-202601-D06-2,2026-01-01,FY2025-26,D06,Human Resources,6701,Training,V004,Logistics Partners,23657.15,INR,Operating Expense
+EXP-202601-D06-3,2026-01-01,FY2025-26,D06,Human Resources,6702,Employee Welfare,V005,Facility Services India,19714.29,INR,Operating Expense
+EXP-202601-D07-1,2026-01-01,FY2025-26,D07,IT,6800,Software & Cloud,V004,Logistics Partners,72285.75,INR,Operating Expense
+EXP-202601-D07-2,2026-01-01,FY2025-26,D07,IT,6801,Hardware,V005,Facility Services India,32857.16,INR,Operating Expense
+EXP-202601-D07-3,2026-01-01,FY2025-26,D07,IT,6802,IT Support,V006,Professional Services,26285.73,INR,Operating Expense
+EXP-202601-D08-1,2026-01-01,FY2025-26,D08,Administration,6900,Rent & Facilities,V005,Facility Services India,86742.9,INR,Operating Expense
+EXP-202601-D08-2,2026-01-01,FY2025-26,D08,Administration,6901,Office Expenses,V006,Professional Services,39428.59,INR,Operating Expense
+EXP-202601-D08-3,2026-01-01,FY2025-26,D08,Administration,6902,Insurance & Other,V001,Precision Metals India,31542.87,INR,Operating Expense
+EXP-202602-D01-1,2026-02-01,FY2025-26,D01,Manufacturing,6200,Repairs & Maintenance,V005,Facility Services India,40887.88,INR,Operating Expense
+EXP-202602-D01-2,2026-02-01,FY2025-26,D01,Manufacturing,6201,Utilities,V006,Professional Services,28621.51,INR,Operating Expense
+EXP-202602-D01-3,2026-02-01,FY2025-26,D01,Manufacturing,6202,Safety & Other,V001,Precision Metals India,12266.36,INR,Operating Expense
+EXP-202602-D02-1,2026-02-01,FY2025-26,D02,Sales & Marketing,6300,Advertising,V006,Professional Services,134929.99,INR,Operating Expense
+EXP-202602-D02-2,2026-02-01,FY2025-26,D02,Sales & Marketing,6301,Travel & Sales,V001,Precision Metals India,104945.55,INR,Operating Expense
+EXP-202602-D02-3,2026-02-01,FY2025-26,D02,Sales & Marketing,6302,Sales Tools,V002,Industrial Supplies Co,59968.88,INR,Operating Expense
+EXP-202602-D03-1,2026-02-01,FY2025-26,D03,Research & Development,6400,Prototype & Testing,V001,Precision Metals India,119937.77,INR,Operating Expense
+EXP-202602-D03-2,2026-02-01,FY2025-26,D03,Research & Development,6401,Engineering Software,V002,Industrial Supplies Co,54517.17,INR,Operating Expense
+EXP-202602-D03-3,2026-02-01,FY2025-26,D03,Research & Development,6402,Other R&D,V003,TechWorks Systems,43613.73,INR,Operating Expense
+EXP-202602-D04-1,2026-02-01,FY2025-26,D04,Supply Chain,6500,Freight & Logistics,V002,Industrial Supplies Co,149922.21,INR,Operating Expense
+EXP-202602-D04-2,2026-02-01,FY2025-26,D04,Supply Chain,6501,Warehousing,V003,TechWorks Systems,68146.46,INR,Operating Expense
+EXP-202602-D04-3,2026-02-01,FY2025-26,D04,Supply Chain,6502,Procurement Support,V004,Logistics Partners,54517.17,INR,Operating Expense
+EXP-202602-D05-1,2026-02-01,FY2025-26,D05,Finance,6600,Professional Fees,V003,TechWorks Systems,59968.88,INR,Operating Expense
+EXP-202602-D05-2,2026-02-01,FY2025-26,D05,Finance,6601,Bank & Audit Fees,V004,Logistics Partners,27258.58,INR,Operating Expense
+EXP-202602-D05-3,2026-02-01,FY2025-26,D05,Finance,6602,Other Finance,V005,Facility Services India,21806.87,INR,Operating Expense
+EXP-202602-D06-1,2026-02-01,FY2025-26,D06,Human Resources,6700,Recruitment,V004,Logistics Partners,36799.09,INR,Operating Expense
+EXP-202602-D06-2,2026-02-01,FY2025-26,D06,Human Resources,6701,Training,V005,Facility Services India,24532.73,INR,Operating Expense
+EXP-202602-D06-3,2026-02-01,FY2025-26,D06,Human Resources,6702,Employee Welfare,V006,Professional Services,20443.94,INR,Operating Expense
+EXP-202602-D07-1,2026-02-01,FY2025-26,D07,IT,6800,Software & Cloud,V005,Facility Services India,74961.11,INR,Operating Expense
+EXP-202602-D07-2,2026-02-01,FY2025-26,D07,IT,6801,Hardware,V006,Professional Services,34073.23,INR,Operating Expense
+EXP-202602-D07-3,2026-02-01,FY2025-26,D07,IT,6802,IT Support,V001,Precision Metals India,27258.58,INR,Operating Expense
+EXP-202602-D08-1,2026-02-01,FY2025-26,D08,Administration,6900,Rent & Facilities,V006,Professional Services,89953.33,INR,Operating Expense
+EXP-202602-D08-2,2026-02-01,FY2025-26,D08,Administration,6901,Office Expenses,V001,Precision Metals India,40887.88,INR,Operating Expense
+EXP-202602-D08-3,2026-02-01,FY2025-26,D08,Administration,6902,Insurance & Other,V002,Industrial Supplies Co,32710.3,INR,Operating Expense
+EXP-202603-D01-1,2026-03-01,FY2025-26,D01,Manufacturing,6200,Repairs & Maintenance,V006,Professional Services,47855.62,INR,Operating Expense
+EXP-202603-D01-2,2026-03-01,FY2025-26,D01,Manufacturing,6201,Utilities,V001,Precision Metals India,33498.93,INR,Operating Expense
+EXP-202603-D01-3,2026-03-01,FY2025-26,D01,Manufacturing,6202,Safety & Other,V002,Industrial Supplies Co,14356.68,INR,Operating Expense
+EXP-202603-D02-1,2026-03-01,FY2025-26,D02,Sales & Marketing,6300,Advertising,V001,Precision Metals India,157923.53,INR,Operating Expense
+EXP-202603-D02-2,2026-03-01,FY2025-26,D02,Sales & Marketing,6301,Travel & Sales,V002,Industrial Supplies Co,122829.41,INR,Operating Expense
+EXP-202603-D02-3,2026-03-01,FY2025-26,D02,Sales & Marketing,6302,Sales Tools,V003,TechWorks Systems,70188.24,INR,Operating Expense
+EXP-202603-D03-1,2026-03-01,FY2025-26,D03,Research & Development,6400,Prototype & Testing,V002,Industrial Supplies Co,140376.47,INR,Operating Expense
+EXP-202603-D03-2,2026-03-01,FY2025-26,D03,Research & Development,6401,Engineering Software,V003,TechWorks Systems,63807.49,INR,Operating Expense
+EXP-202603-D03-3,2026-03-01,FY2025-26,D03,Research & Development,6402,Other R&D,V004,Logistics Partners,51045.99,INR,Operating Expense
+EXP-202603-D04-1,2026-03-01,FY2025-26,D04,Supply Chain,6500,Freight & Logistics,V003,TechWorks Systems,175470.59,INR,Operating Expense
+EXP-202603-D04-2,2026-03-01,FY2025-26,D04,Supply Chain,6501,Warehousing,V004,Logistics Partners,79759.36,INR,Operating Expense
+EXP-202603-D04-3,2026-03-01,FY2025-26,D04,Supply Chain,6502,Procurement Support,V005,Facility Services India,63807.49,INR,Operating Expense
+EXP-202603-D05-1,2026-03-01,FY2025-26,D05,Finance,6600,Professional Fees,V004,Logistics Partners,70188.24,INR,Operating Expense
+EXP-202603-D05-2,2026-03-01,FY2025-26,D05,Finance,6601,Bank & Audit Fees,V005,Facility Services India,31903.74,INR,Operating Expense
+EXP-202603-D05-3,2026-03-01,FY2025-26,D05,Finance,6602,Other Finance,V006,Professional Services,25522.99,INR,Operating Expense
+EXP-202603-D06-1,2026-03-01,FY2025-26,D06,Human Resources,6700,Recruitment,V005,Facility Services India,43070.05,INR,Operating Expense
+EXP-202603-D06-2,2026-03-01,FY2025-26,D06,Human Resources,6701,Training,V006,Professional Services,28713.37,INR,Operating Expense
+EXP-202603-D06-3,2026-03-01,FY2025-26,D06,Human Resources,6702,Employee Welfare,V001,Precision Metals India,23927.81,INR,Operating Expense
+EXP-202603-D07-1,2026-03-01,FY2025-26,D07,IT,6800,Software & Cloud,V006,Professional Services,87735.29,INR,Operating Expense
+EXP-202603-D07-2,2026-03-01,FY2025-26,D07,IT,6801,Hardware,V001,Precision Metals India,39879.68,INR,Operating Expense
+EXP-202603-D07-3,2026-03-01,FY2025-26,D07,IT,6802,IT Support,V002,Industrial Supplies Co,31903.74,INR,Operating Expense
+EXP-202603-D08-1,2026-03-01,FY2025-26,D08,Administration,6900,Rent & Facilities,V001,Precision Metals India,105282.35,INR,Operating Expense
+EXP-202603-D08-2,2026-03-01,FY2025-26,D08,Administration,6901,Office Expenses,V002,Industrial Supplies Co,47855.62,INR,Operating Expense
+EXP-202603-D08-3,2026-03-01,FY2025-26,D08,Administration,6902,Insurance & Other,V003,TechWorks Systems,38284.49,INR,Operating Expense
